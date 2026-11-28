@@ -46,34 +46,50 @@
 
 ### 📑 Hacker News
 
-- **[FCC approves 1M SpaceX data centers in space. Astronomers are dismayed](https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/)**
-  *<p>Article URL: <a href="https://www.washingtonpost.com/technology/2026/11/26/fcc-approves-1-million-spacex-data-centers-space-astronomers-are-dismayed/">https://www.washingtonpost.com/technology/2026...*
-  📅 Sat, 28 Nov 2026 13:21:21 +0000
+- **[PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)**
+  *<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?...*
+  📅 Sat, 28 Nov 2026 22:12:15 +0000
 
-- **[IBM MVS 3.8 Community Edition (52-year old OS)](https://github.com/MVS-sysgen/sysgen)**
-  *<p>Article URL: <a href="https://github.com/MVS-sysgen/sysgen">https://github.com/MVS-sysgen/sysgen</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50677302">https://news.ycombi...*
-  📅 Sat, 28 Nov 2026 13:17:39 +0000
+- **[Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)**
+  *<p>Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please...*
+  📅 Sat, 28 Nov 2026 21:47:13 +0000
 
-- **[Show HN: Luciole Mono – terminal font designed for legibility](https://scriptor-pro.github.io/luciole-mono/)**
-  *<p>TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at...*
-  📅 Sat, 28 Nov 2026 12:50:15 +0000
+- **[Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)**
+  *<p>Article URL: <a href="https://balltoss.comma.ai/">https://balltoss.comma.ai/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682041">https://news.ycombinator.com/item?id=50...*
+  📅 Sat, 28 Nov 2026 21:07:14 +0000
 
-- **[GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)**
-  *<p>Article URL: <a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">https://malspark.com/blog/malicious-gguf-models-hugging-face/</a></p>
-<p>Comments URL: <a href="https://news.yco...*
-  📅 Sat, 28 Nov 2026 11:57:04 +0000
+- **[Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)**
+  *<p>Article URL: <a href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html<...*
+  📅 Sat, 28 Nov 2026 20:47:38 +0000
 
-- **[Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks)**
-  *<p>Article URL: <a href="https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks<...*
-  📅 Sat, 28 Nov 2026 11:51:27 +0000
+- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
+  *<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I gr...*
+  📅 Sat, 28 Nov 2026 20:19:37 +0000
 
-- **[Farewell](https://github.com/p-e-w/heretic/issues/601)**
-  *<p>Article URL: <a href="https://github.com/p-e-w/heretic/issues/601">https://github.com/p-e-w/heretic/issues/601</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50676672">https...*
-  📅 Sat, 28 Nov 2026 11:42:26 +0000
+- **[Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)**
+  *<p>Article URL: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>
+<p>Comments URL: <a href="...*
+  📅 Sat, 28 Nov 2026 20:07:37 +0000
 
 ### 📑 TechCrunch
+
+- **[Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)**
+  *Sounds like SpaceX CEO Elon Musk was not happy when he found out....*
+  📅 Sat, 28 Nov 2026 22:28:01 +0000
+
+- **[Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**
+  *Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work....*
+  📅 Sat, 28 Nov 2026 20:45:00 +0000
+
+- **[OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)**
+  *After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own....*
+  📅 Sat, 28 Nov 2026 17:46:47 +0000
+
+- **[This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/)**
+  *A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling....*
+  📅 Sat, 28 Nov 2026 16:43:39 +0000
 
 - **[Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)**
   *Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models....*
@@ -83,31 +99,15 @@
   *Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China....*
   📅 Thu, 26 Nov 2026 20:03:54 +0000
 
-- **[Is Alice Huang a spy or not?](https://techcrunch.com/2026/11/26/is-alice-huang-a-spy-or-not/)**
-  *The central, still-unproven claim in the Nvidia scandal is that Alice Huang, the former Megaspeed exec with whom Nvidia CEO Jensen Huang had an extramarital affair, is a Chinese spy....*
-  📅 Thu, 26 Nov 2026 20:00:00 +0000
-
-- **[X finally gets parental controls after 20 years](https://techcrunch.com/2026/11/26/x-finally-gets-parental-controls-after-20-years/)**
-  *Elon Musk's social network X has finally added parental controls for teenagers, giving parents and guardians a way to manage what their kids see on the platform....*
-  📅 Thu, 26 Nov 2026 19:31:50 +0000
-
-- **[A month with the iPhone Duo has changed how I use my phone](https://techcrunch.com/2026/11/26/a-month-with-the-iphone-duo-has-changed-how-i-use-my-phone/)**
-  *From reading more books to breaking mindless scrolling habits, Apple's foldable has changed my daily routines in ways I didn't anticipate....*
-  📅 Thu, 26 Nov 2026 17:00:00 +0000
-
-- **[Grand Theft Auto VI proves why efficiency isn’t a virtue](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)**
-  *On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time....*
-  📅 Thu, 26 Nov 2026 16:00:00 +0000
-
 ### 📑 Dev.to
 
-- **[Converting Hand-Drawn Floor Plan Sketches into Scaled 1/4"=1'-0" Blueprints and AutoCAD R12 .DXF in the Browser](https://dev.to/clara_sutton/converting-hand-drawn-floor-plan-sketches-into-scaled-141-0-blueprints-and-autocad-r12-dxf-in-2c35)**
-  *<p>Most remodelers, contractors, and homeowners still begin a room addition, kitchen layout, or basement finish the exact same way: sketching walls on graph paper with a tape measure in hand. Turning ...*
-  📅 Sat, 28 Nov 2026 14:36:33 +0000
+- **[Scroll-driven animations are Baseline: a reading progress bar and scroll reveals in pure CSS](https://dev.to/pouyamoradzad/scroll-driven-animations-are-baseline-a-reading-progress-bar-and-scroll-reveals-in-pure-css-5em3)**
+  *<p>Firefox 159 shipped on October 27, 2026 with scroll-driven animations turned on by default. Chrome has had them since version 115 and Safari since 26, so the feature is now <strong>Baseline Newly a...*
+  📅 Sat, 28 Nov 2026 23:05:57 +0000
 
-- **[Testing what an AI translator adds to a property listing](https://dev.to/globalexpat/testing-what-an-ai-translator-adds-to-a-property-listing-d1n)**
-  *<p>A fictional English listing says “Lift in building.” Its Arabic translation says “مصعد يصل إلى الشقة” — a lift reaches the flat. A reader deciding whether they can reach the front door has just bee...*
-  📅 Sat, 28 Nov 2026 14:35:52 +0000
+- **[MoE models: how a 30B LLM runs on a PC with 8 GB of VRAM](https://dev.to/ionel_brulea_e08988936646/moe-models-how-a-30b-llm-runs-on-a-pc-with-8-gb-of-vram-2b4)**
+  *<p><a class="article-body-image-wrapper" href="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads...*
+  📅 Sat, 28 Nov 2026 23:03:10 +0000
 
 </details>
 
@@ -119,12 +119,12 @@
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Windows 11 Activator — Windows 11 Activator
 
-- **[tylerk9406/forsaken-roblox-script](https://github.com/tylerk9406/forsaken-roblox-script)** ⭐ 286
+- **[tylerk9406/forsaken-roblox-script](https://github.com/tylerk9406/forsaken-roblox-script)** ⭐ 282
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Forsaken Roblox Script — Forsaken Script
 
 - **[ewabennett38892/xeno-luau-ide](https://github.com/ewabennett38892/xeno-luau-ide)** ⭐ 279
-  ![Go](https://img.shields.io/badge/-Go-cyan)
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   Xeno Executor — Xeno Roblox Script Executor
 
 - **[lindawu10389/cs2-cheat](https://github.com/lindawu10389/cs2-cheat)** ⭐ 269
@@ -139,79 +139,79 @@
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Rust Cheat — Rust Cheats
 
-- **[adrianpanagiotou/hyperliquid-trading-bot](https://github.com/adrianpanagiotou/hyperliquid-trading-bot)** ⭐ 266
+- **[adrianpanagiotou/hyperliquid-trading-bot](https://github.com/adrianpanagiotou/hyperliquid-trading-bot)** ⭐ 265
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Hyperliquid Trading Bot — Hyperliquid Trading Bot Portable & Windows Setup
 
-- **[agarnier471/base-uniswap-sniper-bot](https://github.com/agarnier471/base-uniswap-sniper-bot)** ⭐ 266
+- **[agarnier471/base-uniswap-sniper-bot](https://github.com/agarnier471/base-uniswap-sniper-bot)** ⭐ 265
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Base Uniswap Sniper Bot — Base Uniswap Sniper Bot Portable & Windows Setup
 
 ### 📈 Weekly Trending
 
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,023
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,156
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   An attempt at running GTA VI on PC
 
-- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 5,616
+- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 6,798
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 
-- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,378
+- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,381
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 
-- **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** ⭐ 3,146
+- **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** ⭐ 3,252
   ![Python](https://img.shields.io/badge/-Python-blue)
   A continuation of Leonida, the Xbox > PC port interface for GTA VI
 
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 2,760
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 2,943
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
 
-- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 2,586
+- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 2,913
   ![Assembly](https://img.shields.io/badge/-Assembly-lightgrey)
   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
-- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 2,292
+- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 2,591
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)
 
-- **[os6/nospeaker](https://github.com/os6/nospeaker)** ⭐ 2,006
+- **[os6/nospeaker](https://github.com/os6/nospeaker)** ⭐ 2,018
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   make your macbook's trackpad talk using its haptic motor
 
 ### 📈 Monthly Trending
 
-- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 45,055
+- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 45,193
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Craft Anything: understand how any software works, and craft your own.
 
-- **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 24,763
+- **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 24,781
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Towards a More Autonomous Agent System
 
-- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,121
+- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,185
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,023
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,156
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   An attempt at running GTA VI on PC
 
-- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,300
+- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,320
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Plug-in media player
 
-- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,131
+- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,190
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Agent skills
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,032
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,134
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
 
-- **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 10,392
+- **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 10,397
   ![C++](https://img.shields.io/badge/-C++-pink)
   VERY experimental Nintendo Switch 2 emulator
 
@@ -481,20 +481,20 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | ⚪ Planned |
+| Java | 🔴 Beginner |
 | Python | 🟢 Proficient |
-| JavaScript | 🟡 Learning |
-| TypeScript | ⚪ Planned |
-| Go | ⚪ Planned |
+| JavaScript | ⚪ Planned |
+| TypeScript | 🟡 Learning |
+| Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
-| Spring Boot | 🔴 Beginner |
-| Django | 🟢 Proficient |
-| Node.js | ⚪ Planned |
+| React | ⚪ Planned |
+| Spring Boot | 🟢 Proficient |
+| Django | 🔴 Beginner |
+| Node.js | 🔴 Beginner |
 | Next.js | 🟢 Proficient |
 
 ### Cybersecurity
@@ -502,18 +502,18 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🔴 Beginner |
-| Web Security | 🟡 Learning |
+| Web Security | 🟢 Proficient |
 | Network Security | ⚪ Planned |
-| OWASP | 🔴 Beginner |
+| OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟢 Proficient |
+| Machine Learning | ⚪ Planned |
 | Deep Learning | 🟢 Proficient |
 | NLP | ⚪ Planned |
-| Computer Vision | 🔴 Beginner |
+| Computer Vision | 🟢 Proficient |
 | TensorFlow | 🟡 Learning |
 | PyTorch | 🟢 Proficient |
 
@@ -521,11 +521,11 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
+| Docker | 🟡 Learning |
 | Kubernetes | 🟡 Learning |
-| CI/CD | ⚪ Planned |
-| AWS | 🟡 Learning |
-| Azure | 🔴 Beginner |
+| CI/CD | 🟡 Learning |
+| AWS | 🔴 Beginner |
+| Azure | 🟢 Proficient |
 
 ### Other
 
@@ -533,7 +533,7 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | Blockchain | ⚪ Planned |
 | Web3 | 🟡 Learning |
-| Cloud Computing | 🟡 Learning |
+| Cloud Computing | 🟢 Proficient |
 
 </details>
 
