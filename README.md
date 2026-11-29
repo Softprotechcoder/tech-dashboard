@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-November 28, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-November 29, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,32 +46,36 @@
 
 ### 📑 Hacker News
 
+- **[Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)**
+  *<p>Article URL: <a href="https://www.attentionshoppers.net/">https://www.attentionshoppers.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50684400">https://news.ycombinato...*
+  📅 Sun, 29 Nov 2026 02:24:23 +0000
+
+- **[Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)**
+  *<p>Article URL: <a href="https://adamgreenough.net/blog/wordpress-php-versions/">https://adamgreenough.net/blog/wordpress-php-versions/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/i...*
+  📅 Sun, 29 Nov 2026 01:14:32 +0000
+
+- **[Cryptography Incident Review Group](https://cirg.org/)**
+  *<p>Article URL: <a href="https://cirg.org/">https://cirg.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683945">https://news.ycombinator.com/item?id=50683945</a></p>
+<p>...*
+  📅 Sun, 29 Nov 2026 01:10:45 +0000
+
+- **[Lua as a Query Language](https://remy.wang/blog/lua-ql.html)**
+  *<p>Article URL: <a href="https://remy.wang/blog/lua-ql.html">https://remy.wang/blog/lua-ql.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50683565">https://news.ycombinato...*
+  📅 Sun, 29 Nov 2026 00:09:06 +0000
+
+- **[Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)**
+  *<p>Article URL: <a href="https://github.com/Zabaca/peat">https://github.com/Zabaca/peat</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682897">https://news.ycombinator.com/it...*
+  📅 Sat, 28 Nov 2026 22:39:20 +0000
+
 - **[PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)**
   *<p>Article URL: <a href="https://github.com/pocketbase/pocketbase/issues/7872">https://github.com/pocketbase/pocketbase/issues/7872</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?...*
   📅 Sat, 28 Nov 2026 22:12:15 +0000
-
-- **[Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)**
-  *<p>Hi HN - I made a small daily puzzle/trivia/real-world knowledge game where you have to drag the Venn diagram to match the data. It's a test of your intuition about real-world stats and data! Please...*
-  📅 Sat, 28 Nov 2026 21:47:13 +0000
-
-- **[Connect to a livestream and make a robot toss balls](https://balltoss.comma.ai/)**
-  *<p>Article URL: <a href="https://balltoss.comma.ai/">https://balltoss.comma.ai/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50682041">https://news.ycombinator.com/item?id=50...*
-  📅 Sat, 28 Nov 2026 21:07:14 +0000
-
-- **[Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)**
-  *<p>Article URL: <a href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html<...*
-  📅 Sat, 28 Nov 2026 20:47:38 +0000
-
-- **[Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)**
-  *<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I gr...*
-  📅 Sat, 28 Nov 2026 20:19:37 +0000
-
-- **[Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)**
-  *<p>Article URL: <a href="https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>
-<p>Comments URL: <a href="...*
-  📅 Sat, 28 Nov 2026 20:07:37 +0000
 
 ### 📑 TechCrunch
 
@@ -101,13 +105,13 @@
 
 ### 📑 Dev.to
 
-- **[Scroll-driven animations are Baseline: a reading progress bar and scroll reveals in pure CSS](https://dev.to/pouyamoradzad/scroll-driven-animations-are-baseline-a-reading-progress-bar-and-scroll-reveals-in-pure-css-5em3)**
-  *<p>Firefox 159 shipped on October 27, 2026 with scroll-driven animations turned on by default. Chrome has had them since version 115 and Safari since 26, so the feature is now <strong>Baseline Newly a...*
-  📅 Sat, 28 Nov 2026 23:05:57 +0000
+- **[Checking new mail is not task management: when an AI handles your email, give each email an ID and turn it into a task](https://dev.to/uehara/checking-new-mail-is-not-task-management-when-an-ai-handles-your-email-give-each-email-an-id-and-lgn)**
+  *<p>This is part 9 of the series "Running a Small Business with AI Employees, and Keeping the Cost Down." At the end of the series, I plan to give away the Paperclip settings, instructions and setups I...*
+  📅 Sun, 29 Nov 2026 04:40:51 +0000
 
-- **[MoE models: how a 30B LLM runs on a PC with 8 GB of VRAM](https://dev.to/ionel_brulea_e08988936646/moe-models-how-a-30b-llm-runs-on-a-pc-with-8-gb-of-vram-2b4)**
-  *<p><a class="article-body-image-wrapper" href="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads...*
-  📅 Sat, 28 Nov 2026 23:03:10 +0000
+- **[What happens to account recovery when an inbox is compromised?](https://dev.to/_c70a35c573ef632148/what-happens-to-account-recovery-when-an-inbox-is-compromised-1g4d)**
+  *<p>A password reset can be a second route into an account. If an application sends reset links to an inbox, that inbox belongs in the application's threat model. An old password reused on a forgotten ...*
+  📅 Sun, 29 Nov 2026 04:40:27 +0000
 
 </details>
 
@@ -115,103 +119,103 @@
 
 ### 📈 Daily Trending
 
-- **[sergeijang/windows-11-activator](https://github.com/sergeijang/windows-11-activator)** ⭐ 377
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Windows 11 Activator — Windows 11 Activator
+- **[OverlapFireflySlash/Swift-Executor-Roblox-RB200-v2](https://github.com/OverlapFireflySlash/Swift-Executor-Roblox-RB200-v2)** ⭐ 11
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Swift Executor Roblox — Swift Executor Roblox — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[tylerk9406/forsaken-roblox-script](https://github.com/tylerk9406/forsaken-roblox-script)** ⭐ 282
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Forsaken Roblox Script — Forsaken Script
+- **[TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1](https://github.com/TalonEngineerSlash/Itoolab-Unlockgo-Android-PayPack150-v1)** ⭐ 10
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  iToolab UnlockGo Android — iToolab UnlockGo Android — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[ewabennett38892/xeno-luau-ide](https://github.com/ewabennett38892/xeno-luau-ide)** ⭐ 279
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Xeno Executor — Xeno Roblox Script Executor
+- **[ForceLieutenantFly/Roblox-PC-Emulator-Boost-2026](https://github.com/ForceLieutenantFly/Roblox-PC-Emulator-Boost-2026)** ⭐ 10
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Roblox PC Emulator Boost — Roblox PC Emulator Boost — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[lindawu10389/cs2-cheat](https://github.com/lindawu10389/cs2-cheat)** ⭐ 269
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  CS2 Cheat — CS2 Cheats
+- **[Spiritdadawn/Roblox-PlaceId-Converter-RB200](https://github.com/Spiritdadawn/Roblox-PlaceId-Converter-RB200)** ⭐ 9
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Roblox PlaceId Converter — Roblox PlaceId Converter — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[schmidt21402/hwid-spoofer](https://github.com/schmidt21402/hwid-spoofer)** ⭐ 269
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  HWID Spoofer — HWID Spoofer
+- **[Hideshuquicken/Roblox-Low-Memory-Client-Full-Version-Install](https://github.com/Hideshuquicken/Roblox-Low-Memory-Client-Full-Version-Install)** ⭐ 9
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Roblox Low Memory Client — Roblox Low Memory Client — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[ryu61903/rust-cheat](https://github.com/ryu61903/rust-cheat)** ⭐ 269
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Rust Cheat — Rust Cheats
+- **[DomeGladiatorDwell/Kiwi-Executor-Roblox-RB200-v2](https://github.com/DomeGladiatorDwell/Kiwi-Executor-Roblox-RB200-v2)** ⭐ 9
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Kiwi Executor Roblox — Kiwi Executor Roblox — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[adrianpanagiotou/hyperliquid-trading-bot](https://github.com/adrianpanagiotou/hyperliquid-trading-bot)** ⭐ 265
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Hyperliquid Trading Bot — Hyperliquid Trading Bot Portable & Windows Setup
+- **[IndigoIguanaGrave18/Roblox-Lock-FPS-Tool-RB200](https://github.com/IndigoIguanaGrave18/Roblox-Lock-FPS-Tool-RB200)** ⭐ 9
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Roblox Lock FPS Tool — Roblox Lock FPS Tool — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
-- **[agarnier471/base-uniswap-sniper-bot](https://github.com/agarnier471/base-uniswap-sniper-bot)** ⭐ 265
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Base Uniswap Sniper Bot — Base Uniswap Sniper Bot Portable & Windows Setup
+- **[boldsenseiobliterate/Prism-Executor-Roblox-RB200-v2](https://github.com/boldsenseiobliterate/Prism-Executor-Roblox-RB200-v2)** ⭐ 9
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Prism Executor Roblox — Prism Executor Roblox — Windows setup and configuration. Windows install walkthrough, configuration notes, and daily desktop use.
 
 ### 📈 Weekly Trending
 
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,156
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,191
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   An attempt at running GTA VI on PC
 
-- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 6,798
+- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 7,298
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 
-- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,381
+- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,385
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 
-- **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** ⭐ 3,252
+- **[ProjectLeonida/mandy](https://github.com/ProjectLeonida/mandy)** ⭐ 3,320
   ![Python](https://img.shields.io/badge/-Python-blue)
   A continuation of Leonida, the Xbox > PC port interface for GTA VI
 
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 2,943
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
-
-- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 2,913
+- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 3,105
   ![Assembly](https://img.shields.io/badge/-Assembly-lightgrey)
   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
-- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 2,591
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 3,045
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+
+- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 2,781
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)
 
-- **[os6/nospeaker](https://github.com/os6/nospeaker)** ⭐ 2,018
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  make your macbook's trackpad talk using its haptic motor
+- **[DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill)** ⭐ 1,866
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code
 
 ### 📈 Monthly Trending
 
-- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 45,193
+- **[storytold/craft-anything](https://github.com/storytold/craft-anything)** ⭐ 45,292
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Craft Anything: understand how any software works, and craft your own.
 
-- **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 24,781
+- **[deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)** ⭐ 24,789
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Towards a More Autonomous Agent System
 
-- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,185
+- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,223
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,156
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,191
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   An attempt at running GTA VI on PC
 
-- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,320
+- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,345
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Plug-in media player
 
-- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,190
+- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,207
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Agent skills
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,134
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,205
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
 
-- **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 10,397
+- **[zortos293/Lichii](https://github.com/zortos293/Lichii)** ⭐ 10,407
   ![C++](https://img.shields.io/badge/-C++-pink)
   VERY experimental Nintendo Switch 2 emulator
 
@@ -481,50 +485,50 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | 🟢 Proficient |
-| JavaScript | ⚪ Planned |
-| TypeScript | 🟡 Learning |
-| Go | 🟢 Proficient |
+| Java | 🟡 Learning |
+| Python | ⚪ Planned |
+| JavaScript | 🟢 Proficient |
+| TypeScript | 🟢 Proficient |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | ⚪ Planned |
+| React | 🟡 Learning |
 | Spring Boot | 🟢 Proficient |
-| Django | 🔴 Beginner |
-| Node.js | 🔴 Beginner |
-| Next.js | 🟢 Proficient |
+| Django | 🟡 Learning |
+| Node.js | 🟡 Learning |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
+| Penetration Testing | 🟡 Learning |
 | Web Security | 🟢 Proficient |
-| Network Security | ⚪ Planned |
-| OWASP | 🟢 Proficient |
+| Network Security | 🟢 Proficient |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
 | Machine Learning | ⚪ Planned |
-| Deep Learning | 🟢 Proficient |
-| NLP | ⚪ Planned |
-| Computer Vision | 🟢 Proficient |
+| Deep Learning | ⚪ Planned |
+| NLP | 🟡 Learning |
+| Computer Vision | 🟡 Learning |
 | TensorFlow | 🟡 Learning |
-| PyTorch | 🟢 Proficient |
+| PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟡 Learning |
-| Kubernetes | 🟡 Learning |
+| Docker | 🔴 Beginner |
+| Kubernetes | ⚪ Planned |
 | CI/CD | 🟡 Learning |
-| AWS | 🔴 Beginner |
+| AWS | 🟡 Learning |
 | Azure | 🟢 Proficient |
 
 ### Other
@@ -532,8 +536,8 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Blockchain | ⚪ Planned |
-| Web3 | 🟡 Learning |
-| Cloud Computing | 🟢 Proficient |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
@@ -551,7 +555,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** November 28, 2026
+**Last Updated:** November 29, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
