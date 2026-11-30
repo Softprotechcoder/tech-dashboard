@@ -46,69 +46,83 @@
 
 ### 📑 Hacker News
 
-- **[Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/)**
-  *<p>Article URL: <a href="https://cyrusjavan.com/posts/solving-with-uniqueness/">https://cyrusjavan.com/posts/solving-with-uniqueness/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/ite...*
-  📅 Mon, 30 Nov 2026 03:49:48 +0000
+- **[Anthropic is pausing the release of advanced AI models to improve safety](https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns)**
+  *<p>Article URL: <a href="https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns">https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns</a></p>
+<p>Comment...*
+  📅 Mon, 30 Nov 2026 17:23:22 +0000
 
-- **[Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech)**
-  *<p>Article URL: <a href="https://www.umr.io/blog/charlie-munger-harvard-speech">https://www.umr.io/blog/charlie-munger-harvard-speech</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/ite...*
-  📅 Mon, 30 Nov 2026 01:40:11 +0000
+- **[Tech Lost Its Dream Job Status](https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct)**
+  *<p>Article URL: <a href="https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct">https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct</a></p>
+<p>Comments URL: <a href="https://ne...*
+  📅 Mon, 30 Nov 2026 16:37:44 +0000
 
-- **[Researchers make AI text generation up to 7.5x faster without changing output](https://arxiv.org/abs/2611.33896)**
-  *<p>Article URL: <a href="https://arxiv.org/abs/2611.33896">https://arxiv.org/abs/2611.33896</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50694426">https://news.ycombinator.co...*
-  📅 Mon, 30 Nov 2026 01:08:47 +0000
+- **[US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud](https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud)**
+  *<p>Article URL: <a href="https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud">https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud</a></p>
+<p>Comments URL: <a hr...*
+  📅 Mon, 30 Nov 2026 15:52:05 +0000
 
-- **[Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)**
-  *<p>Article URL: <a href="https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-2...*
-  📅 Mon, 30 Nov 2026 00:53:27 +0000
+- **[Self-improving software is inevitable](https://boristane.com/blog/self-improving-software-is-inevitable/)**
+  *<p>Article URL: <a href="https://boristane.com/blog/self-improving-software-is-inevitable/">https://boristane.com/blog/self-improving-software-is-inevitable/</a></p>
+<p>Comments URL: <a href="https://...*
+  📅 Mon, 30 Nov 2026 15:33:41 +0000
 
-- **[Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies)**
-  *<p>Article URL: <a href="https://health.clevelandclinic.org/ozempic-babies">https://health.clevelandclinic.org/ozempic-babies</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=506...*
-  📅 Sun, 29 Nov 2026 23:42:42 +0000
+- **[Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system](https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html)**
+  *<p>Article URL: <a href="https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html">https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</a></p>
+<p>Comments ...*
+  📅 Mon, 30 Nov 2026 15:30:16 +0000
 
-- **[Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)**
-  *<p><a href="https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/" rel="nofollow">https://www.scientificamerican.com/article/amateur-astronome...</a></p>...*
-  📅 Sun, 29 Nov 2026 23:39:37 +0000
+- **[The TV Mahjong Game: Straight and to the Point](https://nicole.express/2026/girlfriend-mode-activated.html)**
+  *<p>Article URL: <a href="https://nicole.express/2026/girlfriend-mode-activated.html">https://nicole.express/2026/girlfriend-mode-activated.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinat...*
+  📅 Mon, 30 Nov 2026 15:06:39 +0000
 
 ### 📑 TechCrunch
 
-- **[India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/)**
-  *The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor....*
-  📅 Mon, 30 Nov 2026 00:00:00 +0000
+- **[UK says cyberattack on welfare department was ‘AI-enabled’](https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/)**
+  *British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a "serious incident."...*
+  📅 Mon, 30 Nov 2026 17:28:24 +0000
 
-- **[From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)**
-  *Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin....*
-  📅 Sun, 29 Nov 2026 21:54:57 +0000
+- **[New AI-driven chemistry discovery points the way to ‘alien science’](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)**
+  *Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science....*
+  📅 Mon, 30 Nov 2026 17:00:00 +0000
 
-- **[Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)**
-  *A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates....*
-  📅 Sun, 29 Nov 2026 21:29:31 +0000
+- **[Google backtracks on controversial AI training policy](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)**
+  *The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices....*
+  📅 Mon, 30 Nov 2026 16:44:41 +0000
 
-- **[Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/)**
-  *Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI....*
-  📅 Sun, 29 Nov 2026 20:20:12 +0000
+- **[Nvidia tightens chip controls with new hires and tracking requirements](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)**
+  *"We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said....*
+  📅 Mon, 30 Nov 2026 16:15:45 +0000
 
-- **[SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/)**
-  *Sounds like SpaceX CEO Elon Musk was not happy when he found out....*
-  📅 Sun, 29 Nov 2026 19:46:59 +0000
+- **[I love my Kindle. I hate Amazon. Can I switch to Kobo?](https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/)**
+  *After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions....*
+  📅 Mon, 30 Nov 2026 16:05:58 +0000
 
-- **[Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/)**
-  *The WLFI token has fallen more than 90% from its all-time high....*
-  📅 Sun, 29 Nov 2026 18:38:49 +0000
+- **[Anthropic delays its next AI model as Amodei calls for laws to slow the frontier](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)**
+  *Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story....*
+  📅 Mon, 30 Nov 2026 15:59:45 +0000
 
 ### 📑 Dev.to
 
-- **[4 User Avatar Search Traps — Content-Type Tags in Logistics Storage](https://dev.to/rivenpulse5812/4-user-avatar-search-traps-content-type-tags-in-logistics-storage-5gj6)**
-  *<p>Use object storage for report bytes and a transactional index for search, retention, and deletion state. A content type describes representation; a tag adds a label. Neither turns a prefix-only lis...*
-  📅 Mon, 30 Nov 2026 05:16:59 +0000
+- **[Loops in Java](https://dev.to/abishek_m_82/loops-in-java-39on)**
+  *<h2>
+  
+  
+  1. What is a Loop?
+</h2>
 
-- **[Top Node.js Interview Questions and Answers (2026)](https://dev.to/tdudhatra/top-nodejs-interview-questions-and-answers-2026-3me8)**
-  *<p>Node.js powers the backend of millions of applications worldwide. If you're preparing for a backend or full-stack role, these Node.js interview questions cover everything from event loop fundamenta...*
-  📅 Mon, 30 Nov 2026 05:16:50 +0000
+<p>A loop is a control-flow statement used to execute a block of code repeatedly as long as a given condition is true.</p>
+
+<p>For example, if we want to print n...*
+  📅 Mon, 30 Nov 2026 17:51:05 +0000
+
+- **[I brought teletext back from the dead with Kiro, and a news update now costs 1.9 KB](https://dev.to/pythonhack000/i-brought-teletext-back-from-the-dead-with-kiro-and-a-news-update-now-costs-19-kb-22d5)**
+  *<blockquote>
+<p>This post was written as part of the Kiroween 2026 hackathon.</p>
+</blockquote>
+
+<p><strong>Hook.</strong> Before the internet, your TV had a secret. Press 1-0-0 on the remote and the ...*
+  📅 Mon, 30 Nov 2026 17:50:29 +0000
 
 </details>
 
@@ -116,105 +130,105 @@
 
 ### 📈 Daily Trending
 
-- **[chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64)** ⭐ 793
+- **[oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64)** ⭐ 783
   ![Python](https://img.shields.io/badge/-Python-blue)
-  Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).
+  Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools
 
-- **[sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro)** ⭐ 727
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).
-
-- **[statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw)** ⭐ 714
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Reaper — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.9.3).
-
-- **[mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui)** ⭐ 663
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Oobabooga — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.4.4).
-
-- **[catherinehosseini/trellis-3d-cuda](https://github.com/catherinehosseini/trellis-3d-cuda)** ⭐ 527
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  TRELLIS 3D — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.2.1).
-
-- **[fuseairflow57/codex-executor](https://github.com/fuseairflow57/codex-executor)** ⭐ 496
+- **[AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64)** ⭐ 766
   ![Lua](https://img.shields.io/badge/-Lua-lightgrey)
-  Codex — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v2.8.1).
+  Roblox Executor, Roblox, Roblox Executor Roblox Executor, Roblox Executor
 
-- **[hedgerowriverbed/rustdesk-pro](https://github.com/hedgerowriverbed/rustdesk-pro)** ⭐ 475
+- **[syscall879/nsp-box-emulator-x64](https://github.com/syscall879/nsp-box-emulator-x64)** ⭐ 756
   ![Python](https://img.shields.io/badge/-Python-blue)
-  RustDesk — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.5.2).
+  Nsp Box Emulator, NSP Box, Nsp Box Emulator Download, Nsp Box Emulator
 
-- **[cirquegilding2943/dont-splash-script-hub](https://github.com/cirquegilding2943/dont-splash-script-hub)** ⭐ 475
-  ![Lua](https://img.shields.io/badge/-Lua-lightgrey)
-  DONT SPLASH — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.3.4).
+- **[chunkbuffer/gemma-3-local-ai-win64](https://github.com/chunkbuffer/gemma-3-local-ai-win64)** ⭐ 736
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Gemma 3 Local Ai, Gemma 3, Gemma 3 Local Ai Download, Gemma 3 Local Ai
+
+- **[egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli)** ⭐ 700
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  Solana Bot Cli, Solana, Solana Bot Cli Download, Solana Bot Cli
+
+- **[douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot)** ⭐ 689
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Download, Uniswap V4 Mev Bot
+
+- **[sparktart87/localsend-pro](https://github.com/sparktart87/localsend-pro)** ⭐ 674
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Localsend, Localsend Download, Localsend
+
+- **[tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64)** ⭐ 670
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  American Truck Simulator, American Truck Simulator Download, American Truck Simulator
 
 ### 📈 Weekly Trending
 
-- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 9,716
+- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 10,604
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 
-- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 3,808
+- **[alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)** ⭐ 4,074
   ![Python](https://img.shields.io/badge/-Python-blue)
   Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
-- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 3,755
+- **[nexu-io/opengame](https://github.com/nexu-io/opengame)** ⭐ 4,054
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.
+  The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).
 
-- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 3,566
+- **[Reukix/Reloc](https://github.com/Reukix/Reloc)** ⭐ 3,959
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)
 
-- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,397
+- **[fxceless/victory-fork](https://github.com/fxceless/victory-fork)** ⭐ 3,398
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 2,235
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 3,111
   ![Python](https://img.shields.io/badge/-Python-blue)
   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-- **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** ⭐ 1,869
+- **[Leaf82770/windows-mica-backdrop-customizer](https://github.com/Leaf82770/windows-mica-backdrop-customizer)** ⭐ 1,972
   ![C#](https://img.shields.io/badge/-C#-lightgrey)
   Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.
 
-- **[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor)** ⭐ 1,830
+- **[quartzdev666/windows-pdf-editor](https://github.com/quartzdev666/windows-pdf-editor)** ⭐ 1,935
   ![Python](https://img.shields.io/badge/-Python-blue)
   Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.
 
 ### 📈 Monthly Trending
 
-- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,442
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  An attempt at running GTA VI on PC
-
-- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,400
+- **[libracoder/kiri](https://github.com/libracoder/kiri)** ⭐ 14,614
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
 
-- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,420
+- **[Marvisak/VIctory](https://github.com/Marvisak/VIctory)** ⭐ 14,567
   ![Rust](https://img.shields.io/badge/-Rust-brown)
-  Plug-in media player
+  An attempt at running GTA VI on PC
 
-- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,333
+- **[janestreet/agent_skills](https://github.com/janestreet/agent_skills)** ⭐ 12,489
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Agent skills
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,660
+- **[Minireel/HGhub](https://github.com/Minireel/HGhub)** ⭐ 12,477
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Plug-in media player
+
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 11,962
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin and PowerShell.
 
-- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 9,716
+- **[trustno1-coder/VIctory-NVIDIA](https://github.com/trustno1-coder/VIctory-NVIDIA)** ⭐ 10,604
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.
 
-- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,147
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
-
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 9,065
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 9,352
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
+
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,165
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
 
 ## 🚀 Latest Releases
 
@@ -482,59 +496,59 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | 🔴 Beginner |
-| JavaScript | 🟢 Proficient |
-| TypeScript | ⚪ Planned |
+| Java | 🟡 Learning |
+| Python | ⚪ Planned |
+| JavaScript | 🟡 Learning |
+| TypeScript | 🔴 Beginner |
 | Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
+| React | 🟢 Proficient |
 | Spring Boot | ⚪ Planned |
 | Django | 🔴 Beginner |
-| Node.js | 🟡 Learning |
-| Next.js | ⚪ Planned |
+| Node.js | 🟢 Proficient |
+| Next.js | 🔴 Beginner |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
+| Penetration Testing | 🟡 Learning |
 | Web Security | 🟢 Proficient |
 | Network Security | 🟡 Learning |
-| OWASP | 🔴 Beginner |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🟢 Proficient |
-| NLP | 🔴 Beginner |
+| Machine Learning | ⚪ Planned |
+| Deep Learning | ⚪ Planned |
+| NLP | ⚪ Planned |
 | Computer Vision | 🔴 Beginner |
-| TensorFlow | 🟡 Learning |
-| PyTorch | 🟢 Proficient |
+| TensorFlow | ⚪ Planned |
+| PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
+| Docker | 🟡 Learning |
 | Kubernetes | 🟢 Proficient |
 | CI/CD | ⚪ Planned |
-| AWS | 🔴 Beginner |
-| Azure | 🟡 Learning |
+| AWS | 🟡 Learning |
+| Azure | 🔴 Beginner |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
 | Blockchain | ⚪ Planned |
-| Web3 | ⚪ Planned |
-| Cloud Computing | 🟡 Learning |
+| Web3 | 🟡 Learning |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
