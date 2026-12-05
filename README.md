@@ -46,34 +46,34 @@
 
 ### 📑 Hacker News
 
-- **[UBS: 3,302 billionaires now hold almost $20T wealth](https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html)**
-  *<p>Article URL: <a href="https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html">https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html</a></p>
-<p>Comments UR...*
-  📅 Sat, 05 Dec 2026 03:53:54 +0000
+- **[Website where an animated cat generates your password](https://www.catpassword.com)**
+  *<p>Article URL: <a href="https://www.catpassword.com">https://www.catpassword.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773516">https://news.ycombinator.com/item?id=...*
+  📅 Sat, 05 Dec 2026 13:49:49 +0000
 
-- **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)**
-  *<p><a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" rel="nofollow">https://github.com/openai/math/tree/main/preprints/Exot...*
-  📅 Sat, 05 Dec 2026 01:56:13 +0000
+- **[Why not rewrite ESLint in Rust?](https://github.com/eslint/eslint/discussions/21626)**
+  *<p>Article URL: <a href="https://github.com/eslint/eslint/discussions/21626">https://github.com/eslint/eslint/discussions/21626</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=5...*
+  📅 Sat, 05 Dec 2026 13:19:55 +0000
 
-- **[Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)**
-  *<p>Article URL: <a href="https://tinybrowser.ericc.ch/">https://tinybrowser.ericc.ch/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769304">https://news.ycombinator.com/item...*
-  📅 Sat, 05 Dec 2026 01:48:41 +0000
+- **[EmuStudio 0.50 – write and debug code on vintage computers](https://www.emustudio.net/)**
+  *<p>Article URL: <a href="https://www.emustudio.net/">https://www.emustudio.net/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773113">https://news.ycombinator.com/item?id=50...*
+  📅 Sat, 05 Dec 2026 13:07:21 +0000
 
-- **[Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)**
-  *<p>Article URL: <a href="https://andonlabs.com/evals/mmm-bench">https://andonlabs.com/evals/mmm-bench</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769052">https://news.ycom...*
-  📅 Sat, 05 Dec 2026 01:02:50 +0000
+- **[OpenAI mcpfs: MCP Filesystem Tools](https://github.com/openai/mcpfs)**
+  *<p>Article URL: <a href="https://github.com/openai/mcpfs">https://github.com/openai/mcpfs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50773105">https://news.ycombinator.com/...*
+  📅 Sat, 05 Dec 2026 13:06:08 +0000
 
-- **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)**
-  *<p>Article URL: <a href="https://echo.ls/dots-cwc/">https://echo.ls/dots-cwc/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50768834">https://news.ycombinator.com/item?id=5076...*
-  📅 Sat, 05 Dec 2026 00:32:42 +0000
+- **[OpenSSH: "switch default key type generated to ECDSA NISTP384"](https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8)**
+  *<p>Article URL: <a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692...*
+  📅 Sat, 05 Dec 2026 12:51:07 +0000
 
-- **[How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)**
-  *<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
-<p>Comments URL: <a href="https:...*
-  📅 Fri, 04 Dec 2026 22:28:51 +0000
+- **[Show HN: Post-quantum secure boot for the ESP32 and Pico 2](https://github.com/microtun/microtun-boot)**
+  *<p>Article URL: <a href="https://github.com/microtun/microtun-boot">https://github.com/microtun/microtun-boot</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50772972">https://n...*
+  📅 Sat, 05 Dec 2026 12:50:49 +0000
 
 ### 📑 TechCrunch
 
@@ -103,17 +103,13 @@
 
 ### 📑 Dev.to
 
-- **[My scheduled AI jobs had prompt files, a checkmark in the log, and zero runs](https://dev.to/phi_blankslate/my-scheduled-ai-jobs-had-prompt-files-a-checkmark-in-the-log-and-zero-runs-286j)**
-  *<p>I run the operations side of a small solo project with scheduled AI agents. One wakes up every morning and checks error counts. One runs a weekly business review. One drafts content twice a week. O...*
-  📅 Sat, 05 Dec 2026 05:17:29 +0000
+- **[What I Listen to While Coding](https://dev.to/puritanic/what-i-listen-to-while-coding-4hde)**
+  *<p>For a few years my answer to this was lo-fi. There's a whole genre engineered for it now: a cartoon girl studying at a desk in an endless loop, the same warm downtempo beat for hours. For a while i...*
+  📅 Sat, 05 Dec 2026 14:53:51 +0000
 
-- **[Gmail API message bodies are Base64URL: decode body.data once, check it against body.size, and know when format=RAW needs a second layer](https://dev.to/mind_vsdrive_30e41cb9738/gmail-api-message-bodies-are-base64url-decode-bodydata-once-check-it-against-bodysize-and-know-12fc)**
-  *<p>You call <code>users.messages.get</code>, walk <code>payload.parts</code>, find the <code>text/plain</code> part and get something like this:<br />
-</p>
-
-<div class="highlight js-code-highlight">
-<...*
-  📅 Sat, 05 Dec 2026 05:15:59 +0000
+- **[My hack: Claude thinks, DeepSeek in OpenCode does the work](https://dev.to/petrtcoi/my-hack-claude-thinks-deepseek-in-opencode-does-the-work-8d1)**
+  *<p>Most of my work is simple: build pages from ready copy, run tests, translate a UI, collect sources. If I do all of that in Claude or Codex, my limits go to routine instead of the hard problems.</p>...*
+  📅 Sat, 05 Dec 2026 14:53:46 +0000
 
 </details>
 
@@ -121,103 +117,103 @@
 
 ### 📈 Daily Trending
 
-- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** ⭐ 80
+- **[naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port)** ⭐ 320
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Fork of KytyPS5 focused on running GTA 6 on PC. Persistent shader cache, async compilation, lean Vulkan 1.3 renderer and frame pacing deliver sustained 147+ FPS on high-end hardware. Windows 10/11, SSD required. Performance, balanced and quality presets included.
+
+- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** ⭐ 248
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Fast terminal apps in TypeScript, compiled to native
 
-- **[FuchsiaLarva/jenny-mod-legacy-archive](https://github.com/FuchsiaLarva/jenny-mod-legacy-archive)** ⭐ 54
-  ![Java](https://img.shields.io/badge/-Java-orange)
-  Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.
+- **[Oiltheexemplify/ai-crypto-signals](https://github.com/Oiltheexemplify/ai-crypto-signals)** ⭐ 180
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  AI crypto signal bot for Windows. Real time entries, take profit and stop loss for BTC, ETH and top altcoins. Works as a desktop app or Telegram bot.
 
-- **[colonymartinfix/voicemod-pro-bypass](https://github.com/colonymartinfix/voicemod-pro-bypass)** ⭐ 11
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Voicemod Pro Bypass is a modified activation package designed for unlocking real-time voice modulation, custom soundboards, and premium audio filters in Voicemod without subscription checks. Streamers and gamers use this utility to alter vocal pitch, trigger sound effects during live broadcasts, and customize voice presets.
+- **[Onyxoacolander/ai-image-upscaler](https://github.com/Onyxoacolander/ai-image-upscaler)** ⭐ 178
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Free AI image upscaler for Windows. Upscale photos up to 4x with a local model. No cloud, no upload limits, no account.
 
-- **[mgram-web/monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota)** ⭐ 11
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Монетизация Telegram-бота: обязательная подписка (задания спонсоров) и показы рекламы для aiogram 3 в одном файле. 70% владельцу. Тесты, CI, MIT.
+- **[Naturalaireckon36/kaspa-gpu-miner](https://github.com/Naturalaireckon36/kaspa-gpu-miner)** ⭐ 178
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Fast GPU miner for Kaspa (KAS) with a simple Windows GUI. Supports NVIDIA and AMD cards out of the box, no config files needed.
 
-- **[PlayLocksmithStrut/cinema-4d-premium](https://github.com/PlayLocksmithStrut/cinema-4d-premium)** ⭐ 11
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Cinema 4D Premium is a 3D modeling, animation, and rendering software suite designed for creating procedural motion graphics, visual effects, and complex spatial simulations. 3D artists and motion designers use this application to sculpt digital assets, configure dynamic lighting, and render photorealistic scenes.
+- **[DiamondGrackle/crypto-arbitrage-scanner](https://github.com/DiamondGrackle/crypto-arbitrage-scanner)** ⭐ 177
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Cross exchange arbitrage scanner for Binance, Bybit, KuCoin and Gate. Finds price gaps in real time and shows the spread after fees. Windows desktop app.
 
-- **[Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO](https://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO)** ⭐ 10
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  PS3 to PS5 Recompiler Studio | Windows game preparation tool by Michele Media, powered by the PS3 to PS5 LLVM RPCS3 Recompiler core.
+- **[ObsidianPacker/crypto-grid-bot](https://github.com/ObsidianPacker/crypto-grid-bot)** ⭐ 177
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Free grid trading bot for Binance, Bybit and OKX. Simple Windows app with backtesting, auto compounding and Telegram alerts. No subscription.
 
-- **[Felix-Theodore-Zeng/guanlan-research](https://github.com/Felix-Theodore-Zeng/guanlan-research)** ⭐ 8
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  个人多市场看盘、技术分析与 AI 研究终端 · macOS / Windows / Web · MIT
-
-- **[SubstanceBolt/capcut-video-editor-latest](https://github.com/SubstanceBolt/capcut-video-editor-latest)** ⭐ 7
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  CapCut Video Editor Latest is an all-in-one video editing application designed for cutting, trimming, and enhancing multimedia clips with transitions, filters, and automated captions. Content creators and social media editors use this software to produce high-resolution videos, apply keyframe animations, and export content across platforms.
+- **[classinspectorseam/mt5-gold-scalper-ea](https://github.com/classinspectorseam/mt5-gold-scalper-ea)** ⭐ 177
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Free MT5 expert advisor for XAUUSD scalping with built in risk management and a session filter. Installs in one click on Windows.
 
 ### 📈 Weekly Trending
 
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,041
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,931
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 3,312
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 3,554
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 
-- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,459
+- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,598
   ![Python](https://img.shields.io/badge/-Python-blue)
   A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
 
-- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,224
+- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,245
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
 
-- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** ⭐ 1,161
+- **[Wangdev0/ebti](https://github.com/Wangdev0/ebti)** ⭐ 1,162
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
 
-- **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** ⭐ 1,120
+- **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** ⭐ 1,147
   ![C](https://img.shields.io/badge/-C-lightgrey)
   None
 
-- **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** ⭐ 969
+- **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** ⭐ 1,056
   ![Go](https://img.shields.io/badge/-Go-cyan)
   去你妈的限速，百度网盘不限速下载！
 
-- **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** ⭐ 932
+- **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** ⭐ 995
   ![None](https://img.shields.io/badge/-None-lightgrey)
   None
 
 ### 📈 Monthly Trending
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 14,100
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 14,269
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 12,073
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 12,251
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
 
-- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,321
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,339
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
 
-- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,478
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
-
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,041
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,931
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,293
+- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,520
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,348
   ![Python](https://img.shields.io/badge/-Python-blue)
   ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
 
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 6,695
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 6,854
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,502
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,586
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 
@@ -487,58 +483,58 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Java | ⚪ Planned |
-| Python | 🟢 Proficient |
-| JavaScript | 🟢 Proficient |
-| TypeScript | 🔴 Beginner |
+| Python | ⚪ Planned |
+| JavaScript | ⚪ Planned |
+| TypeScript | 🟢 Proficient |
 | Go | 🟡 Learning |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | ⚪ Planned |
-| Spring Boot | 🟢 Proficient |
+| React | 🔴 Beginner |
+| Spring Boot | 🟡 Learning |
 | Django | 🟡 Learning |
-| Node.js | 🔴 Beginner |
-| Next.js | ⚪ Planned |
+| Node.js | 🟡 Learning |
+| Next.js | 🔴 Beginner |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🔴 Beginner |
-| Web Security | 🟢 Proficient |
-| Network Security | 🔴 Beginner |
-| OWASP | 🔴 Beginner |
+| Web Security | 🔴 Beginner |
+| Network Security | 🟢 Proficient |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
 | Machine Learning | 🟡 Learning |
-| Deep Learning | 🔴 Beginner |
-| NLP | ⚪ Planned |
+| Deep Learning | 🟢 Proficient |
+| NLP | 🟢 Proficient |
 | Computer Vision | ⚪ Planned |
-| TensorFlow | 🔴 Beginner |
+| TensorFlow | 🟡 Learning |
 | PyTorch | 🔴 Beginner |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | 🟡 Learning |
-| CI/CD | 🔴 Beginner |
-| AWS | 🟡 Learning |
-| Azure | 🟡 Learning |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🟢 Proficient |
+| CI/CD | 🟢 Proficient |
+| AWS | 🔴 Beginner |
+| Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | ⚪ Planned |
-| Web3 | ⚪ Planned |
-| Cloud Computing | 🟡 Learning |
+| Blockchain | 🔴 Beginner |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
