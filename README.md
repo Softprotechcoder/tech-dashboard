@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 04, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 05, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,75 +46,74 @@
 
 ### 📑 Hacker News
 
-- **[C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64)**
-  *<p>Article URL: <a href="https://github.com/needlestack/lest-c64">https://github.com/needlestack/lest-c64</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50765708">https://news....*
-  📅 Fri, 04 Dec 2026 19:33:25 +0000
+- **[UBS: 3,302 billionaires now hold almost $20T wealth](https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html)**
+  *<p>Article URL: <a href="https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html">https://www.ubs.com/global/en/media/display-page-ndp/en-20261203-bar26.html</a></p>
+<p>Comments UR...*
+  📅 Sat, 05 Dec 2026 03:53:54 +0000
 
-- **[Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier)**
-  *<p>Article URL: <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></p>
-<p>Comments URL: <...*
-  📅 Fri, 04 Dec 2026 19:32:35 +0000
+- **[OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)**
+  *<p><a href="https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026" rel="nofollow">https://github.com/openai/math/tree/main/preprints/Exot...*
+  📅 Sat, 05 Dec 2026 01:56:13 +0000
 
-- **[Hafenbaron – an economic simulation in the style of 'Ports of Call'](https://amiga-news.de/en/news/AN-2026-12-00023-EN.html)**
-  *<p>Article URL: <a href="https://amiga-news.de/en/news/AN-2026-12-00023-EN.html">https://amiga-news.de/en/news/AN-2026-12-00023-EN.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/i...*
-  📅 Fri, 04 Dec 2026 19:23:31 +0000
+- **[Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)**
+  *<p>Article URL: <a href="https://tinybrowser.ericc.ch/">https://tinybrowser.ericc.ch/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769304">https://news.ycombinator.com/item...*
+  📅 Sat, 05 Dec 2026 01:48:41 +0000
 
-- **[Show HN: Plastic disk force chain simulator](https://forcechains.jkool.dev/)**
-  *<p>I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.<...*
-  📅 Fri, 04 Dec 2026 19:15:57 +0000
+- **[Make Me a Million-Bench: a benchmark where AIs build companies in the real world](https://andonlabs.com/evals/mmm-bench)**
+  *<p>Article URL: <a href="https://andonlabs.com/evals/mmm-bench">https://andonlabs.com/evals/mmm-bench</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50769052">https://news.ycom...*
+  📅 Sat, 05 Dec 2026 01:02:50 +0000
 
-- **[Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/)**
-  *<p>Article URL: <a href="https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</a></p>
-<p>Comments ...*
-  📅 Fri, 04 Dec 2026 18:28:08 +0000
+- **[My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)**
+  *<p>Article URL: <a href="https://echo.ls/dots-cwc/">https://echo.ls/dots-cwc/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50768834">https://news.ycombinator.com/item?id=5076...*
+  📅 Sat, 05 Dec 2026 00:32:42 +0000
 
-- **[Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/)**
-  *<p>Article URL: <a href="https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-cor...*
-  📅 Fri, 04 Dec 2026 18:12:51 +0000
+- **[How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)**
+  *<p>Article URL: <a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>
+<p>Comments URL: <a href="https:...*
+  📅 Fri, 04 Dec 2026 22:28:51 +0000
 
 ### 📑 TechCrunch
 
-- **[Jensen Huang’s testimony has made Nvidia’s mess a lot bigger](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)**
-  *Jensen Huang went to Capitol Hill to shut down a chip-smuggling story. and had the opposite effect....*
-  📅 Fri, 04 Dec 2026 18:52:15 +0000
+- **[In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)**
+  *Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top."...*
+  📅 Sat, 05 Dec 2026 01:29:08 +0000
 
-- **[No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)](https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/)**
-  *The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads....*
-  📅 Fri, 04 Dec 2026 14:29:53 +0000
+- **[OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)**
+  *Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving....*
+  📅 Sat, 05 Dec 2026 00:14:47 +0000
 
-- **[Data centers and startups face big changes with new permitting bill](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)**
-  *The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike....*
-  📅 Fri, 04 Dec 2026 14:14:01 +0000
+- **[Yo is back to remind us of a time when the internet was fun](https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/)**
+  *Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more....*
+  📅 Fri, 04 Dec 2026 22:22:13 +0000
 
-- **[The biggest obstacle to runaway AI is paying for compute](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)**
-  *A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive....*
-  📅 Fri, 04 Dec 2026 13:00:00 +0000
+- **[TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)**
+  *You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory....*
+  📅 Fri, 04 Dec 2026 22:07:35 +0000
 
-- **[A former textile factory in Lithuania aims to become Europe’s largest tech campus](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/)**
-  *Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow....*
-  📅 Fri, 04 Dec 2026 08:50:43 +0000
+- **[OpenAI is restricting its independent evaluators, Apollo Research exec says](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)**
+  *OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints....*
+  📅 Fri, 04 Dec 2026 21:02:42 +0000
 
-- **[T. Rowe Price raises $880M for late-stage startups](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)**
-  *T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public....*
-  📅 Fri, 04 Dec 2026 00:38:56 +0000
+- **[India gives global startup investors a clearer tax playbook after Tiger Global setback](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/)**
+  *Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India....*
+  📅 Fri, 04 Dec 2026 20:51:06 +0000
 
 ### 📑 Dev.to
 
-- **[Under the Hood of Video Editing: How XML, Python, and C++ Power Timelines (and Why Agentic Edits Are 100x Faster)](https://dev.to/hrlpavan/under-the-hood-of-video-editing-how-xml-python-and-c-power-timelines-and-why-agentic-edits-11da)**
-  *<p>Most people think of video editing as dragging colored rectangles around a dark-mode timeline in DaVinci Resolve, Premiere Pro, or Final Cut Pro.</p>
+- **[My scheduled AI jobs had prompt files, a checkmark in the log, and zero runs](https://dev.to/phi_blankslate/my-scheduled-ai-jobs-had-prompt-files-a-checkmark-in-the-log-and-zero-runs-286j)**
+  *<p>I run the operations side of a small solo project with scheduled AI agents. One wakes up every morning and checks error counts. One runs a weekly business review. One drafts content twice a week. O...*
+  📅 Sat, 05 Dec 2026 05:17:29 +0000
 
-<p>Under the hood, a Non-Linear Editor (NLE) i...*
-  📅 Fri, 04 Dec 2026 20:04:00 +0000
+- **[Gmail API message bodies are Base64URL: decode body.data once, check it against body.size, and know when format=RAW needs a second layer](https://dev.to/mind_vsdrive_30e41cb9738/gmail-api-message-bodies-are-base64url-decode-bodydata-once-check-it-against-bodysize-and-know-12fc)**
+  *<p>You call <code>users.messages.get</code>, walk <code>payload.parts</code>, find the <code>text/plain</code> part and get something like this:<br />
+</p>
 
-- **[Beyond Chatbots: How AI Agents Use APIs to Perform Real-World Tasks](https://dev.to/sumit_raghuwanshi_d405ce8/beyond-chatbots-how-ai-agents-use-apis-to-perform-real-world-tasks-2oka)**
-  *<p>AI has made it easier than ever to build applications that can understand natural language, generate content, and answer questions.</p>
-
-<p>But there's a bigger shift happening.</p>
-
-<p>We're movin...*
-  📅 Fri, 04 Dec 2026 20:03:56 +0000
+<div class="highlight js-code-highlight">
+<...*
+  📅 Sat, 05 Dec 2026 05:15:59 +0000
 
 </details>
 
@@ -122,61 +121,53 @@
 
 ### 📈 Daily Trending
 
-- **[DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS)** ⭐ 276
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.
+- **[vercel-labs/tui](https://github.com/vercel-labs/tui)** ⭐ 80
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  Fast terminal apps in TypeScript, compiled to native
 
-- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** ⭐ 220
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  An Agent Skill for making pixel art games and animations
+- **[FuchsiaLarva/jenny-mod-legacy-archive](https://github.com/FuchsiaLarva/jenny-mod-legacy-archive)** ⭐ 54
+  ![Java](https://img.shields.io/badge/-Java-orange)
+  Jenny Mod legacy archive for Minecraft Java Edition. All characters, updated Forge compatibility, and working files for 1.18 - 1.21.11.
 
-- **[NinjaStation/phonebox-pro](https://github.com/NinjaStation/phonebox-pro)** ⭐ 214
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion.
+- **[colonymartinfix/voicemod-pro-bypass](https://github.com/colonymartinfix/voicemod-pro-bypass)** ⭐ 11
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Voicemod Pro Bypass is a modified activation package designed for unlocking real-time voice modulation, custom soundboards, and premium audio filters in Voicemod without subscription checks. Streamers and gamers use this utility to alter vocal pitch, trigger sound effects during live broadcasts, and customize voice presets.
 
-- **[ForceCarpenterHearth/freellmapi-hub](https://github.com/ForceCarpenterHearth/freellmapi-hub)** ⭐ 213
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Community fork of FreeLLMAPI — 10 billion tokens per month across 87 free LLM providers behind one OpenAI-compatible /v1 endpoint, packaged as a portable Windows server and installer.
+- **[mgram-web/monetizaciya-telegram-bota](https://github.com/mgram-web/monetizaciya-telegram-bota)** ⭐ 11
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Монетизация Telegram-бота: обязательная подписка (задания спонсоров) и показы рекламы для aiogram 3 в одном файле. 70% владельцу. Тесты, CI, MIT.
 
-- **[AvalancheTurkey/Claude-BugHunter-Lite](https://github.com/AvalancheTurkey/Claude-BugHunter-Lite)** ⭐ 210
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Community fork of Claude-BugHunter — the Claude Code skill bundle for bug hunting and red-team work, trimmed to a fast 25-skill core with offline pattern packs.
+- **[PlayLocksmithStrut/cinema-4d-premium](https://github.com/PlayLocksmithStrut/cinema-4d-premium)** ⭐ 11
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Cinema 4D Premium is a 3D modeling, animation, and rendering software suite designed for creating procedural motion graphics, visual effects, and complex spatial simulations. 3D artists and motion designers use this application to sculpt digital assets, configure dynamic lighting, and render photorealistic scenes.
 
-- **[Spymcconnector/hyperframes-studio-plus](https://github.com/Spymcconnector/hyperframes-studio-plus)** ⭐ 210
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Community fork of HyperFrames — the open-source AI video editor where you write HTML and render MP4, with a bundled portable Studio app, extra render presets and batch export.
+- **[Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO](https://github.com/Michele-M-Media/PS3-TO-PS5-RECOMPILER-STUDIO)** ⭐ 10
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  PS3 to PS5 Recompiler Studio | Windows game preparation tool by Michele Media, powered by the PS3 to PS5 LLVM RPCS3 Recompiler core.
 
-- **[scarletdonorhovel/kiri-agent-extended](https://github.com/scarletdonorhovel/kiri-agent-extended)** ⭐ 210
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.
+- **[Felix-Theodore-Zeng/guanlan-research](https://github.com/Felix-Theodore-Zeng/guanlan-research)** ⭐ 8
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  个人多市场看盘、技术分析与 AI 研究终端 · macOS / Windows / Web · MIT
 
-- **[CityChampionBoutique/orca-community](https://github.com/CityChampionBoutique/orca-community)** ⭐ 210
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Community fork of Orca — run a fleet of coding agents (Claude Code, Codex, Grok, Agy) on your own subscriptions, across desktop, mobile and remote runtimes.
+- **[SubstanceBolt/capcut-video-editor-latest](https://github.com/SubstanceBolt/capcut-video-editor-latest)** ⭐ 7
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  CapCut Video Editor Latest is an all-in-one video editing application designed for cutting, trimming, and enhancing multimedia clips with transitions, filters, and automated captions. Content creators and social media editors use this software to produce high-resolution videos, apply keyframe animations, and export content across platforms.
 
 ### 📈 Weekly Trending
 
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 7,439
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,041
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 3,077
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 3,312
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 
-- **[Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go)** ⭐ 2,276
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机
-
-- **[lobomfz/VIctory-xmem](https://github.com/lobomfz/VIctory-xmem)** ⭐ 2,056
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  None
-
-- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,330
+- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,459
   ![Python](https://img.shields.io/badge/-Python-blue)
   A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
 
-- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,210
+- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,224
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
 
@@ -184,41 +175,49 @@
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.
 
-- **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** ⭐ 1,095
+- **[EchoStretch/kstuff-ng](https://github.com/EchoStretch/kstuff-ng)** ⭐ 1,120
   ![C](https://img.shields.io/badge/-C-lightgrey)
+  None
+
+- **[Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk)** ⭐ 969
+  ![Go](https://img.shields.io/badge/-Go-cyan)
+  去你妈的限速，百度网盘不限速下载！
+
+- **[MiniMax-AI/MiniMax-M4](https://github.com/MiniMax-AI/MiniMax-M4)** ⭐ 932
+  ![None](https://img.shields.io/badge/-None-lightgrey)
   None
 
 ### 📈 Monthly Trending
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 13,914
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 14,100
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 11,929
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 12,073
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
 
-- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,313
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,321
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
 
-- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,438
+- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,478
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 7,439
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 8,041
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,258
+- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,293
   ![Python](https://img.shields.io/badge/-Python-blue)
   ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
 
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 6,621
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 6,695
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,418
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,502
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 
@@ -487,11 +486,11 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
-| Python | ⚪ Planned |
-| JavaScript | 🔴 Beginner |
-| TypeScript | ⚪ Planned |
-| Go | 🟢 Proficient |
+| Java | ⚪ Planned |
+| Python | 🟢 Proficient |
+| JavaScript | 🟢 Proficient |
+| TypeScript | 🔴 Beginner |
+| Go | 🟡 Learning |
 
 ### Frameworks
 
@@ -500,46 +499,46 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | React | ⚪ Planned |
 | Spring Boot | 🟢 Proficient |
 | Django | 🟡 Learning |
-| Node.js | 🟡 Learning |
-| Next.js | 🟢 Proficient |
+| Node.js | 🔴 Beginner |
+| Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟢 Proficient |
-| Web Security | 🟡 Learning |
-| Network Security | 🟡 Learning |
-| OWASP | 🟡 Learning |
+| Penetration Testing | 🔴 Beginner |
+| Web Security | 🟢 Proficient |
+| Network Security | 🔴 Beginner |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟢 Proficient |
-| Deep Learning | 🟢 Proficient |
-| NLP | 🔴 Beginner |
-| Computer Vision | 🟢 Proficient |
+| Machine Learning | 🟡 Learning |
+| Deep Learning | 🔴 Beginner |
+| NLP | ⚪ Planned |
+| Computer Vision | ⚪ Planned |
 | TensorFlow | 🔴 Beginner |
-| PyTorch | 🟢 Proficient |
+| PyTorch | 🔴 Beginner |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
-| Kubernetes | ⚪ Planned |
-| CI/CD | 🟡 Learning |
+| Docker | 🟢 Proficient |
+| Kubernetes | 🟡 Learning |
+| CI/CD | 🔴 Beginner |
 | AWS | 🟡 Learning |
-| Azure | ⚪ Planned |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
 | Blockchain | ⚪ Planned |
-| Web3 | 🟢 Proficient |
-| Cloud Computing | ⚪ Planned |
+| Web3 | ⚪ Planned |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
@@ -557,7 +556,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 04, 2026
+**Last Updated:** December 05, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
