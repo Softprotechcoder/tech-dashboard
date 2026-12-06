@@ -46,71 +46,69 @@
 
 ### 📑 Hacker News
 
-- **[LLM UI Smells and How to Avoid Them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb)**
-  *<p>Article URL: <a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</a></p>
-<p>Comments URL: <a href="https://news.y...*
-  📅 Sun, 06 Dec 2026 13:36:11 +0000
+- **[Claude now burns your own tokens preparing bug reports for Anthropic](https://twitter.com/game00dev/status/2129709935953076495)**
+  *<p>Article URL: <a href="https://twitter.com/game00dev/status/2129709935953076495">https://twitter.com/game00dev/status/2129709935953076495</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.c...*
+  📅 Sun, 06 Dec 2026 22:53:09 +0000
 
-- **[An Antikythera Field Trip](https://analogue.press/p/an-antikythera-field-trip)**
-  *<p>Article URL: <a href="https://analogue.press/p/an-antikythera-field-trip">https://analogue.press/p/an-antikythera-field-trip</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=5...*
-  📅 Sun, 06 Dec 2026 12:57:20 +0000
+- **[Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts](https://twitter.com/rohanpaul_ai/status/2128994665320079536)**
+  *<p>Article URL: <a href="https://twitter.com/rohanpaul_ai/status/2128994665320079536">https://twitter.com/rohanpaul_ai/status/2128994665320079536</a></p>
+<p>Comments URL: <a href="https://news.ycombin...*
+  📅 Sun, 06 Dec 2026 22:32:45 +0000
 
-- **[Local models are good enough now](https://www.potluria.com/blog/local-models-are-good-enough-now)**
-  *<p>Article URL: <a href="https://www.potluria.com/blog/local-models-are-good-enough-now">https://www.potluria.com/blog/local-models-are-good-enough-now</a></p>
-<p>Comments URL: <a href="https://news.y...*
-  📅 Sun, 06 Dec 2026 12:32:50 +0000
+- **[Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/)**
+  *<p>Article URL: <a href="https://raemond.com/enigma/">https://raemond.com/enigma/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788058">https://news.ycombinator.com/item?id=...*
+  📅 Sun, 06 Dec 2026 21:36:50 +0000
 
-- **[Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)**
-  *<p>Article URL: <a href="https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m">https://tldrdailynews.com/n...*
-  📅 Sun, 06 Dec 2026 07:53:47 +0000
+- **[Lisp machines refuse to stay consigned to the parentheses of history](https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377)**
+  *<p>Article URL: <a href="https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377">https://www.theregister.com/os-platforms/2026...*
+  📅 Sun, 06 Dec 2026 21:36:40 +0000
 
-- **[Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)**
-  *<p>Article URL: <a href="https://00f.net/2026/12/04/minisign2/">https://00f.net/2026/12/04/minisign2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50781605">https://news.ycom...*
-  📅 Sun, 06 Dec 2026 06:49:14 +0000
+- **[Open source firmware for MediaTek MT7601U USB WiFi cards](https://github.com/matu6968/open-mt7601u-fw)**
+  *<p>Article URL: <a href="https://github.com/matu6968/open-mt7601u-fw">https://github.com/matu6968/open-mt7601u-fw</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50788025">https...*
+  📅 Sun, 06 Dec 2026 21:33:36 +0000
 
-- **[WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)**
-  *<p>Article URL: <a href="https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812">https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812</a></p>
-<p>Comments URL: <a ...*
-  📅 Sun, 06 Dec 2026 06:12:48 +0000
+- **[Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU](http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html)**
+  *<p>Article URL: <a href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html">http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux...*
+  📅 Sun, 06 Dec 2026 21:29:40 +0000
 
 ### 📑 TechCrunch
 
-- **[OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
-  *OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies....*
-  📅 Sat, 05 Dec 2026 20:22:40 +0000
+- **[Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)**
+  *Anything is recommending that its app-building customers migrate to rival Replit....*
+  📅 Sun, 06 Dec 2026 21:42:49 +0000
 
-- **[YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)**
-  *YouTube stopped short of removing or fully demonetizing AI-generated music....*
-  📅 Sat, 05 Dec 2026 18:51:03 +0000
+- **[SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)**
+  *This was probably inevitable....*
+  📅 Sun, 06 Dec 2026 21:03:40 +0000
 
-- **[XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package](https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/)**
-  *The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors....*
-  📅 Sat, 05 Dec 2026 17:00:00 +0000
+- **[Attorney General Todd Blanche doesn’t think Nvidia committed any crimes](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)**
+  *The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia....*
+  📅 Sun, 06 Dec 2026 20:29:22 +0000
 
-- **[Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
-  *Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony....*
-  📅 Sat, 05 Dec 2026 16:45:11 +0000
+- **[TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)**
+  *Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....*
+  📅 Sun, 06 Dec 2026 17:05:00 +0000
 
-- **[Pebble’s $75 ring puts AI agents at your fingertips](https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/)**
-  *Pebble's Index 01 can take good notes and reminders, even if you don't use AI....*
-  📅 Sat, 05 Dec 2026 16:15:00 +0000
+- **[Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)**
+  *Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”...*
+  📅 Sun, 06 Dec 2026 16:32:36 +0000
 
-- **[8 more iPhone Duo apps that put its foldable screen to good use](https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/)**
-  *With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable....*
-  📅 Sat, 05 Dec 2026 15:18:36 +0000
+- **[Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/)**
+  *Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out....*
+  📅 Sun, 06 Dec 2026 16:00:00 +0000
 
 ### 📑 Dev.to
 
-- **[How I built Monet 100: walking on water through Monet's paintings with Blender and Three.js](https://dev.to/galiy/how-i-built-monet-100-walking-on-water-through-monets-paintings-with-blender-and-threejs-5b5g)**
-  *<p>Claude Monet died at Giverny on 5 December 1926. For the centenary I made <strong><a href="https://100yearsmonet.com" rel="noopener noreferrer">Monet 100</a></strong>: a 3D gallery where you step t...*
-  📅 Sun, 06 Dec 2026 14:45:13 +0000
+- **[Idempotency Keys: The Small Detail That Saves Money in AI Video APIs](https://dev.to/xiao_lin_d3a217fb49d23f1b/idempotency-keys-the-small-detail-that-saves-money-in-ai-video-apis-hn4)**
+  *<p>One of the easiest ways to accidentally double-charge users in an AI video API is a naive retry. The submit call times out, you retry, and the upstream created two tasks. Both generate. Both cost m...*
+  📅 Sun, 06 Dec 2026 23:36:01 +0000
 
-- **[DriftWatch: Real-Time Embedding Space Telemetry & Silent Model Regression Detector for Production AI](https://dev.to/malvintnw/driftwatch-real-time-embedding-space-telemetry-silent-model-regression-detector-for-production-ai-nhe)**
-  *<p>Inspiration<br />
-When a traditional microservice breaks, HTTP error rates spike and alerts fire immediately. When a production AI pipeline degrades—because an upstream provider silently updated a ...*
-  📅 Sun, 06 Dec 2026 14:43:46 +0000
+- **[How to use Kimi for coding in the terminal](https://dev.to/minni_ai_6a6a4aea3b37c7ec/how-to-use-kimi-for-coding-in-the-terminal-333p)**
+  *<p>To code with Kimi you need two things: a key from a provider that hosts the model, and a coding agent that lets you pick it. Kimi K3.1 Pro is hosted by NVIDIA and OpenRouter under the name moonshot...*
+  📅 Sun, 06 Dec 2026 23:32:41 +0000
 
 </details>
 
@@ -118,103 +116,103 @@ When a traditional microservice breaks, HTTP error rates spike and alerts fire i
 
 ### 📈 Daily Trending
 
-- **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** ⭐ 304
-  ![PowerShell](https://img.shields.io/badge/-PowerShell-lightgrey)
-  Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
-
-- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐ 131
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐ 640
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Game-Anything: Play Games. Learn Anything
 
-- **[huami1314/WCLab](https://github.com/huami1314/WCLab)** ⭐ 92
-  ![Objective-C](https://img.shields.io/badge/-Objective-C-lightgrey)
+- **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** ⭐ 541
+  ![PowerShell](https://img.shields.io/badge/-PowerShell-lightgrey)
+  Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+
+- **[huami1314/WCLab](https://github.com/huami1314/WCLab)** ⭐ 135
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   微信实验室：在 iPhone 上开关微信灰度实验，不注入、不重签、不越狱
 
-- **[Phasekruwrath/Dify-Ai-Webui-Portable](https://github.com/Phasekruwrath/Dify-Ai-Webui-Portable)** ⭐ 64
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Dify Ai Webui provides a portable Windows x64 package with local configuration, an optional overlay, and remappable hotkeys.
+- **[sustawsenttechnologies/.code](https://github.com/sustawsenttechnologies/.code)** ⭐ 122
+  ![C#](https://img.shields.io/badge/-C#-lightgrey)
+  .code 18 (2018) is a complete development environment for Windows. Write, build, run and package applications in 16 languages from one IDE, with native compilers, a professional code editor, managed toolchains and an installer that keeps everything up to date.
 
-- **[Toothulcompact/Flux-Local-Ai-Portable](https://github.com/Toothulcompact/Flux-Local-Ai-Portable)** ⭐ 63
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Flux Local Ai provides a portable Windows x64 distribution with an optional overlay, configurable keys, and local settings management.
+- **[Aditya1404Sal/wasmdroid](https://github.com/Aditya1404Sal/wasmdroid)** ⭐ 109
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.
 
-- **[Colorsuihaul/Atlasos-Playbook-Windows-Setup](https://github.com/Colorsuihaul/Atlasos-Playbook-Windows-Setup)** ⭐ 63
+- **[d3xvn/pawn](https://github.com/d3xvn/pawn)** ⭐ 109
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark
+
+- **[Colorsuihaul/Atlasos-Playbook-Windows-Setup](https://github.com/Colorsuihaul/Atlasos-Playbook-Windows-Setup)** ⭐ 103
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Atlasos Playbook Setup offers a Windows x64 package with local profiles, optional backups, and configurable access controls.
 
-- **[grademidgegravity/Matcha-External-Executor](https://github.com/grademidgegravity/Matcha-External-Executor)** ⭐ 63
+- **[grademidgegravity/Matcha-External-Executor](https://github.com/grademidgegravity/Matcha-External-Executor)** ⭐ 103
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Matcha External Executor is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration management.
 
-- **[TopDeliverer/Flux-Local-Ai-Windows](https://github.com/TopDeliverer/Flux-Local-Ai-Windows)** ⭐ 63
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeys, an optional on-screen panel, and local profiles.
-
 ### 📈 Weekly Trending
 
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 10,796
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 11,179
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[gamingwithhomie/larp](https://github.com/gamingwithhomie/larp)** ⭐ 4,265
+- **[gamingwithhomie/larp](https://github.com/gamingwithhomie/larp)** ⭐ 5,695
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
 
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 4,142
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 4,429
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
 
-- **[openai/mcpfs](https://github.com/openai/mcpfs)** ⭐ 2,296
+- **[openai/mcpfs](https://github.com/openai/mcpfs)** ⭐ 2,547
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   MCP Filesystem Tools
 
-- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,692
+- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,715
   ![Python](https://img.shields.io/badge/-Python-blue)
   A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
 
-- **[rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api)** ⭐ 1,446
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.
+- **[ibelick/skills](https://github.com/ibelick/skills)** ⭐ 1,709
+  ![Markdown](https://img.shields.io/badge/-Markdown-lightgrey)
+  Making things with agents.
 
-- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** ⭐ 1,419
+- **[okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon)** ⭐ 1,574
   ![None](https://img.shields.io/badge/-None-lightgrey)
   AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.
 
-- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,283
+- **[paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh)** ⭐ 1,289
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
 
 ### 📈 Monthly Trending
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 14,578
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 14,683
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
-- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 12,820
+- **[ersinkoc/phonebox](https://github.com/ersinkoc/phonebox)** ⭐ 13,097
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.
 
-- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 10,797
+- **[wrong-nebula/forma](https://github.com/wrong-nebula/forma)** ⭐ 11,179
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,373
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,382
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
 
-- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,635
+- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,678
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
-- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,455
+- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,477
   ![Python](https://img.shields.io/badge/-Python-blue)
   ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
 
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 7,229
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 7,332
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,767
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 6,809
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 
@@ -483,58 +481,58 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | ⚪ Planned |
-| Python | 🟡 Learning |
+| Java | 🟢 Proficient |
+| Python | ⚪ Planned |
 | JavaScript | ⚪ Planned |
 | TypeScript | ⚪ Planned |
-| Go | 🟢 Proficient |
+| Go | 🔴 Beginner |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
-| Spring Boot | 🟢 Proficient |
+| React | 🔴 Beginner |
+| Spring Boot | 🟡 Learning |
 | Django | ⚪ Planned |
-| Node.js | ⚪ Planned |
-| Next.js | 🟡 Learning |
+| Node.js | 🔴 Beginner |
+| Next.js | 🔴 Beginner |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | ⚪ Planned |
-| Web Security | 🟡 Learning |
-| Network Security | 🟡 Learning |
-| OWASP | ⚪ Planned |
+| Web Security | 🟢 Proficient |
+| Network Security | 🔴 Beginner |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
 | Machine Learning | ⚪ Planned |
-| Deep Learning | ⚪ Planned |
-| NLP | ⚪ Planned |
+| Deep Learning | 🔴 Beginner |
+| NLP | 🟡 Learning |
 | Computer Vision | ⚪ Planned |
-| TensorFlow | ⚪ Planned |
-| PyTorch | 🔴 Beginner |
+| TensorFlow | 🟡 Learning |
+| PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | 🟢 Proficient |
-| CI/CD | 🟢 Proficient |
-| AWS | 🟡 Learning |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🟡 Learning |
+| CI/CD | 🔴 Beginner |
+| AWS | 🟢 Proficient |
 | Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🔴 Beginner |
-| Web3 | 🟢 Proficient |
+| Blockchain | ⚪ Planned |
+| Web3 | 🟡 Learning |
 | Cloud Computing | 🟢 Proficient |
 
 </details>
