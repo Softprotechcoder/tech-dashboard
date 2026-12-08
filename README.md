@@ -19,8 +19,8 @@
 
 | Metric | Count |
 |--------|-------|
-| 📰 Latest News Articles | 26 |
-| 🔥 Trending Repositories | 0 |
+| 📰 Latest News Articles | 16 |
+| 🔥 Trending Repositories | 45 |
 | 🎯 Latest Releases | 10 |
 | 🎯 Learning Goals | 4 |
 
@@ -44,80 +44,175 @@
 <details>
 <summary>Click to expand latest tech news</summary>
 
-### 📑 Hacker News
-
-- **[Alpöge Claims Claude Helped Prove the Abc Conjecture: Claimed vs. Verified](https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026)**
-  *<p>Article URL: <a href="https://explainx.ai/blog/levent-alpoge-abc-conjecture-vojta-claude-lean-statements-only-claimed-vs-verified-december-2026">https://explainx.ai/blog/levent-alpoge-abc-conjectur...*
-  📅 Tue, 08 Dec 2026 04:07:12 +0000
-
-- **[Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)**
-  *<p>Article URL: <a href="https://zhoujingyu.com/nedo/">https://zhoujingyu.com/nedo/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803387">https://news.ycombinator.com/item?i...*
-  📅 Tue, 08 Dec 2026 02:03:23 +0000
-
-- **[Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)**
-  *<p>Article URL: <a href="https://postbirdapp.com/">https://postbirdapp.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803342">https://news.ycombinator.com/item?id=508033...*
-  📅 Tue, 08 Dec 2026 01:55:52 +0000
-
-- **[Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)**
-  *<p>Article URL: <a href="https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/">https://techcrunch.com/2026/12/07/allstate-ceo-says-widesprea...*
-  📅 Tue, 08 Dec 2026 01:43:08 +0000
-
-- **[Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)**
-  *<p>Article URL: <a href="https://mrbruh.com/zoom/">https://mrbruh.com/zoom/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50803168">https://news.ycombinator.com/item?id=508031...*
-  📅 Tue, 08 Dec 2026 01:32:55 +0000
-
-- **[Sidewalk Archive: How has ordinary life changed since the earliest films?](https://www.sidewalkarchive.com)**
-  *<p>Article URL: <a href="https://www.sidewalkarchive.com">https://www.sidewalkarchive.com</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50802780">https://news.ycombinator.com/...*
-  📅 Tue, 08 Dec 2026 00:42:03 +0000
-
 ### 📑 TechCrunch
 
-- **[Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)**
-  *Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery....*
-  📅 Mon, 07 Dec 2026 23:21:34 +0000
+- **[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)**
+  *The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States....*
+  📅 Tue, 08 Dec 2026 17:00:38 +0000
 
-- **[Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)**
-  *In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack....*
-  📅 Mon, 07 Dec 2026 21:52:18 +0000
+- **[Google’s new image model Nano Banana 3 brings nondestructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)**
+  *The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns....*
+  📅 Tue, 08 Dec 2026 17:00:00 +0000
 
-- **[Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)**
-  *DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024....*
-  📅 Mon, 07 Dec 2026 21:23:35 +0000
+- **[A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)**
+  *Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers....*
+  📅 Tue, 08 Dec 2026 16:41:00 +0000
 
-- **[Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)**
-  *The new label doesn't indicate that there was no or minimal use of AI in the creation process....*
-  📅 Mon, 07 Dec 2026 20:00:00 +0000
+- **[Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)**
+  *Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them...*
+  📅 Tue, 08 Dec 2026 16:00:00 +0000
 
-- **[Meet the quantum diamond microscope — it could soon peer inside your brain](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)**
-  *Lucid Matter is developing a quantum diamond microscope capable of detecting electrical signals inside the brain with unprecedented speed....*
-  📅 Mon, 07 Dec 2026 19:56:22 +0000
+- **[Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)**
+  *SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more....*
+  📅 Tue, 08 Dec 2026 16:00:00 +0000
 
-- **[Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/)**
-  *Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time announcing plans to launch in 50 communities across 10 major U.S. metropolitan areas in 2027....*
-  📅 Mon, 07 Dec 2026 18:39:09 +0000
+- **[Nvidia keeps finding out about chip diversion from journalists](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/)**
+  *Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025...*
+  📅 Tue, 08 Dec 2026 15:47:40 +0000
 
 ### 📑 Dev.to
 
-- **[Spec-first was slow for my game. Writing the specs as I built wasn't](https://dev.to/alexei_pogrebtsov_5480860/spec-first-was-slow-for-my-game-writing-the-specs-as-i-built-wasnt-5enb)**
-  *<p><em>In my last post I argued for keeping decisions in the documents. Then I built a small game both ways, and found that when you write them matters as much as where.</em></p>
+- **[Accessibility statements under the EAA: the model layout vs what Annex V actually asks](https://dev.to/tabstopkit/accessibility-statements-under-the-eaa-the-model-layout-vs-what-annex-v-actually-asks-4i8a)**
+  *<p>Many teams were told "you need an accessibility statement" when the European Accessibility Act (EAA) started applying, and then found two different things being called by that name. Here is what ea...*
+  📅 Tue, 08 Dec 2026 17:20:30 +0000
 
-<h2>
+- **[Chrome DevTools MCP: 62k Stars and a Real Security Hole](https://dev.to/dishant0406/chrome-devtools-mcp-62k-stars-and-a-real-security-hole-25m)**
+  *<p>62,116 stars. 5,258 forks. Apache 2.0.</p>
+
+<p>That is a Google repo with more stars than most funded developer tools will ever see, and it does one narrow thing: it lets your coding agent drive a ...*
+  📅 Tue, 08 Dec 2026 17:20:10 +0000
+
+- **[Node.js Media Search: Rejecting Oversized Uploads Before Portable Tagging](https://dev.to/fitzgeraldblake3561/nodejs-media-search-rejecting-oversized-uploads-before-portable-tagging-10id)**
+  *<p>A media library needs searchable tags, but its upload handler must make an admission decision before starting the work that produces them. Otherwise, a file that should have been rejected can still...*
+  📅 Tue, 08 Dec 2026 17:19:28 +0000
+
+- **[How We Built a Simple CRM for Indian Small Businesses (PHP + MySQL, No Framework)](https://dev.to/roxynos/how-we-built-a-simple-crm-for-indian-small-businesses-php-mysql-no-framework-43hp)**
+  *<p>Small shops, clinics and coaching centres in India usually find Zoho or HubSpot too heavy. Their customers live on WhatsApp, their records live in a notebook, and nobody has time for a long setup. ...*
+  📅 Tue, 08 Dec 2026 17:18:44 +0000
+
+- **[Day 32: Matching a Photo by GPS, Waiting for a Flight Sale, and Stopping at a Receipt CAPTCHA](https://dev.to/yoonjikimkr/day-32-matching-a-photo-by-gps-waiting-for-a-flight-sale-and-stopping-at-a-receipt-captcha-2gn5)**
+  *<h1>
   
   
-  I did i...*
-  📅 Tue, 08 Dec 2026 05:54:38 +0000
+  Day 32: Matching a Photo by GPS, Waiting for a Flight Sale, and Stopping at a Receipt CAPTCHA
+</h1>
 
-- **[Building a Hint-First iPad -> AI Study Loop (and an Open Handwritten STEM Benchmark)](https://dev.to/bradleybrewington/building-a-hint-first-ipad-ai-study-loop-and-an-open-handwritten-stem-benchmark-4iak)**
-  *<p>Students who solve math, physics, engineering, or chemistry problems on an iPad with an Apple Pencil run into two recurring friction points when bringing ChatGPT, Claude, or coding agents into thei...*
-  📅 Tue, 08 Dec 2026 05:54:35 +0000
+<blockquote>
+<p>"Waiting for the sale."</p>
+</blockquote>
+
+<p>Two words, sent from a m...*
+  📅 Tue, 08 Dec 2026 17:17:57 +0000
+
+- **[Designing a Post-Quantum Virtual Data Room: On-Device AES-256-GCM, ML-KEM-768, and Split Intel SGX Keys](https://dev.to/mickal_xenon_ed6678eaacb/designing-a-post-quantum-virtual-data-room-on-device-aes-256-gcm-ml-kem-768-and-split-intel-sgx-4eoh)**
+  *<p>Most virtual data rooms (VDRs) solve access control at the application layer while still holding the decryption keys on the vendor's servers. That model works for short-lived marketing decks, yet i...*
+  📅 Tue, 08 Dec 2026 17:17:48 +0000
 
 </details>
 
 ## 🔥 Trending Repositories
+
+### 📈 Daily Trending
+
+- **[veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript)** ⭐ 242
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.
+
+- **[veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript)** ⭐ 242
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.
+
+- **[veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python)** ⭐ 241
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.
+
+- **[veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python)** ⭐ 241
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.
+
+- **[veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript)** ⭐ 241
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.
+
+- **[veristack-ai/synthetic-test-documents-api-python](https://github.com/veristack-ai/synthetic-test-documents-api-python)** ⭐ 241
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.
+
+- **[antostanislav/Dota1Guide](https://github.com/antostanislav/Dota1Guide)** ⭐ 113
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  dota2, dota2helper, Dota2help, dotahelper, dota2guide, dota community, learn dota, dota users, dota help, dota experts, dota2 offline guide, dota manual guide
+
+- **[antostanislav/Dota2Guide](https://github.com/antostanislav/Dota2Guide)** ⭐ 104
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  dota2, dota2helper, Dota2help, dotahelper, dota2guide, dota community, learn dota, dota users, dota help, dota experts, dota2 offline guide,  dota manual guide
+
+### 📈 Weekly Trending
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 13,667
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 11,404
+  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
+  larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+
+- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 5,635
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
+
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐ 3,442
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Game-Anything: Play Games. Learn Anything
+
+- **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** ⭐ 2,278
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  None
+
+- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** ⭐ 1,879
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  An Agent Skill for making pixel art games and animations
+
+- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,868
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
+
+- **[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)** ⭐ 1,381
+  ![Lean](https://img.shields.io/badge/-Lean-lightgrey)
+  Open collection of machine-checked mathematical and computer science formalizations in Lean 4
+
+### 📈 Monthly Trending
+
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 15,200
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 13,667
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 11,404
+  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
+  larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
+
+- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,440
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
+
+- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,916
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** ⭐ 7,710
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.
+
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 7,697
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  None
+
+- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,646
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
 
 ## 🚀 Latest Releases
 
@@ -384,41 +479,41 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
-| Python | ⚪ Planned |
-| JavaScript | 🟡 Learning |
-| TypeScript | 🔴 Beginner |
+| Java | ⚪ Planned |
+| Python | 🟡 Learning |
+| JavaScript | 🔴 Beginner |
+| TypeScript | 🟢 Proficient |
 | Go | 🟡 Learning |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
-| Spring Boot | 🟢 Proficient |
+| React | 🟡 Learning |
+| Spring Boot | 🔴 Beginner |
 | Django | ⚪ Planned |
-| Node.js | 🔴 Beginner |
+| Node.js | 🟢 Proficient |
 | Next.js | 🟢 Proficient |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟡 Learning |
-| Web Security | 🟢 Proficient |
-| Network Security | 🟡 Learning |
+| Penetration Testing | 🔴 Beginner |
+| Web Security | 🟡 Learning |
+| Network Security | 🟢 Proficient |
 | OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | ⚪ Planned |
+| Machine Learning | 🟡 Learning |
 | Deep Learning | ⚪ Planned |
-| NLP | 🔴 Beginner |
-| Computer Vision | ⚪ Planned |
-| TensorFlow | 🔴 Beginner |
-| PyTorch | ⚪ Planned |
+| NLP | 🟡 Learning |
+| Computer Vision | 🔴 Beginner |
+| TensorFlow | ⚪ Planned |
+| PyTorch | 🔴 Beginner |
 
 ### Devops
 
@@ -426,17 +521,17 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | Docker | 🟡 Learning |
 | Kubernetes | 🟡 Learning |
-| CI/CD | ⚪ Planned |
-| AWS | 🔴 Beginner |
+| CI/CD | 🔴 Beginner |
+| AWS | ⚪ Planned |
 | Azure | 🟢 Proficient |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟡 Learning |
+| Blockchain | 🟢 Proficient |
 | Web3 | 🟡 Learning |
-| Cloud Computing | ⚪ Planned |
+| Cloud Computing | 🟢 Proficient |
 
 </details>
 
