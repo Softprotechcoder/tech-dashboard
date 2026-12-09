@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 08, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 09, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -19,7 +19,7 @@
 
 | Metric | Count |
 |--------|-------|
-| 📰 Latest News Articles | 16 |
+| 📰 Latest News Articles | 26 |
 | 🔥 Trending Repositories | 45 |
 | 🎯 Latest Releases | 10 |
 | 🎯 Learning Goals | 4 |
@@ -44,69 +44,91 @@
 <details>
 <summary>Click to expand latest tech news</summary>
 
+### 📑 Hacker News
+
+- **[GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)**
+  *<p><a href="https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx" rel="nofollow">https://investor.gamestop.com/news-releases/news-de...*
+  📅 Wed, 09 Dec 2026 00:32:14 +0000
+
+- **[After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)**
+  *<p>Article URL: <a href="https://www.science.org/content/blog-post/after-lead-detonation-iowa">https://www.science.org/content/blog-post/after-lead-detonation-iowa</a></p>
+<p>Comments URL: <a href="ht...*
+  📅 Tue, 08 Dec 2026 20:58:32 +0000
+
+- **[Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)**
+  *<p>Article URL: <a href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p>
+<p...*
+  📅 Tue, 08 Dec 2026 20:39:37 +0000
+
+- **[Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)**
+  *<p>Article URL: <a href="https://web.eecs.umich.edu/~paulgrub/essay.html">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=5081367...*
+  📅 Tue, 08 Dec 2026 19:57:30 +0000
+
+- **[Vega](https://www.nianticspatial.com/blog/vega)**
+  *<p>Article URL: <a href="https://www.nianticspatial.com/blog/vega">https://www.nianticspatial.com/blog/vega</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50813095">https://new...*
+  📅 Tue, 08 Dec 2026 19:19:10 +0000
+
+- **[A.I. may threaten vital tool for digital security, NSA fears](https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ)**
+  *<p><a href="https://archive.ph/aWuLs" rel="nofollow">https://archive.ph/aWuLs</a></p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50812735">https://news.ycombinator.com/item?...*
+  📅 Tue, 08 Dec 2026 18:55:56 +0000
+
 ### 📑 TechCrunch
 
-- **[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)**
-  *The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States....*
-  📅 Tue, 08 Dec 2026 17:00:38 +0000
+- **[Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)**
+  *A whole list of reasons killed the merger. Even so, these companies will continue to get closer....*
+  📅 Tue, 08 Dec 2026 23:54:44 +0000
 
-- **[Google’s new image model Nano Banana 3 brings nondestructive editing chops with support for layers](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/)**
-  *The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns....*
-  📅 Tue, 08 Dec 2026 17:00:00 +0000
+- **[Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)**
+  *Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation ...*
+  📅 Tue, 08 Dec 2026 23:06:51 +0000
 
-- **[A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/)**
-  *Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer, and rapidly signing big-name customers....*
-  📅 Tue, 08 Dec 2026 16:41:00 +0000
+- **[Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)**
+  *Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear....*
+  📅 Tue, 08 Dec 2026 22:54:27 +0000
 
-- **[Nothing’s $199 notetaking earbuds is the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/)**
-  *Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them...*
-  📅 Tue, 08 Dec 2026 16:00:00 +0000
+- **[Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/)**
+  *Artists’ music videos will continue to be accessible through their official YouTube channels....*
+  📅 Tue, 08 Dec 2026 21:26:35 +0000
 
-- **[Nori launches an AI agent to help families manage their everyday lives](https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/)**
-  *SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more....*
-  📅 Tue, 08 Dec 2026 16:00:00 +0000
+- **[Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/)**
+  *Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away....*
+  📅 Tue, 08 Dec 2026 21:20:00 +0000
 
-- **[Nvidia keeps finding out about chip diversion from journalists](https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/)**
-  *Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025...*
-  📅 Tue, 08 Dec 2026 15:47:40 +0000
+- **[Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)**
+  *“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think th...*
+  📅 Tue, 08 Dec 2026 20:32:13 +0000
 
 ### 📑 Dev.to
 
-- **[Accessibility statements under the EAA: the model layout vs what Annex V actually asks](https://dev.to/tabstopkit/accessibility-statements-under-the-eaa-the-model-layout-vs-what-annex-v-actually-asks-4i8a)**
-  *<p>Many teams were told "you need an accessibility statement" when the European Accessibility Act (EAA) started applying, and then found two different things being called by that name. Here is what ea...*
-  📅 Tue, 08 Dec 2026 17:20:30 +0000
-
-- **[Chrome DevTools MCP: 62k Stars and a Real Security Hole](https://dev.to/dishant0406/chrome-devtools-mcp-62k-stars-and-a-real-security-hole-25m)**
-  *<p>62,116 stars. 5,258 forks. Apache 2.0.</p>
-
-<p>That is a Google repo with more stars than most funded developer tools will ever see, and it does one narrow thing: it lets your coding agent drive a ...*
-  📅 Tue, 08 Dec 2026 17:20:10 +0000
-
-- **[Node.js Media Search: Rejecting Oversized Uploads Before Portable Tagging](https://dev.to/fitzgeraldblake3561/nodejs-media-search-rejecting-oversized-uploads-before-portable-tagging-10id)**
-  *<p>A media library needs searchable tags, but its upload handler must make an admission decision before starting the work that produces them. Otherwise, a file that should have been rejected can still...*
-  📅 Tue, 08 Dec 2026 17:19:28 +0000
-
-- **[How We Built a Simple CRM for Indian Small Businesses (PHP + MySQL, No Framework)](https://dev.to/roxynos/how-we-built-a-simple-crm-for-indian-small-businesses-php-mysql-no-framework-43hp)**
-  *<p>Small shops, clinics and coaching centres in India usually find Zoho or HubSpot too heavy. Their customers live on WhatsApp, their records live in a notebook, and nobody has time for a long setup. ...*
-  📅 Tue, 08 Dec 2026 17:18:44 +0000
-
-- **[Day 32: Matching a Photo by GPS, Waiting for a Flight Sale, and Stopping at a Receipt CAPTCHA](https://dev.to/yoonjikimkr/day-32-matching-a-photo-by-gps-waiting-for-a-flight-sale-and-stopping-at-a-receipt-captcha-2gn5)**
+- **[webhookd Is Small in ZoomEye, but the Hook Path Is the Signal](https://dev.to/bianliang/webhookd-is-small-in-zoomeye-but-the-hook-path-is-the-signal-1jb6)**
   *<h1>
   
   
-  Day 32: Matching a Photo by GPS, Waiting for a Flight Sale, and Stopping at a Receipt CAPTCHA
+  webhookd Is Small in ZoomEye, but the Hook Path Is the Signal
 </h1>
 
-<blockquote>
-<p>"Waiting for the sale."</p>
-</blockquote>
+<p>A small product count can still be useful when the query points at a distinctive deployment artifact. webhookd is a...*
+  📅 Wed, 09 Dec 2026 03:00:01 +0000
 
-<p>Two words, sent from a m...*
-  📅 Tue, 08 Dec 2026 17:17:57 +0000
+- **[New Programming Historian lesson: host basic IIIF images and manifests on GitHub](https://dev.to/landisaac1/new-programming-historian-lesson-host-basic-iiif-images-and-manifests-on-github-3jme)**
+  *<h1>
+  
+  
+  New Programming Historian lesson: host basic IIIF images and manifests on GitHub
+</h1>
 
-- **[Designing a Post-Quantum Virtual Data Room: On-Device AES-256-GCM, ML-KEM-768, and Split Intel SGX Keys](https://dev.to/mickal_xenon_ed6678eaacb/designing-a-post-quantum-virtual-data-room-on-device-aes-256-gcm-ml-kem-768-and-split-intel-sgx-4eoh)**
-  *<p>Most virtual data rooms (VDRs) solve access control at the application layer while still holding the decryption keys on the vendor's servers. That model works for short-lived marketing decks, yet i...*
-  📅 Tue, 08 Dec 2026 17:17:48 +0000
+<h2>
+  
+  
+  Project overview
+</h2>
+
+<p><a class="article-body-image-wrapper" href="https://dev.to/...*
+  📅 Wed, 09 Dec 2026 03:00:00 +0000
 
 </details>
 
@@ -114,105 +136,105 @@
 
 ### 📈 Daily Trending
 
-- **[veristack-ai/face-recognition-api-javascript](https://github.com/veristack-ai/face-recognition-api-javascript)** ⭐ 242
+- **[daugf2527/maiyulao-cad](https://github.com/daugf2527/maiyulao-cad)** ⭐ 19
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  🐟 卖鱼佬看图王 (Maiyulao CAD) — Zero-dependency pure-Rust CAD (.dwg/.dxf) viewer, renderer, vector PDF exporter & engineering audit CLI/SDK (Python/Node/Rust)
+
+- **[0hq/superpro](https://github.com/0hq/superpro)** ⭐ 14
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  superpro mode
+
+- **[qidiqk/onboard-flight-control-software-ver2.0](https://github.com/qidiqk/onboard-flight-control-software-ver2.0)** ⭐ 10
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  FACE-based UAM onboard flight control software ver2.0: data-model-driven UoPs and mission-level containers
+
+- **[kemeicheng3-jpg/expiry-list](https://github.com/kemeicheng3-jpg/expiry-list)** ⭐ 6
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Face recognition API examples for Node.js: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.
+  到期清单 · 证件、车险、订阅和其他事项的到期提醒
 
-- **[veristack-ai/id-document-verification-api-javascript](https://github.com/veristack-ai/id-document-verification-api-javascript)** ⭐ 242
+- **[govijr/terminal-activity](https://github.com/govijr/terminal-activity)** ⭐ 5
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Addictive Activity Monitor right in your terminal.
+
+- **[LALUARIFTA/heroes_property_group_ai_dashboard-](https://github.com/LALUARIFTA/heroes_property_group_ai_dashboard-)** ⭐ 5
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  ID document verification API examples for Node.js: OCR, MRZ and barcode reading and document liveness, with a browser demo.
+  None
 
-- **[veristack-ai/id-document-verification-api-python](https://github.com/veristack-ai/id-document-verification-api-python)** ⭐ 241
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  ID document verification API examples for Python: OCR, MRZ and barcode reading, document liveness and CSV batch export.
+- **[cwdaniel/medvault](https://github.com/cwdaniel/medvault)** ⭐ 4
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Local, private imaging workstation for your own CT, MRI and X-ray discs: import DICOM, view in 2D and 3D, map organs and brain structures (TotalSegmentator, SynthSeg), and get plain-language AI notes from local models via Ollama. One docker compose up, and nothing leaves your PC.
 
-- **[veristack-ai/face-recognition-api-python](https://github.com/veristack-ai/face-recognition-api-python)** ⭐ 241
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Face recognition API examples for Python: face matching (1:1), face search (1:N) and liveness detection, with a browser demo.
-
-- **[veristack-ai/synthetic-test-documents-api-javascript](https://github.com/veristack-ai/synthetic-test-documents-api-javascript)** ⭐ 241
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Synthetic test document API examples for Node.js: generate fictional, watermarked test IDs for KYC QA.
-
-- **[veristack-ai/synthetic-test-documents-api-python](https://github.com/veristack-ai/synthetic-test-documents-api-python)** ⭐ 241
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Synthetic test document API examples for Python: generate fictional, watermarked test IDs for KYC QA.
-
-- **[antostanislav/Dota1Guide](https://github.com/antostanislav/Dota1Guide)** ⭐ 113
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  dota2, dota2helper, Dota2help, dotahelper, dota2guide, dota community, learn dota, dota users, dota help, dota experts, dota2 offline guide, dota manual guide
-
-- **[antostanislav/Dota2Guide](https://github.com/antostanislav/Dota2Guide)** ⭐ 104
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  dota2, dota2helper, Dota2help, dotahelper, dota2guide, dota community, learn dota, dota users, dota help, dota experts, dota2 offline guide,  dota manual guide
+- **[Blacklarch/lutrino](https://github.com/Blacklarch/lutrino)** ⭐ 3
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  A macOS app for managing Homebrew packages and tracking GitHub releases.
 
 ### 📈 Weekly Trending
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 13,667
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-
-- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 11,404
+- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 12,279
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
 
-- **[mxhm11cr/WSM](https://github.com/mxhm11cr/WSM)** ⭐ 5,635
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.
-
-- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐ 3,442
+- **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** ⭐ 3,630
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Game-Anything: Play Games. Learn Anything
 
-- **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** ⭐ 2,278
+- **[MiniMax-AI/MFlashKV](https://github.com/MiniMax-AI/MFlashKV)** ⭐ 2,420
   ![C++](https://img.shields.io/badge/-C++-pink)
   None
 
-- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** ⭐ 1,879
+- **[xikhar/pixelcore](https://github.com/xikhar/pixelcore)** ⭐ 1,990
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   An Agent Skill for making pixel art games and animations
 
-- **[luka0x12/Lyra](https://github.com/luka0x12/Lyra)** ⭐ 1,868
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.
-
-- **[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)** ⭐ 1,381
+- **[google-deepmind/formal-papers](https://github.com/google-deepmind/formal-papers)** ⭐ 1,419
   ![Lean](https://img.shields.io/badge/-Lean-lightgrey)
   Open collection of machine-checked mathematical and computer science formalizations in Lean 4
 
+- **[sai2fast/zword](https://github.com/sai2fast/zword)** ⭐ 1,357
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.
+
+- **[atomsprout/vphone-windows](https://github.com/atomsprout/vphone-windows)** ⭐ 1,306
+  ![PowerShell](https://img.shields.io/badge/-PowerShell-lightgrey)
+  Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.
+
+- **[Covex-Code/covex-neuron](https://github.com/Covex-Code/covex-neuron)** ⭐ 1,259
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  None
+
 ### 📈 Monthly Trending
 
-- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 15,200
+- **[erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything)** ⭐ 15,344
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 13,667
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 14,099
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 11,404
+- **[larpcity/larp](https://github.com/larpcity/larp)** ⭐ 12,279
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.
 
-- **[huami1314/GestaltX](https://github.com/huami1314/GestaltX)** ⭐ 9,440
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.
-
-- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,916
+- **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 8,948
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
 
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** ⭐ 7,710
+- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** ⭐ 8,343
   ![Python](https://img.shields.io/badge/-Python-blue)
   An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.
 
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 7,697
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 7,750
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,646
+- **[Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool)** ⭐ 7,667
   ![Python](https://img.shields.io/badge/-Python-blue)
   ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。
+
+- **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** ⭐ 7,065
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.
 
 ## 🚀 Latest Releases
 
@@ -221,9 +243,9 @@
 
 ### 📦 microsoft/vscode
 
-**[1.149.0](https://github.com/microsoft/vscode/releases/tag/1.149.0)** `1.149.0`
+**[1.149.1](https://github.com/microsoft/vscode/releases/tag/1.149.1)** `1.149.1`
 
-📅 Released: December 02, 2026
+📅 Released: December 08, 2026
 
 https://code.visualstudio.com/updates/v1_149...
 
@@ -302,9 +324,9 @@ Please refer...
 
 ### 📦 kubernetes/kubernetes
 
-**[v1.37.3](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.3)** `v1.37.3`
+**[v1.37.4](https://github.com/kubernetes/kubernetes/releases/tag/v1.37.4)** `v1.37.4`
 
-📅 Released: November 25, 2026
+📅 Released: December 09, 2026
 
 
 See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-announce). Additional binary downloads are linked in the [CHANGELOG](https://github.com/kubernetes/kubernetes/blob/master...
@@ -481,37 +503,37 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | Java | ⚪ Planned |
 | Python | 🟡 Learning |
-| JavaScript | 🔴 Beginner |
-| TypeScript | 🟢 Proficient |
-| Go | 🟡 Learning |
+| JavaScript | 🟢 Proficient |
+| TypeScript | ⚪ Planned |
+| Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
+| React | 🔴 Beginner |
 | Spring Boot | 🔴 Beginner |
-| Django | ⚪ Planned |
-| Node.js | 🟢 Proficient |
-| Next.js | 🟢 Proficient |
+| Django | 🟢 Proficient |
+| Node.js | 🟡 Learning |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
-| Web Security | 🟡 Learning |
+| Penetration Testing | 🟢 Proficient |
+| Web Security | ⚪ Planned |
 | Network Security | 🟢 Proficient |
-| OWASP | 🟡 Learning |
+| OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | ⚪ Planned |
+| Machine Learning | ⚪ Planned |
+| Deep Learning | 🟢 Proficient |
 | NLP | 🟡 Learning |
-| Computer Vision | 🔴 Beginner |
+| Computer Vision | 🟡 Learning |
 | TensorFlow | ⚪ Planned |
 | PyTorch | 🔴 Beginner |
 
@@ -519,19 +541,19 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟡 Learning |
-| Kubernetes | 🟡 Learning |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🔴 Beginner |
 | CI/CD | 🔴 Beginner |
-| AWS | ⚪ Planned |
-| Azure | 🟢 Proficient |
+| AWS | 🔴 Beginner |
+| Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
-| Web3 | 🟡 Learning |
-| Cloud Computing | 🟢 Proficient |
+| Blockchain | 🔴 Beginner |
+| Web3 | ⚪ Planned |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
@@ -549,7 +571,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 08, 2026
+**Last Updated:** December 09, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
