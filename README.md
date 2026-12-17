@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 16, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 17, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,71 +46,73 @@
 
 ### 📑 Hacker News
 
-- **[Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)**
-  *<p>Article URL: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-l...*
-  📅 Wed, 16 Dec 2026 20:07:25 +0000
+- **[A woman buried 23,000 years ago carried Siberian DNA, had long distance contacts](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635)**
+  *<p>Article URL: <a href="https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635">https://theconversation....*
+  📅 Thu, 17 Dec 2026 01:49:38 +0000
 
-- **[Own Your Phone Initiative](https://www.ownyourphone.org/)**
-  *<p>Article URL: <a href="https://www.ownyourphone.org/">https://www.ownyourphone.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50925154">https://news.ycombinator.com/item...*
-  📅 Wed, 16 Dec 2026 19:58:25 +0000
+- **[PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x)**
+  *<p>Article URL: <a href="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com...*
+  📅 Thu, 17 Dec 2026 01:12:08 +0000
 
-- **[Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html)**
-  *<p>Article URL: <a href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html">https://lists.x.org/archives/xorg-announce/2026-December/003775.html</a></p>
-<p>Comments URL: <a href="ht...*
-  📅 Wed, 16 Dec 2026 19:55:58 +0000
+- **[Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214)**
+  *<p>Article URL: <a href="https://seclists.org/oss-sec/2026/q4/1214">https://seclists.org/oss-sec/2026/q4/1214</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50928210">https://n...*
+  📅 Thu, 17 Dec 2026 00:04:32 +0000
 
-- **[Missouri governor declares state of emergency over escalating cyber threats](https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further)**
-  *<p>Article URL: <a href="https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further">https://governor.mo.gov/press-releases/archive/governor-...*
-  📅 Wed, 16 Dec 2026 19:22:42 +0000
+- **[CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades)**
+  *<p>Article URL: <a href="https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades">https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new...*
+  📅 Wed, 16 Dec 2026 23:45:36 +0000
 
-- **[Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/)**
-  *<p>Article URL: <a href="https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</a></p>
-<p>Comments URL: <a hr...*
-  📅 Wed, 16 Dec 2026 19:19:40 +0000
+- **[Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980)**
+  *<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillanc...*
+  📅 Wed, 16 Dec 2026 23:44:46 +0000
 
-- **[Further theorems beyond the 41 dropped by Alpöge–Anon–Claude](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)**
-  *<p>Article URL: <a href="https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html">https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html</a></p>
-<p>Comments URL: <a href="https://ne...*
-  📅 Wed, 16 Dec 2026 19:15:05 +0000
+- **[I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814)**
+  *<p>Jesus H Christ the number of people bombarding me with walls of text generated by their Claude is burying me alive. No, the fact that you were able to string together a sentence or two and send it ...*
+  📅 Wed, 16 Dec 2026 23:28:40 +0000
 
 ### 📑 TechCrunch
 
-- **[Making embarrassing home videos is fun again, thanks to this mini camcorder](https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/)**
-  *The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again....*
-  📅 Wed, 16 Dec 2026 20:22:00 +0000
+- **[Apple’s Vision Pro “feels like a dead product” to its own retail staff](https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/)**
+  *Only 3 of Apple's 269 stores still bother stocking the Vision Pro....*
+  📅 Thu, 17 Dec 2026 01:25:21 +0000
 
-- **[Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/)**
-  *Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion....*
-  📅 Wed, 16 Dec 2026 19:13:34 +0000
+- **[Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)**
+  *Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps....*
+  📅 Thu, 17 Dec 2026 01:09:22 +0000
 
-- **[Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/)**
-  *The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings....*
-  📅 Wed, 16 Dec 2026 18:00:00 +0000
+- **[Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)**
+  *Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability...*
+  📅 Thu, 17 Dec 2026 00:21:58 +0000
 
-- **[Google will let schools switch off AI in Search after $1B FTC settlement](https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/)**
-  *Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search....*
-  📅 Wed, 16 Dec 2026 17:39:53 +0000
+- **[Fintech VC Ribbit Capital eyes $1.5B across 3 new funds](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)**
+  *Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target....*
+  📅 Wed, 16 Dec 2026 22:40:04 +0000
 
-- **[Fervo Energy gets $4.8B DOE loan to expand its geothermal power plant for Google](https://techcrunch.com/2026/12/16/fervo-energy-gets-4-8b-doe-loan-to-expand-its-geothermal-power-plant-for-google/)**
-  *Geothermal startup Fervo Energy will get a $4.3 billion loan to complete a massive power plant it's building for Google. It could eventually grow to 1 GW of capacity....*
-  📅 Wed, 16 Dec 2026 17:17:57 +0000
+- **[Tesla kicks off regulatory push to bring robotaxi service to California](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/)**
+  *Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state....*
+  📅 Wed, 16 Dec 2026 22:30:49 +0000
 
-- **[North Korean hackers stole a record $7.4B in cryptocurrency in 2026](https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/)**
-  *That can fund a lot of nuclear weapons....*
-  📅 Wed, 16 Dec 2026 16:03:47 +0000
+- **[Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)**
+  *Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says....*
+  📅 Wed, 16 Dec 2026 22:01:11 +0000
 
 ### 📑 Dev.to
 
-- **[Apex triggers at API 67.0: user mode by default, tested as a standard user](https://dev.to/samarth_ahuja_e461f83d0db/apex-triggers-at-api-670-user-mode-by-default-tested-as-a-standard-user-4hl7)**
-  *<p><em>First published on <a href="https://www.samarthahuja.org/blogs?post=apex-triggers-user-mode-api-67" rel="noopener noreferrer">samarthahuja.org</a>, where the code samples are kept up to date.</...*
-  📅 Wed, 16 Dec 2026 20:32:58 +0000
+- **[Fugu Max v2 API: Precios, Rendimiento y Cómo Usarlo](https://dev.to/roobia/fugu-max-v2-api-precios-rendimiento-y-como-usarlo-43dk)**
+  *<h1>
+  
+  
+  Fugu Max v2: precios, benchmarks y cómo enviar tu primera solicitud a la API de Sakana
+</h1>
 
-- **[How I turned 33 feelings into little 3D characters for an iPhone app](https://dev.to/artashoja/how-i-turned-33-feelings-into-little-3d-characters-for-an-iphone-app-3923)**
-  *<p>A few months ago I had a simple idea: what if every feeling you named became a little character that stayed with you?</p>
+<p>Fugu Max v2 es el modelo de codificación y agentes de Sakana AI, lanzado el 15 de diciembr...*
+  📅 Thu, 17 Dec 2026 03:57:00 +0000
 
-<p>That idea is now <strong>Feelbits</strong>, a free feelings tracker for...*
-  📅 Wed, 16 Dec 2026 20:31:49 +0000
+- **[Automating Commercial MSME Term Loan DSCR Appraisal in Python (Pandas)](https://dev.to/ayushman4youctrl/automating-commercial-msme-term-loan-dscr-appraisal-in-python-pandas-bai)**
+  *<p>In commercial and MSME lending, <strong>Net Profit</strong> on paper rarely tells the whole story about repayment capacity. A profitable business can still default on a term loan if its cash accrua...*
+  📅 Thu, 17 Dec 2026 03:56:52 +0000
 
 </details>
 
@@ -118,105 +120,105 @@
 
 ### 📈 Daily Trending
 
-- **[naklecha/caramel-2](https://github.com/naklecha/caramel-2)** ⭐ 374
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Caramel-2, a voice model that runs on your MacBook
-
-- **[huizhi-ai/AI-IAM](https://github.com/huizhi-ai/AI-IAM)** ⭐ 196
-  ![Java](https://img.shields.io/badge/-Java-orange)
-  Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)
-
-- **[TiElixir/blender-anything](https://github.com/TiElixir/blender-anything)** ⭐ 183
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.
-
-- **[Send-from-my-Claude/AI-book](https://github.com/Send-from-my-Claude/AI-book)** ⭐ 154
+- **[Pheeeeenom/Ringworm](https://github.com/Pheeeeenom/Ringworm)** ⭐ 12
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  None
+  Xbox 360 17559 HFS+ to hypervisor boot chain
 
-- **[feralsharkprovide/Lossless-Scaling-Desktop](https://github.com/feralsharkprovide/Lossless-Scaling-Desktop)** ⭐ 116
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+- **[kevintngo/handcraft](https://github.com/kevintngo/handcraft)** ⭐ 9
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  64 hand animations for both hands at 60 fps. Preview and export in the browser, or use the Blender, glTF and Unreal Engine 5.9 libraries.
 
-- **[deonmenezes/hinge-skillAll](https://github.com/deonmenezes/hinge-skillAll)** ⭐ 102
+- **[sivaram5085345-hue/Smart-Expense-Tracker](https://github.com/sivaram5085345-hue/Smart-Expense-Tracker)** ⭐ 5
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  A Hinge writing skill for Claude Code and Codex. Draft personalized comments and replies in your own voice.
+  Smart Expense Tracker is a web-based application developed using Python Flask, SQLite, HTML, CSS, and JavaScript. It helps users manage daily income and expenses, track spending, set monthly budgets, and monitor savings through a simple and interactive dashboard.
 
-- **[fablinoo/kelvaroq](https://github.com/fablinoo/kelvaroq)** ⭐ 96
-  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
-  Kelvaroq engine and launcher sources (0.3.1-test.46, GPL-3.0)
+- **[steinpdh/ocarina-native](https://github.com/steinpdh/ocarina-native)** ⭐ 4
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  The Legend of Zelda: Ocarina of Time for Nintendo Switch 2, running natively on Android handhelds from your own copy of the game
 
-- **[DanielOu1208/stardive](https://github.com/DanielOu1208/stardive)** ⭐ 91
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  Voice-driven agent that operates an iPhone in real time, running on the phone.
+- **[maxliebscher/GeoloJS](https://github.com/maxliebscher/GeoloJS)** ⭐ 4
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Procedural rock formations for Three.js and headless geometry pipelines. Follow the same sandstone from bedrock to fractured slabs, river cobbles and gravel.
+
+- **[kimminbeom-net/FabricOps](https://github.com/kimminbeom-net/FabricOps)** ⭐ 3
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Multi-vendor network monitoring & safe change management with a fault-injection lab (FastAPI)
+
+- **[yazzang-homelab/d2r-handheld](https://github.com/yazzang-homelab/d2r-handheld)** ⭐ 3
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  Native ARM64 offline runtime & NVN-to-GLES3.2 translator for Diablo II: Resurrected on Linux handhelds (Trimui Brick & RG34XXSP, muOS)
+
+- **[Nourishman/minibi-oss](https://github.com/Nourishman/minibi-oss)** ⭐ 3
+  ![Vue](https://img.shields.io/badge/-Vue-lightgrey)
+  轻量级自托管 BI 平台，支持多数据源、可视化看板、AI 问数与报表订阅。基于 FastAPI、Vue 3 和 ECharts。
 
 ### 📈 Weekly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 17,418
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 19,822
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[51bodila/all-uncensored-ai](https://github.com/51bodila/all-uncensored-ai)** ⭐ 7,147
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
-
-- **[RitOnchain/awesome-free-ai-apis](https://github.com/RitOnchain/awesome-free-ai-apis)** ⭐ 3,039
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.
-
-- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** ⭐ 2,902
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
-
-- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 2,538
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 3,274
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 2,238
+- **[ACE-Music/ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash)** ⭐ 3,140
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.
+
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 2,278
   ![None](https://img.shields.io/badge/-None-lightgrey)
   A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
 
-- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** ⭐ 2,087
+- **[petergpt/cpp-3d-styles](https://github.com/petergpt/cpp-3d-styles)** ⭐ 2,118
   ![C++](https://img.shields.io/badge/-C++-pink)
   Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.
 
-- **[anomalyco/tear](https://github.com/anomalyco/tear)** ⭐ 1,955
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  Deterministic simulation and model-based testing. Verify your code.
+- **[lostfnm/hotd0g](https://github.com/lostfnm/hotd0g)** ⭐ 2,083
+  ![Objective-C](https://img.shields.io/badge/-Objective-C-lightgrey)
+  None
+
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 1,321
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+- **[huami1314/Facet](https://github.com/huami1314/Facet)** ⭐ 1,173
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
 
 ### 📈 Monthly Trending
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 29,804
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 30,172
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 17,418
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 19,822
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 14,697
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 14,836
   ![C++](https://img.shields.io/badge/-C++-pink)
   Open an app. You're in iOS.
 
-- **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** ⭐ 12,557
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
-
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 12,332
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 12,564
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 11,694
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 11,965
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Visual Studio Code, rebuilt in Rust
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,054
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,190
   ![Python](https://img.shields.io/badge/-Python-blue)
   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
 - **[4lwayz/portwatch-vi](https://github.com/4lwayz/portwatch-vi)** ⭐ 9,232
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.
+
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 9,195
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 
 ## 🚀 Latest Releases
 
@@ -247,14 +249,14 @@ https://code.visualstudio.com/updates/v1_151...
 
 ### 📦 angular/angular
 
-**[22.3.3](https://github.com/angular/angular/releases/tag/v22.3.3)** `v22.3.3`
+**[22.3.4](https://github.com/angular/angular/releases/tag/v22.3.4)** `v22.3.4`
 
-📅 Released: December 09, 2026
+📅 Released: December 16, 2026
 
 ### common
 | Commit | Description |
 | -- | -- |
-| [![fix - dd7b0bbc5d](https://img.shields.io/badge/dd7b0bbc5d-fix-green)](https://github.com/angular/angular/commit/dd7b0bbc5d2096dd036db33a64a208cd6e2...
+| [![fix - 34c029b5d8](https://img.shields.io/badge/34c029b5d8-fix-green)](https://github.com/angular/angular/commit/34c029b5d8a153956f57310c98b4106e46b...
 
 ---
 
@@ -484,37 +486,37 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Java | 🟢 Proficient |
-| Python | 🔴 Beginner |
-| JavaScript | ⚪ Planned |
-| TypeScript | 🟢 Proficient |
-| Go | 🟡 Learning |
+| Python | 🟡 Learning |
+| JavaScript | 🟡 Learning |
+| TypeScript | 🔴 Beginner |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | ⚪ Planned |
+| React | 🔴 Beginner |
 | Spring Boot | 🟡 Learning |
-| Django | 🟡 Learning |
+| Django | 🟢 Proficient |
 | Node.js | 🟢 Proficient |
-| Next.js | 🟡 Learning |
+| Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | ⚪ Planned |
-| Web Security | 🟢 Proficient |
-| Network Security | 🟡 Learning |
-| OWASP | ⚪ Planned |
+| Penetration Testing | 🟡 Learning |
+| Web Security | 🔴 Beginner |
+| Network Security | 🔴 Beginner |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | ⚪ Planned |
-| Deep Learning | 🟡 Learning |
-| NLP | 🟢 Proficient |
+| Machine Learning | 🟡 Learning |
+| Deep Learning | ⚪ Planned |
+| NLP | 🔴 Beginner |
 | Computer Vision | 🟢 Proficient |
 | TensorFlow | 🔴 Beginner |
 | PyTorch | 🔴 Beginner |
@@ -523,18 +525,18 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | 🟡 Learning |
-| CI/CD | ⚪ Planned |
-| AWS | 🔴 Beginner |
-| Azure | 🔴 Beginner |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🟢 Proficient |
+| CI/CD | 🟡 Learning |
+| AWS | 🟢 Proficient |
+| Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟡 Learning |
-| Web3 | 🟡 Learning |
+| Blockchain | 🟢 Proficient |
+| Web3 | ⚪ Planned |
 | Cloud Computing | 🟢 Proficient |
 
 </details>
@@ -553,7 +555,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 16, 2026
+**Last Updated:** December 17, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
