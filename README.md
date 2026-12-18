@@ -46,34 +46,35 @@
 
 ### 📑 Hacker News
 
-- **[Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/)**
-  *<p>Article URL: <a href="https://defensesindepth.bio/mathocalypse-tracker/">https://defensesindepth.bio/mathocalypse-tracker/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=509...*
-  📅 Fri, 18 Dec 2026 00:33:39 +0000
+- **[Show HN: Linear Algebra book (with Lean proofs)](https://math3.tamnd.com/read/a1/)**
+  *<p>Article URL: <a href="https://math3.tamnd.com/read/a1/">https://math3.tamnd.com/read/a1/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50949129">https://news.ycombinator.co...*
+  📅 Fri, 18 Dec 2026 09:42:33 +0000
 
-- **[Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1)**
-  *<p>Article URL: <a href="https://www.pi.website/blog/pi1">https://www.pi.website/blog/pi1</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50945268">https://news.ycombinator.com/...*
-  📅 Fri, 18 Dec 2026 00:32:18 +0000
+- **[Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)**
+  *<p>Article URL: <a href="https://www.fredrin.com">https://www.fredrin.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948678">https://news.ycombinator.com/item?id=50948678...*
+  📅 Fri, 18 Dec 2026 08:48:20 +0000
 
-- **[Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)**
-  *<p>Article URL: <a href="https://github.com/FedNazar/KittenRed">https://github.com/FedNazar/KittenRed</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50944081">https://news.ycom...*
-  📅 Thu, 17 Dec 2026 22:46:15 +0000
+- **[Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)**
+  *<p>Article URL: <a href="https://hamel.dev/blog/posts/benchmarks/">https://hamel.dev/blog/posts/benchmarks/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948647">https://new...*
+  📅 Fri, 18 Dec 2026 08:44:07 +0000
 
-- **[Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)**
-  *<p>Article URL: <a href="https://lukstei.com/dsh-plugins/">https://lukstei.com/dsh-plugins/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50943885">https://news.ycombinator.co...*
-  📅 Thu, 17 Dec 2026 22:30:17 +0000
+- **[I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)**
+  *<p>Article URL: <a href="https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/">https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/</a></p>
+<p>Comments URL: <a hr...*
+  📅 Fri, 18 Dec 2026 08:39:28 +0000
 
-- **[Running Out of Inmates? Cohort Nonreplacement and the End of Mass Incarceration](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050)**
-  *<p>Article URL: <a href="https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050">https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-022222-034050</a...*
-  📅 Thu, 17 Dec 2026 21:19:51 +0000
+- **[What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)**
+  *<p>Article URL: <a href="https://arxiv.org/abs/2612.28743">https://arxiv.org/abs/2612.28743</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50948271">https://news.ycombinator.co...*
+  📅 Fri, 18 Dec 2026 07:55:04 +0000
 
-- **[Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)**
-  *<p>Article URL: <a href="https://www.workatastartup.com/jobs/131519">https://www.workatastartup.com/jobs/131519</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50942629">https:/...*
-  📅 Thu, 17 Dec 2026 21:00:10 +0000
+- **[NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)**
+  *<p>Article URL: <a href="https://github.com/jonathanmuller/NoModem">https://github.com/jonathanmuller/NoModem</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50947421">https://n...*
+  📅 Fri, 18 Dec 2026 05:40:48 +0000
 
 ### 📑 TechCrunch
 
@@ -103,13 +104,25 @@
 
 ### 📑 Dev.to
 
-- **[Renewal Deadline Jobs: Retry Backoff Pattern with Delayed Queue Messages](https://dev.to/starspiregavren48/renewal-deadline-jobs-retry-backoff-pattern-with-delayed-queue-messages-1afm)**
-  *<p><strong>Short answer:</strong> Use a delayed queue for wake-ups, exponential retry backoff with a cap for transient failures, and a stable idempotency key so a deadline-bound renewal reminder is ac...*
-  📅 Fri, 18 Dec 2026 03:10:35 +0000
+- **[Detecting Attempts to Abuse lighttpd CGI Header Collisions](https://dev.to/fredericktolliver/detecting-attempts-to-abuse-lighttpd-cgi-header-collisions-3o1g)**
+  *<h1>
+  
+  
+  Detecting Attempts to Abuse lighttpd CGI Header Collisions
+</h1>
 
-- **[Easy Digital Downloads: can an old test payment unlock a live download?](https://dev.to/stapleport/easy-digital-downloads-can-an-old-test-payment-unlock-a-live-download-ghe)**
-  *<p>Try changing the store mode between creating a payment and checking it. That small delay is enough to expose a bug in a gateway that decides whether money is real by reading only the current WordPr...*
-  📅 Fri, 18 Dec 2026 03:10:35 +0000
+<p>Detection for CVE-2026-10730 starts with a narrow question: did a request present alternate header spelling that encod...*
+  📅 Fri, 18 Dec 2026 11:43:23 +0000
+
+- **[WARN Act and Your Work Samples After a Layoff Notice](https://dev.to/layoffatlas/warn-act-and-your-work-samples-after-a-layoff-notice-1318)**
+  *<h1>
+  
+  
+  WARN Act and Your Work Samples After a Layoff Notice
+</h1>
+
+<p>A WARN notice gives you a date. It does not give you a plan for the work you have done — the reports, designs, code, present...*
+  📅 Fri, 18 Dec 2026 11:43:05 +0000
 
 </details>
 
@@ -117,103 +130,103 @@
 
 ### 📈 Daily Trending
 
-- **[JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)** ⭐ 13
+- **[githubdulong/LCUpdateChecker](https://github.com/githubdulong/LCUpdateChecker)** ⭐ 80
+  ![Objective-C](https://img.shields.io/badge/-Objective-C-lightgrey)
+  LiveContainer 已安装 App 更新检测插件（AltSource / GitHub / 本地源，插件内更新，桌面宠物）
+
+- **[rust-actor-framework/rust-actor-framework](https://github.com/rust-actor-framework/rust-actor-framework)** ⭐ 58
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  rust-actor-framework (raf v0.3.0) is a statically typed actor framework inspired by the C++ Actor Framework (CAF), designed for low-latency and high-concurrency applications.
+
+- **[Hui4691/Gex_Echo](https://github.com/Hui4691/Gex_Echo)** ⭐ 55
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  面向复杂业务系统的 AI 产品设计与决策框架 · An AI-powered product design and decision framework for complex business systems.
+
+- **[HoneyWhiteCloud/DirtyWrap-Android](https://github.com/HoneyWhiteCloud/DirtyWrap-Android)** ⭐ 51
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  DirtyWrap (CVE-2026-145930) on Android
+
+- **[JoasASantos/artex-arsenal-kit](https://github.com/JoasASantos/artex-arsenal-kit)** ⭐ 47
   ![Python](https://img.shields.io/badge/-Python-blue)
   Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.
 
-- **[torusmelodyimprove/github-wiki-generator](https://github.com/torusmelodyimprove/github-wiki-generator)** ⭐ 10
+- **[JakeATX/freeweights](https://github.com/JakeATX/freeweights)** ⭐ 37
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Zero-retraining runtime refusal-direction projection (--decensor) for llama.cpp and llamAmpere
+
+- **[marcin-titkin/dynamic-engram-engine](https://github.com/marcin-titkin/dynamic-engram-engine)** ⭐ 30
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Offline MoE + Engram C++ inference engine running 35B–57B models on 6–10 W edge CPUs (Intel N100) with zero swap.
+
+- **[torusmelodyimprove/github-wiki-generator](https://github.com/torusmelodyimprove/github-wiki-generator)** ⭐ 30
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   GitHub Wiki Generator is a documentation tool that parses repository code, comments, commits, or markdown files to build structured, interlinked wiki pages automatically. Open-source maintainers and engineering teams use it to keep project guides, architecture notes, and API references up to date with minimal manual writing.
 
-- **[fiberparakeetfree/8085-microprocessor-simulator](https://github.com/fiberparakeetfree/8085-microprocessor-simulator)** ⭐ 10
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  8085 Microprocessor Simulator is an educational emulation tool that models Intel 8085 registers, flags, memory, and assembly instructions step by step with visual state views. Computer science students and instructors use it to write, debug, and trace low-level programs without physical hardware kits.
-
-- **[swc-project/sje](https://github.com/swc-project/sje)** ⭐ 4
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  (Experimental) SWC JavaScript Engine
-
-- **[PaulWang-conser/openjaxTur](https://github.com/PaulWang-conser/openjaxTur)** ⭐ 4
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  JAX finite-difference solver for compressible Navier-Stokes on structured CGNS meshes
-
-- **[nguyenls3005-cell/Zalo-LiquidGlass](https://github.com/nguyenls3005-cell/Zalo-LiquidGlass)** ⭐ 4
-  ![Objective-C](https://img.shields.io/badge/-Objective-C-lightgrey)
-  None
-
-- **[buou-one/buou](https://github.com/buou-one/buou)** ⭐ 2
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Official release & feedback hub for Buou — https://buou.one
-
-- **[renatogroffe/azuredevops-pragent-dotnet-microsoftfoundry](https://github.com/renatogroffe/azuredevops-pragent-dotnet-microsoftfoundry)** ⭐ 2
-  ![C#](https://img.shields.io/badge/-C#-lightgrey)
-  Pipeline do Azure DevOps utilizando o projeto open source PR Agent (com execução via container) para revisão de pull requests, com o uso de modelos de IA do Microsoft Foundrye análise de boas práticas em código .NET.
-
 ### 📈 Weekly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 26,519
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 28,354
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 4,929
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 5,284
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 2,395
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
-
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 2,366
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 2,670
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 1,692
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 2,426
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.
+
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 1,908
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
-- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 1,652
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 1,907
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
-- **[huami1314/Facet](https://github.com/huami1314/Facet)** ⭐ 1,276
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
-
-- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** ⭐ 1,118
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** ⭐ 1,312
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
 
+- **[huami1314/Facet](https://github.com/huami1314/Facet)** ⭐ 1,307
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)
+
 ### 📈 Monthly Trending
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 31,433
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 31,853
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 26,519
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 28,354
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 15,621
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 15,936
   ![C++](https://img.shields.io/badge/-C++-pink)
   Open an app. You're in iOS.
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 13,370
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 13,649
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 12,832
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 13,140
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Visual Studio Code, rebuilt in Rust
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,504
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
-
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 10,315
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 10,792
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 9,353
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,551
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+- **[nvdriver/nvdriver](https://github.com/nvdriver/nvdriver)** ⭐ 9,395
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility
 
@@ -483,59 +496,59 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | ⚪ Planned |
+| Java | ⚪ Planned |
+| Python | 🟡 Learning |
 | JavaScript | 🟢 Proficient |
-| TypeScript | ⚪ Planned |
+| TypeScript | 🟡 Learning |
 | Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
-| Spring Boot | 🟢 Proficient |
-| Django | 🟡 Learning |
-| Node.js | 🟢 Proficient |
+| React | 🔴 Beginner |
+| Spring Boot | ⚪ Planned |
+| Django | 🟢 Proficient |
+| Node.js | 🔴 Beginner |
 | Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
-| Web Security | ⚪ Planned |
-| Network Security | 🔴 Beginner |
-| OWASP | ⚪ Planned |
+| Penetration Testing | ⚪ Planned |
+| Web Security | 🔴 Beginner |
+| Network Security | 🟡 Learning |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | ⚪ Planned |
-| Deep Learning | 🟡 Learning |
-| NLP | ⚪ Planned |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | ⚪ Planned |
+| NLP | 🟡 Learning |
 | Computer Vision | 🔴 Beginner |
-| TensorFlow | 🟢 Proficient |
-| PyTorch | 🔴 Beginner |
+| TensorFlow | 🔴 Beginner |
+| PyTorch | 🟢 Proficient |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | ⚪ Planned |
+| Docker | 🔴 Beginner |
 | Kubernetes | ⚪ Planned |
 | CI/CD | 🟢 Proficient |
-| AWS | 🟢 Proficient |
-| Azure | ⚪ Planned |
+| AWS | 🟡 Learning |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
-| Web3 | 🔴 Beginner |
-| Cloud Computing | 🔴 Beginner |
+| Blockchain | 🟡 Learning |
+| Web3 | 🟢 Proficient |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
