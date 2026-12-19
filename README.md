@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 18, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 19, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -20,7 +20,7 @@
 | Metric | Count |
 |--------|-------|
 | 📰 Latest News Articles | 26 |
-| 🔥 Trending Repositories | 0 |
+| 🔥 Trending Repositories | 45 |
 | 🎯 Latest Releases | 10 |
 | 🎯 Learning Goals | 4 |
 
@@ -46,82 +46,177 @@
 
 ### 📑 Hacker News
 
-- **[Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)**
-  *<p>Article URL: <a href="https://knoxcall.com/blog/article/redis-github-breach-package-signing-key">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</a></p>
-<p>Comments URL: <...*
-  📅 Fri, 18 Dec 2026 20:56:56 +0000
+- **[Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)**
+  *<p>Article URL: <a href="https://weirdware.io/aurora/cyberpunk-performance.html">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/i...*
+  📅 Sat, 19 Dec 2026 01:31:44 +0000
 
-- **[I resigned from Google today. I ran the AI interpretability team for 3 years](https://twitter.com/NeelNanda5/status/2134011578966216936)**
-  *<p>Article URL: <a href="https://twitter.com/NeelNanda5/status/2134011578966216936">https://twitter.com/NeelNanda5/status/2134011578966216936</a></p>
-<p>Comments URL: <a href="https://news.ycombinator...*
-  📅 Fri, 18 Dec 2026 20:30:37 +0000
+- **[Muse Video 2](https://dev.meta.ai/models/muse-video)**
+  *<p>Article URL: <a href="https://dev.meta.ai/models/muse-video">https://dev.meta.ai/models/muse-video</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50960160">https://news.ycom...*
+  📅 Sat, 19 Dec 2026 01:23:13 +0000
 
-- **[Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)](https://github.com/V3sr/chonk.cpp)**
-  *<p>Article URL: <a href="https://github.com/V3sr/chonk.cpp">https://github.com/V3sr/chonk.cpp</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50956530">https://news.ycombinator....*
-  📅 Fri, 18 Dec 2026 19:57:18 +0000
+- **[Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)**
+  *<p>Article URL: <a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">https://modulovalue.com/blog/bugs-in-a-verified-parser/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com...*
+  📅 Fri, 18 Dec 2026 23:17:24 +0000
 
-- **[M 7.1 – East of Hokkaido, Japan](https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive)**
-  *<p>Article URL: <a href="https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>
-<p>Comments URL: <a href...*
-  📅 Fri, 18 Dec 2026 18:48:12 +0000
+- **[LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)**
+  *<p>Article URL: <a href="https://arxiv.org/abs/2612.14168">https://arxiv.org/abs/2612.14168</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958793">https://news.ycombinator.co...*
+  📅 Fri, 18 Dec 2026 23:14:46 +0000
 
-- **[British tax agency was hacked and never told 8.5M people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims)**
-  *<p>Article URL: <a href="https://therecord.media/british-tax-agency-hacked-and-never-told-victims">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</a></p>
-<p>Comments URL: <a ...*
-  📅 Fri, 18 Dec 2026 18:20:59 +0000
+- **[Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)**
+  *<p>Article URL: <a href="https://arxiv.org/abs/2612.28930">https://arxiv.org/abs/2612.28930</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50958326">https://news.ycombinator.co...*
+  📅 Fri, 18 Dec 2026 22:32:29 +0000
 
-- **[Major US retailers pull AI chatbot toys after troubling consumer tests](https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc)**
-  *<p>Article URL: <a href="https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc">https://apnews.com/article/toys-artificial-intelligence-chatb...*
-  📅 Fri, 18 Dec 2026 18:16:57 +0000
+- **[Immich v4.0](https://immich.app/blog/v4.0.0-release)**
+  *<p>Article URL: <a href="https://immich.app/blog/v4.0.0-release">https://immich.app/blog/v4.0.0-release</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50957839">https://news.yc...*
+  📅 Fri, 18 Dec 2026 21:51:46 +0000
 
 ### 📑 TechCrunch
+
+- **[Cybersecurity leaders are not alright](https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/)**
+  *A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to ...*
+  📅 Sat, 19 Dec 2026 02:45:00 +0000
+
+- **[What Colossal didn’t say about its dire wolves](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)**
+  *The dire wolf story is coming apart....*
+  📅 Sat, 19 Dec 2026 01:10:18 +0000
+
+- **[a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)**
+  *Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him....*
+  📅 Fri, 18 Dec 2026 23:43:27 +0000
+
+- **[Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates](https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/)**
+  *In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds....*
+  📅 Fri, 18 Dec 2026 22:30:13 +0000
+
+- **[EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)**
+  *The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing....*
+  📅 Fri, 18 Dec 2026 22:19:44 +0000
 
 - **[Anthropic wants to pace AI development. Wall Street is betting on acceleration.](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)**
   *Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI mode...*
   📅 Fri, 18 Dec 2026 20:48:26 +0000
 
-- **[TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt](https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/)**
-  *In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years....*
-  📅 Fri, 18 Dec 2026 19:29:10 +0000
-
-- **[AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)**
-  *The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing....*
-  📅 Fri, 18 Dec 2026 17:04:15 +0000
-
-- **[OpenAI adds live video chat to ChatGPT](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)**
-  *This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing....*
-  📅 Fri, 18 Dec 2026 16:00:00 +0000
-
-- **[Thinking Machines launches its real-time AI model in limited preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)**
-  *After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming....*
-  📅 Fri, 18 Dec 2026 01:32:25 +0000
-
-- **[India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)**
-  *Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026....*
-  📅 Fri, 18 Dec 2026 01:02:00 +0000
-
 ### 📑 Dev.to
 
-- **[Claude Code 2.1.352 Adds /code-review --stack](https://dev.to/raxxostudios/claude-code-21352-adds-code-review-stack-2n45)**
-  *<ul>
-<li><p>Claude Code 2.1.352 (December 17) adds /code-review --stack, reviewing a branch and everything stacked on it in one run</p></li>
-<li><p>Findings come back grouped by branch, and --comment ...*
-  📅 Fri, 18 Dec 2026 21:16:57 +0000
+- **[MonkeyAI Model Editor: memberIds Is Not the Access Roster](https://dev.to/vikramreddy914/monkeyai-model-editor-memberids-is-not-the-access-roster-4kea)**
+  *<p>A member can be covered by a team model through a group even when the model editor's <code>memberIds</code> list does not name them. If you treat that field as the access roster, you will undercoun...*
+  📅 Sat, 19 Dec 2026 03:08:59 +0000
 
-- **[How MLAT Works: Locating Planes That Don't Broadcast Their Position](https://dev.to/worldeye_app/how-mlat-works-locating-planes-that-dont-broadcast-their-position-2ncf)**
-  *<h1>
-  
-  
-  How MLAT Works: Locating Planes That Don't Broadcast Their Position
-</h1>
-
-<p>Multilateration (MLAT) locates an aircraft that never broadcasts its position by timing the same radio reply ...*
-  📅 Fri, 18 Dec 2026 21:16:12 +0000
+- **[FAQ Pages: Answer the Question Before It Becomes a Support Ticket](https://dev.to/og_gravix/faq-pages-answer-the-question-before-it-becomes-a-support-ticket-1mpj)**
+  *<p>Every FAQ page makes the same promise: your question is probably already answered here. Most of them break that promise in the first ten seconds. The questions are the ones marketing wished people ...*
+  📅 Sat, 19 Dec 2026 03:08:48 +0000
 
 </details>
 
 ## 🔥 Trending Repositories
+
+### 📈 Daily Trending
+
+- **[Boris-FX-Download/.github](https://github.com/Boris-FX-Download/.github)** ⭐ 91
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Boris FX is a professional creative software developer known for its tools for video editing, visual effects, motion graphics, compositing, and audio production.
+
+- **[Roblox-Executor-PC-Download/.github](https://github.com/Roblox-Executor-PC-Download/.github)** ⭐ 83
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Lucid Executor is a Windows-based scripting utility designed for working with Luau scripts in Roblox.
+
+- **[Jackson-AI-Dev2416/erp-manage-server](https://github.com/Jackson-AI-Dev2416/erp-manage-server)** ⭐ 7
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  None
+
+- **[DKSus17/Suspect](https://github.com/DKSus17/Suspect)** ⭐ 5
+  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
+  VIctory Suspect (NVIDIA Edition) · Launcher and engine for Windows and Linux
+
+- **[JasonQWJ/BotsVisualization](https://github.com/JasonQWJ/BotsVisualization)** ⭐ 5
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  None
+
+- **[TheRealAfsan/Enter-the-Matrix-Remastered](https://github.com/TheRealAfsan/Enter-the-Matrix-Remastered)** ⭐ 5
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Native PC port of Enter the Matrix (original Xbox): ultrawide, frame generation, free camera, HD textures, DualSense support. Bring your own game.
+
+- **[yudhaharsanto/3d-city-journeys-v3](https://github.com/yudhaharsanto/3d-city-journeys-v3)** ⭐ 4
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  None
+
+- **[GloriousEggroll/openbnet](https://github.com/GloriousEggroll/openbnet)** ⭐ 4
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Open source battle.net client for Linux. Not affiliated with Blizzard Ent.
+
+### 📈 Weekly Trending
+
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 30,947
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 10,146
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  None
+
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 5,729
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 3,394
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
+
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 2,673
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 2,348
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
+
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,063
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+
+- **[nexu-io/opentv](https://github.com/nexu-io/opentv)** ⭐ 1,488
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
+
+### 📈 Monthly Trending
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 32,389
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 30,947
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 16,336
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Open an app. You're in iOS.
+
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 14,141
+  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
+  VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 13,487
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Visual Studio Code, rebuilt in Rust
+
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 11,185
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
+
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,695
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 10,146
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  None
 
 ## 🚀 Latest Releases
 
@@ -389,11 +484,11 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | ⚪ Planned |
-| Python | ⚪ Planned |
-| JavaScript | 🔴 Beginner |
+| Java | 🟢 Proficient |
+| Python | 🟡 Learning |
+| JavaScript | ⚪ Planned |
 | TypeScript | 🔴 Beginner |
-| Go | 🟢 Proficient |
+| Go | 🟡 Learning |
 
 ### Frameworks
 
@@ -401,47 +496,47 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | React | 🟢 Proficient |
 | Spring Boot | 🟡 Learning |
-| Django | 🔴 Beginner |
-| Node.js | 🟢 Proficient |
-| Next.js | 🔴 Beginner |
+| Django | 🟡 Learning |
+| Node.js | ⚪ Planned |
+| Next.js | 🟢 Proficient |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟢 Proficient |
-| Web Security | 🟡 Learning |
-| Network Security | ⚪ Planned |
-| OWASP | 🟢 Proficient |
+| Web Security | ⚪ Planned |
+| Network Security | 🟡 Learning |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
 | Machine Learning | ⚪ Planned |
-| Deep Learning | 🟡 Learning |
+| Deep Learning | ⚪ Planned |
 | NLP | 🟡 Learning |
-| Computer Vision | 🔴 Beginner |
+| Computer Vision | 🟢 Proficient |
 | TensorFlow | 🔴 Beginner |
-| PyTorch | 🟢 Proficient |
+| PyTorch | 🟡 Learning |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
-| Kubernetes | 🟢 Proficient |
-| CI/CD | 🟡 Learning |
-| AWS | ⚪ Planned |
-| Azure | 🔴 Beginner |
+| Docker | 🟡 Learning |
+| Kubernetes | 🔴 Beginner |
+| CI/CD | ⚪ Planned |
+| AWS | 🔴 Beginner |
+| Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
-| Web3 | 🟡 Learning |
-| Cloud Computing | ⚪ Planned |
+| Blockchain | 🟡 Learning |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | 🟢 Proficient |
 
 </details>
 
@@ -459,7 +554,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 18, 2026
+**Last Updated:** December 19, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
