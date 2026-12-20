@@ -46,36 +46,50 @@
 
 ### 📑 Hacker News
 
-- **[The free-energy principle: a unified brain theory? (2010) [pdf]](https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf)**
-  *<p>Article URL: <a href="https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>
-<p>Comments ...*
-  📅 Sun, 20 Dec 2026 15:23:44 +0000
-
-- **[Show HN: Open list of 51 direct cancellation links and refund dispute scripts](https://github.com/hitxueliang/cancel-without-pain)**
-  *<p>Article URL: <a href="https://github.com/hitxueliang/cancel-without-pain">https://github.com/hitxueliang/cancel-without-pain</a></p>
+- **[I Got a Live Feed of Everyone's Gemini Chat Titles](https://paul.koeck.dev/writeups/gemini-chat-titles)**
+  *<p>Article URL: <a href="https://paul.koeck.dev/writeups/gemini-chat-titles">https://paul.koeck.dev/writeups/gemini-chat-titles</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=5...*
-  📅 Sun, 20 Dec 2026 14:40:15 +0000
+  📅 Sun, 20 Dec 2026 19:52:05 +0000
 
-- **[What RLHF and human in the loop mean](https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean)**
-  *<p>Article URL: <a href="https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>
-<p>Comments URL: <a href="https:...*
-  📅 Sun, 20 Dec 2026 13:27:42 +0000
+- **[3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)**
+  *<p>Article URL: <a href="https://github.com/deepseek-ai/3fs">https://github.com/deepseek-ai/3fs</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979897">https://news.ycombinato...*
+  📅 Sun, 20 Dec 2026 18:22:56 +0000
 
-- **[Block Anthropic traffic from your websites](https://github.com/LEXUGE/robotic)**
-  *<p>Article URL: <a href="https://github.com/LEXUGE/robotic">https://github.com/LEXUGE/robotic</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50976255">https://news.ycombinator....*
-  📅 Sun, 20 Dec 2026 12:37:23 +0000
+- **[A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)**
+  *<p>Article URL: <a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</a></p>
+<p>Comments URL: <a href="https://news.yco...*
+  📅 Sun, 20 Dec 2026 18:11:16 +0000
 
-- **[Cloudflare blocks users who try to avoid being fingerprinted](https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg)**
-  *<p>Article URL: <a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>
-<p>Comments URL: <a hr...*
-  📅 Sun, 20 Dec 2026 11:13:15 +0000
+- **[Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)**
+  *<p>Article URL: <a href="https://luxir.org/">https://luxir.org/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979538">https://news.ycombinator.com/item?id=50979538</a></p>
+<...*
+  📅 Sun, 20 Dec 2026 17:54:24 +0000
 
-- **[US found forever chemicals, sewage sludge in milk, beef; downplayed risk](https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388)**
-  *<p>Article URL: <a href="https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3...*
-  📅 Sun, 20 Dec 2026 10:44:11 +0000
+- **[Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)**
+  *<p>Article URL: <a href="https://loderunner2099.techpique.com">https://loderunner2099.techpique.com</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50979374">https://news.ycombi...*
+  📅 Sun, 20 Dec 2026 17:41:43 +0000
+
+- **[Eating blueberries increases blood flow to brain regions linked to cognition](https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html)**
+  *<p>Article URL: <a href="https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>
+<p>Comments URL:...*
+  📅 Sun, 20 Dec 2026 16:57:50 +0000
 
 ### 📑 TechCrunch
+
+- **[The underrated pleasures of an internet radio](https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/)**
+  *For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide...*
+  📅 Sun, 20 Dec 2026 18:34:00 +0000
+
+- **[Timothée Chalamet closes SNL with a plea for AI guardrails](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)**
+  *Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry....*
+  📅 Sun, 20 Dec 2026 17:26:34 +0000
+
+- **[TechCrunch Mobility: From a beer run to a driverless truck business](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)**
+  *Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it....*
+  📅 Sun, 20 Dec 2026 17:05:00 +0000
 
 - **[a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)**
   *Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a "Weird Science" home....*
@@ -89,29 +103,15 @@
   *An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”...*
   📅 Sat, 19 Dec 2026 20:43:28 +0000
 
-- **[Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)**
-  *Anthropic said, "We expect this approach to be unpopular."...*
-  📅 Sat, 19 Dec 2026 20:05:57 +0000
-
-- **[The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free](https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/)**
-  *For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store....*
-  📅 Sat, 19 Dec 2026 18:00:00 +0000
-
-- **[The best gadgets to make traveling easier this holiday season](https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/)**
-  *Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient....*
-  📅 Sat, 19 Dec 2026 17:23:18 +0000
-
 ### 📑 Dev.to
 
-- **[Two coding agents, two Git worktrees, one very confused test database](https://dev.to/chen_whaz/two-coding-agents-two-git-worktrees-one-very-confused-test-database-k7f)**
-  *<p>A developer on X asked how to keep Claude Code and Codex from undoing each other's fixes. I'd start by checking where their tests write.</p>
+- **[Building PingAtlas: honest network diagnostics with no account and no cloud probes](https://dev.to/grahammiranda13wins/building-pingatlas-honest-network-diagnostics-with-no-account-and-no-cloud-probes-1gio)**
+  *<p><em>Kurz auf Deutsch: PingAtlas ist eine Netzwerkdiagnose-App für iPhone, iPad und Mac. Sie misst ICMP-Pings, ausgewählte Spielregionen und Web-Antwortzeiten direkt auf dem Gerät — ohne Konto und o...*
+  📅 Sun, 20 Dec 2026 20:48:42 +0000
 
-<p>Imagine Claude is adding a free trial. Codex is fixi...*
-  📅 Sun, 20 Dec 2026 16:31:42 +0000
-
-- **[How to change App Store screenshots after release](https://dev.to/keymaker_technologies/how-to-change-app-store-screenshots-after-release-4gl6)**
-  *<p><a class="article-body-image-wrapper" href="https://media2.dev.to/dynamic/image/width=800%2Cheight=%2Cfit=scale-down%2Cgravity=auto%2Cformat=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws...*
-  📅 Sun, 20 Dec 2026 16:31:31 +0000
+- **[Your customer doesn't care that it's AI. They care that the answer is right.](https://dev.to/fusionaldev/your-customer-doesnt-care-that-its-ai-they-care-that-the-answer-is-right-m3p)**
+  *<p>If an internal workflow produces something a customer will see, the label on the tool is beside the point. The real question is whether the result is accurate enough to use, and whether a person ca...*
+  📅 Sun, 20 Dec 2026 20:46:53 +0000
 
 </details>
 
@@ -119,105 +119,105 @@
 
 ### 📈 Daily Trending
 
-- **[UrbanChameleon/Lossless-Scaling-2026](https://github.com/UrbanChameleon/Lossless-Scaling-2026)** ⭐ 546
+- **[ChipBeeRegister/Lossless-Scaling-2026](https://github.com/ChipBeeRegister/Lossless-Scaling-2026)** ⭐ 689
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
 
-- **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** ⭐ 245
-  ![Python](https://img.shields.io/badge/-Python-blue)
+- **[LEXUGE/robotic](https://github.com/LEXUGE/robotic)** ⭐ 557
+  ![None](https://img.shields.io/badge/-None-lightgrey)
   Block known Anthropic source networks
+
+- **[GTA-VI-Port-DownIoad/.github](https://github.com/GTA-VI-Port-DownIoad/.github)** ⭐ 314
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Grand Theft Auto VI takes players to the vibrant state of Leonida, featuring the iconic Vice City and a vast open world filled with dynamic environments, criminal activities, and memorable characters.
+
+- **[mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii)** ⭐ 168
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
 
 - **[Lost-Ark-LOA-Logs/.github](https://github.com/Lost-Ark-LOA-Logs/.github)** ⭐ 149
   ![None](https://img.shields.io/badge/-None-lightgrey)
   LOA Logs is a combat monitoring and performance analysis tool designed for Lost Ark.
 
-- **[mihawk-99/PS5_Mariachii](https://github.com/mihawk-99/PS5_Mariachii)** ⭐ 138
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  Independent NX2 emulator built from scratch for PS5. NOT a fork of Lichii or any Yuzu-derived project.
+- **[ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect)** ⭐ 134
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  None
 
-- **[ycwdjb599-hub/ThreadFit](https://github.com/ycwdjb599-hub/ThreadFit)** ⭐ 114
+- **[ycwdjb599-hub/ThreadFit](https://github.com/ycwdjb599-hub/ThreadFit)** ⭐ 134
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   Interactive cloth simulation in C++ and WebAssembly. Try freehand cutting, multilayer clothing, wind and inertia in your browser.
 
-- **[ESP-DECT/esp-dect](https://github.com/ESP-DECT/esp-dect)** ⭐ 105
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  None
-
-- **[noclipepe/poseidons-kiss](https://github.com/noclipepe/poseidons-kiss)** ⭐ 85
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Can toilet bowl geometry prevent splashback? An exploratory 2D fluid simulation across 54 bowl designs and 888 simulation runs.
-
-- **[liu56646/CVEIntel](https://github.com/liu56646/CVEIntel)** ⭐ 82
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  CVE 速览 · 个人 iOS 漏洞情报聚合与 CNA 远程通知
+- **[hitxueliang/cancel-without-pain](https://github.com/hitxueliang/cancel-without-pain)** ⭐ 119
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Direct subscription cancellation URLs, hidden downgrade flows & billing support scripts across 50+ US/UK/AU services (no dark-pattern mazes).
 
 ### 📈 Weekly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 35,568
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 35,891
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 24,492
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 25,241
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 9,826
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 11,436
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 7,054
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 7,392
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
-- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 6,483
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** ⭐ 6,551
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 5,146
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 5,332
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 4,346
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 4,450
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
-- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,376
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,384
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 35,568
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 35,892
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 33,807
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 33,922
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 24,492
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 25,241
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 17,548
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 17,634
   ![C++](https://img.shields.io/badge/-C++-pink)
   Open an app. You're in iOS.
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 15,694
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 15,887
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,061
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,135
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Visual Studio Code, rebuilt in Rust
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 12,207
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 12,316
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 10,960
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 11,436
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
 ## 🚀 Latest Releases
 
@@ -485,19 +485,19 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | ⚪ Planned |
-| Python | ⚪ Planned |
-| JavaScript | 🟡 Learning |
-| TypeScript | 🟡 Learning |
-| Go | 🟡 Learning |
+| Java | 🟢 Proficient |
+| Python | 🔴 Beginner |
+| JavaScript | 🔴 Beginner |
+| TypeScript | ⚪ Planned |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
-| Spring Boot | 🟡 Learning |
-| Django | 🟢 Proficient |
+| React | 🟡 Learning |
+| Spring Boot | ⚪ Planned |
+| Django | 🔴 Beginner |
 | Node.js | ⚪ Planned |
 | Next.js | 🟡 Learning |
 
@@ -505,10 +505,10 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
+| Penetration Testing | 🟢 Proficient |
 | Web Security | 🟡 Learning |
-| Network Security | 🟢 Proficient |
-| OWASP | 🟢 Proficient |
+| Network Security | 🟡 Learning |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
@@ -517,27 +517,27 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Machine Learning | 🟡 Learning |
 | Deep Learning | 🔴 Beginner |
 | NLP | 🔴 Beginner |
-| Computer Vision | ⚪ Planned |
+| Computer Vision | 🟢 Proficient |
 | TensorFlow | 🟢 Proficient |
-| PyTorch | 🟢 Proficient |
+| PyTorch | 🔴 Beginner |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
 | Docker | 🔴 Beginner |
-| Kubernetes | 🟡 Learning |
-| CI/CD | 🟢 Proficient |
-| AWS | 🔴 Beginner |
-| Azure | ⚪ Planned |
+| Kubernetes | 🔴 Beginner |
+| CI/CD | 🟡 Learning |
+| AWS | ⚪ Planned |
+| Azure | 🟢 Proficient |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | ⚪ Planned |
-| Web3 | 🟢 Proficient |
-| Cloud Computing | 🟢 Proficient |
+| Blockchain | 🟡 Learning |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
