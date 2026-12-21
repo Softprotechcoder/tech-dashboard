@@ -46,33 +46,32 @@
 
 ### 📑 Hacker News
 
-- **[EY study: 58% employees say checking the output of AI agents takes more effort](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)**
-  *<p>Article URL: <a href="https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned">https://www.ey.com/en_gl/newsroom/2026/12/ey-stud...*
-  📅 Mon, 21 Dec 2026 01:58:31 +0000
+- **[Brain adapts to robotic 'Third Thumb' almost instantly, study finds](https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds)**
+  *<p>Article URL: <a href="https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds">https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-a...*
+  📅 Mon, 21 Dec 2026 12:54:46 +0000
 
-- **[OpenAI halts AI experiment after agents begin pursuing own goals](https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/)**
-  *<p>Article URL: <a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/">https://www.reuters.com/business/openai-halts-ai-experiment-afte...*
-  📅 Mon, 21 Dec 2026 01:45:19 +0000
+- **[The Voynich Manuscript: What we tried so far](https://science.caseyhandmer.com/voynich/)**
+  *<p>Article URL: <a href="https://science.caseyhandmer.com/voynich/">https://science.caseyhandmer.com/voynich/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50989800">https://n...*
+  📅 Mon, 21 Dec 2026 12:41:57 +0000
 
-- **[Anthropic to block Claude from being used to pretrain new AI models](https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html)**
-  *<p>Article URL: <a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.c...*
-  📅 Mon, 21 Dec 2026 01:30:52 +0000
+- **[Meta Spies on Muse Conversations](https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html)**
+  *<p>Article URL: <a href="https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html">https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html</a><...*
+  📅 Mon, 21 Dec 2026 12:23:01 +0000
 
-- **[I Quit My Job](https://www.lowimpactfruit.com/p/i-quit-my-job)**
-  *<p>Article URL: <a href="https://www.lowimpactfruit.com/p/i-quit-my-job">https://www.lowimpactfruit.com/p/i-quit-my-job</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50983794"...*
-  📅 Mon, 21 Dec 2026 00:57:43 +0000
+- **[ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation](https://actionmeshv2.rsabathier.com/)**
+  *<p>Article URL: <a href="https://actionmeshv2.rsabathier.com/">https://actionmeshv2.rsabathier.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50989370">https://news.ycombi...*
+  📅 Mon, 21 Dec 2026 12:01:44 +0000
 
-- **[Anthropic's developer backlash has officially broken a GitHub record](https://twitter.com/hanoverr56/status/2134663585133412667)**
-  *<p>Article URL: <a href="https://twitter.com/hanoverr56/status/2134663585133412667">https://twitter.com/hanoverr56/status/2134663585133412667</a></p>
-<p>Comments URL: <a href="https://news.ycombinator...*
-  📅 Mon, 21 Dec 2026 00:50:08 +0000
+- **[Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)**
+  *<p>Article URL: <a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-fo...*
+  📅 Mon, 21 Dec 2026 09:47:28 +0000
 
-- **[Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography](https://danclark.org/blog/anthropic-verified-ai-guardrails)**
-  *<p>Article URL: <a href="https://danclark.org/blog/anthropic-verified-ai-guardrails">https://danclark.org/blog/anthropic-verified-ai-guardrails</a></p>
-<p>Comments URL: <a href="https://news.ycombinat...*
-  📅 Mon, 21 Dec 2026 00:41:17 +0000
+- **[To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)**
+  *<p>Article URL: <a href="https://twitter.com/arthurmensch/status/2134902728568774739">https://twitter.com/arthurmensch/status/2134902728568774739</a></p>
+<p>Comments URL: <a href="https://news.ycombin...*
+  📅 Mon, 21 Dec 2026 09:32:34 +0000
 
 ### 📑 TechCrunch
 
@@ -102,29 +101,25 @@
 
 ### 📑 Dev.to
 
-- **[Who owns the 9 AM send? A shift-change check with OpenClaw](https://dev.to/prashantkumar0075hub/who-owns-the-9-am-send-a-shift-change-check-with-openclaw-2c3g)**
-  *<p><em>This is a submission for the <a href="https://dev.to/challenges/openclaw-2026-12-16">OpenClaw Challenge: Round 2</a>.</em></p>
+- **[NemoChonk-Nano-95B-A7B Compact on an RTX 3070 Ti 8GB: 11.2 tok/s Generation on Strata v0.2.35, Decided by a 13.61GiB Pinned RAM Budget](https://dev.to/8gblab/nemochonk-nano-95b-a7b-compact-on-an-rtx-3070-ti-8gb-112-toks-generation-on-strata-v0235-2k8n)**
+  *<h1>
+  
+  
+  NemoChonk-Nano-95B-A7B Compact on an RTX 3070 Ti 8GB: 11.2 tok/s Generation on Strata v0.2.35, Decided by a 13.61GiB Pinned RAM Budget
+</h1>
+
+
+
 
 <h2>
   
   
-  What it does
-</h2>
+  Conclusion - Measured Through...*
+  📅 Mon, 21 Dec 2026 13:46:34 +0000
 
-<p>At 8:20 AM, the renewal audie...*
-  📅 Mon, 21 Dec 2026 03:12:44 +0000
-
-- **[The suspect who was never late: what Sentry Agent Tracing showed about a phone murder mystery](https://dev.to/yehudachelli/the-suspect-who-was-never-late-what-sentry-agent-tracing-showed-about-a-phone-murder-mystery-40d9)**
-  *<p><em>This is a submission for the <a href="https://dev.to/challenges/sentry-2026-12-02">Sentry Agent Tracing Challenge</a></em></p>
-
-<h2>
-  
-  
-  What I Built
-</h2>
-
-<p>Night Switchboard is a murder...*
-  📅 Mon, 21 Dec 2026 03:11:36 +0000
+- **[My SQL Join Doubled Every Row — The 3 Checks I Run Now](https://dev.to/simantdhakal/my-sql-join-doubled-every-row-the-3-checks-i-run-now-45e8)**
+  *<p>My sales total doubled, and my first thought was that the data was wrong. It was not. My JOIN was fine too — it did exactly what I asked. The problem was my keys: one order matched more than one ro...*
+  📅 Mon, 21 Dec 2026 13:46:32 +0000
 
 </details>
 
@@ -132,103 +127,103 @@
 
 ### 📈 Daily Trending
 
-- **[yaojingang/AIChat](https://github.com/yaojingang/AIChat)** ⭐ 25
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验
-
-- **[stark4x/Alpha_Arena_Trading_System](https://github.com/stark4x/Alpha_Arena_Trading_System)** ⭐ 5
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Hyperliquid 多模型交易实验室，支持风控、订单执行和中英文仪表盘。Compare Claude, GPT, Gemini and DeepSeek on a shared market snapshot. Try the key-free demo.
-
-- **[I-Am-Na/A3E-Spot-RL](https://github.com/I-Am-Na/A3E-Spot-RL)** ⭐ 3
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Isaac Lab PPO curriculum RL pipeline for rough-terrain Spot locomotion under variable payload (+2–4 kg) & CoM DR — powering the Fire_Digger post-fire ember suppression robot.
-
-- **[DammnMing/tencent-seckill-extension](https://github.com/DammnMing/tencent-seckill-extension)** ⭐ 3
+- **[falconer1340/vector-search-rag-kit](https://github.com/falconer1340/vector-search-rag-kit)** ⭐ 289
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  腾讯云轻量应用服务器（38元/年）Chrome MV3 抢购助手便携版
+  Hybrid Vector Search, Reranking, pgvector & Qdrant Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
 
-- **[zm2x1/ZMAX-Pets](https://github.com/zm2x1/ZMAX-Pets)** ⭐ 2
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  ZMAX Pets - Interactive Desktop Companions for Windows (Developed by Eyad Alaa, built on Shimeji)
+- **[rolandglass79/threejs-shaders-kit](https://github.com/rolandglass79/threejs-shaders-kit)** ⭐ 289
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Three.js WebGL Shaders, Postprocessing & 3D Scenes Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
 
-- **[wei0413/research-skill](https://github.com/wei0413/research-skill)** ⭐ 2
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  research-skill
+- **[teresamelendez/kling-ai-video-luma-dream-machine-kit](https://github.com/teresamelendez/kling-ai-video-luma-dream-machine-kit)** ⭐ 289
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Production Agent Skills for Kling Ai Video & Luma Dream Machine Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
 
-- **[amirzema/pneumonia-AI-detection-mobilenetv2](https://github.com/amirzema/pneumonia-AI-detection-mobilenetv2)** ⭐ 2
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Détection de pneumonie sur radiographies pulmonaires par Transfer Learning MobileNetV2 (TensorFlow/Keras), avec application Streamlit et visualisation Grad-CAM. Projet pédagogique
+- **[lock2049/nextjs-app-router-kit](https://github.com/lock2049/nextjs-app-router-kit)** ⭐ 288
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Next.js App Router, Server Components & Edge Middleware Kit — curated Agent Skills for Claude Code, Cursor, Codex, and Windsurf.
 
-- **[ranajahanzaib/faultbench-rv32](https://github.com/ranajahanzaib/faultbench-rv32)** ⭐ 2
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  None
+- **[butteremacs14/blockchain-openai-api-kit](https://github.com/butteremacs14/blockchain-openai-api-kit)** ⭐ 288
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Production Agent Skills for Blockchain & Openai Api Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+
+- **[timeseriesbalancer7807/terminal-web-scraping-kit](https://github.com/timeseriesbalancer7807/terminal-web-scraping-kit)** ⭐ 288
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Production Agent Skills for Terminal & Web Scraping Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+
+- **[kettlerollback/pnpm-typescript-best-practices-kit](https://github.com/kettlerollback/pnpm-typescript-best-practices-kit)** ⭐ 288
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Production Agent Skills for Pnpm & Typescript Best Practices Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
+
+- **[bashkubernetes/grafana-cline-kit](https://github.com/bashkubernetes/grafana-cline-kit)** ⭐ 288
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Production Agent Skills for Grafana & Cline Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).
 
 ### 📈 Weekly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 36,452
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 37,740
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 26,261
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 28,198
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 13,690
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 18,051
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 7,804
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 8,763
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 5,535
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 5,960
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
 
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 4,574
+- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 4,794
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
 
-- **[ChipBeeRegister/Lossless-Scaling-2026](https://github.com/ChipBeeRegister/Lossless-Scaling-2026)** ⭐ 2,865
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-
-- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,449
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,664
   ![Python](https://img.shields.io/badge/-Python-blue)
-  3D modeling, lighting and path tracing for AI agents. One 1.15 MB file, no dependencies. v1.0.1: fast, leak-free booleans and smaller GLBs.
+  3D modeling, lighting and path tracing for AI agents. One 1.11 MB file, no dependencies.
+
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,461
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 36,452
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 37,740
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 34,243
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 34,871
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 26,261
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 28,198
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 17,750
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 18,082
   ![C++](https://img.shields.io/badge/-C++-pink)
   Open an app. You're in iOS.
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 16,209
-  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
-  VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
-
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,209
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  Visual Studio Code, rebuilt in Rust
-
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 13,690
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 18,051
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 12,458
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 16,777
+  ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
+  VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
+
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,393
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Visual Studio Code, rebuilt in Rust
+
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 12,751
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
@@ -498,50 +493,50 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
-| Python | ⚪ Planned |
-| JavaScript | 🟢 Proficient |
-| TypeScript | ⚪ Planned |
-| Go | 🟡 Learning |
+| Java | ⚪ Planned |
+| Python | 🔴 Beginner |
+| JavaScript | 🟡 Learning |
+| TypeScript | 🟢 Proficient |
+| Go | 🔴 Beginner |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🔴 Beginner |
+| React | 🟡 Learning |
 | Spring Boot | 🔴 Beginner |
 | Django | 🟡 Learning |
 | Node.js | 🟡 Learning |
-| Next.js | 🟡 Learning |
+| Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟡 Learning |
-| Web Security | 🟡 Learning |
-| Network Security | 🟢 Proficient |
-| OWASP | ⚪ Planned |
+| Penetration Testing | 🟢 Proficient |
+| Web Security | ⚪ Planned |
+| Network Security | 🔴 Beginner |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🔴 Beginner |
-| Deep Learning | 🔴 Beginner |
-| NLP | ⚪ Planned |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | 🟢 Proficient |
+| NLP | 🔴 Beginner |
 | Computer Vision | 🟡 Learning |
-| TensorFlow | 🔴 Beginner |
+| TensorFlow | ⚪ Planned |
 | PyTorch | 🟡 Learning |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
-| Kubernetes | 🟢 Proficient |
+| Docker | 🟢 Proficient |
+| Kubernetes | 🟡 Learning |
 | CI/CD | 🔴 Beginner |
-| AWS | 🟡 Learning |
+| AWS | ⚪ Planned |
 | Azure | 🔴 Beginner |
 
 ### Other
@@ -550,7 +545,7 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | Blockchain | 🟡 Learning |
 | Web3 | ⚪ Planned |
-| Cloud Computing | ⚪ Planned |
+| Cloud Computing | 🔴 Beginner |
 
 </details>
 
