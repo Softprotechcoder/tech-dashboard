@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 21, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 22, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,34 +46,36 @@
 
 ### 📑 Hacker News
 
-- **[Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)**
-  *<p>Article URL: <a href="https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1">https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1</a></p>
-<p>Comments URL: <a href="https://news.ycomb...*
-  📅 Mon, 21 Dec 2026 23:34:20 +0000
+- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)**
+  *<p>Article URL: <a href="https://github.com/day50-dev/unrefuse">https://github.com/day50-dev/unrefuse</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51001491">https://news.ycom...*
+  📅 Tue, 22 Dec 2026 03:39:25 +0000
 
-- **[An Update from the GameMaker Team](https://gamemaker.io/en/blog/gamemaker-team-update)**
-  *<p>Article URL: <a href="https://gamemaker.io/en/blog/gamemaker-team-update">https://gamemaker.io/en/blog/gamemaker-team-update</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=5...*
-  📅 Mon, 21 Dec 2026 23:26:51 +0000
+- **[Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)**
+  *<p>Article URL: <a href="https://kevinnbass.github.io/anthropic-network-money-congress/">https://kevinnbass.github.io/anthropic-network-money-congress/</a></p>
+<p>Comments URL: <a href="https://news.y...*
+  📅 Tue, 22 Dec 2026 03:33:41 +0000
 
-- **[IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)**
-  *<p>Article URL: <a href="https://iacr.org/policy/ai_statement.html">https://iacr.org/policy/ai_statement.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=50998800">https://n...*
-  📅 Mon, 21 Dec 2026 22:56:11 +0000
+- **[Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)**
+  *<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>"Opus 5.6's safeguards stopped the response above"</p>
+<hr />
+<p>Comments URL: <a h...*
+  📅 Tue, 22 Dec 2026 02:25:42 +0000
 
-- **[The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/)**
-  *<p>Article URL: <a href="https://liorpachter.wordpress.com/2026/12/21/affine-transformations/">https://liorpachter.wordpress.com/2026/12/21/affine-transformations/</a></p>
-<p>Comments URL: <a href="ht...*
-  📅 Mon, 21 Dec 2026 22:14:26 +0000
+- **[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)**
+  *<p>Article URL: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com...*
+  📅 Tue, 22 Dec 2026 02:18:16 +0000
 
-- **[Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)**
-  *<p>Article URL: <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-cl...*
-  📅 Mon, 21 Dec 2026 22:00:36 +0000
+- **[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)**
+  *<p>Article URL: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000756">https://new...*
+  📅 Tue, 22 Dec 2026 02:10:43 +0000
 
-- **[Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open](https://pluto.security/blog/ai-ides-zero-click-rce/)**
-  *<p>Article URL: <a href="https://pluto.security/blog/ai-ides-zero-click-rce/">https://pluto.security/blog/ai-ides-zero-click-rce/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id...*
-  📅 Mon, 21 Dec 2026 21:46:34 +0000
+- **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)**
+  *<p>Article URL: <a href="https://mesmer.tools/free-tools/tts-generator">https://mesmer.tools/free-tools/tts-generator</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000025">h...*
+  📅 Tue, 22 Dec 2026 00:48:53 +0000
 
 ### 📑 TechCrunch
 
@@ -82,7 +84,7 @@
   📅 Mon, 21 Dec 2026 21:55:48 +0000
 
 - **[This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory](https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/)**
-  *Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel....*
+  *Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel....*
   📅 Mon, 21 Dec 2026 21:46:02 +0000
 
 - **[Less diligence, smaller stakes — how VC has changed in the last decade](https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/)**
@@ -103,15 +105,15 @@
 
 ### 📑 Dev.to
 
-- **[Your Agent Scored 14/20. Run It Again With the Same Prompt: 8/20. pass@5 Reads 82% and pass^5 Reads 26%.](https://dev.to/yuya_ai_lab/your-agent-scored-1420-run-it-again-with-the-same-prompt-820-pass5-reads-82-and-pass5-reads-e74)**
-  *<p>You changed one line of your agent's prompt and ran the eval on 20 tasks. It scored 12/20. Last week it was 14/20. Do you keep the change?</p>
+- **[How we improved our Three.js game graphics, one waterfall at a time](https://dev.to/sohrabzia/how-we-improved-our-threejs-game-graphics-one-waterfall-at-a-time-254o)**
+  *<p>Look at the gap between the character’s left elbow and the waterfall. In the first build of Highland Valley, you can draw a straight line through the blue lake, the green bank and a few triangles o...*
+  📅 Tue, 22 Dec 2026 04:54:20 +0000
 
-<p>Before you answer, here is the same question asked...*
-  📅 Mon, 21 Dec 2026 23:53:32 +0000
+- **[Same total. Opposite trends.](https://dev.to/dhrubojyoti/same-total-opposite-trends-1ap9)**
+  *<p>A reader on <a href="https://dev.to/dhrubojyoti/one-edit-counted-twice-2nee">yesterday's post</a> asked whether a team that saved only 28-day totals could recover the daily numbers.</p>
 
-- **[Lovable Project on React + Vite? Upgrade It for a Mobile App](https://dev.to/batmanofweb/lovable-project-on-react-vite-upgrade-it-for-a-mobile-app-39ll)**
-  *<p>If you open an older Lovable project and ask for an iPhone and Android app, Lovable will stop you first. Its <a href="https://docs.lovable.dev/features/mobile-apps" rel="noopener noreferrer">mobile...*
-  📅 Mon, 21 Dec 2026 23:51:27 +0000
+<p>My firs...*
+  📅 Tue, 22 Dec 2026 04:54:20 +0000
 
 </details>
 
@@ -119,103 +121,103 @@
 
 ### 📈 Daily Trending
 
-- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** ⭐ 528
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
-
-- **[GTA-Vl-Port-DownIoad/.github](https://github.com/GTA-Vl-Port-DownIoad/.github)** ⭐ 262
+- **[Hogwart-Legacy-Hck/.github](https://github.com/Hogwart-Legacy-Hck/.github)** ⭐ 90
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  Grand Theft Auto VI is an ambitious open-world adventure set in the fictional state of Leonida, featuring Vice City and its surrounding regions.
+  Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.
 
-- **[SaveRift/ViceExchange](https://github.com/SaveRift/ViceExchange)** ⭐ 228
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  A free, browser-based GTA VI story save editor for PS5 and Xbox X|S. Explore the apps, build your own and try them in the local playground.
+- **[zhaoboy9692/txsp-media-relay](https://github.com/zhaoboy9692/txsp-media-relay)** ⭐ 46
+  ![Go](https://img.shields.io/badge/-Go-cyan)
+  Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)
 
-- **[yaojingang/AIChat](https://github.com/yaojingang/AIChat)** ⭐ 203
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  AIChat — 开源企业级多站点 AI Agent 智能客服、营销留资与人机协同系统（浮窗挂件 + 独立对话页 + Hybrid RAG + FAQ 门户 + CLI 零停机热发布），可通过 www.liekan.com 在线体验
-
-- **[Minecraft-Jenny-Mod-Download/.github](https://github.com/Minecraft-Jenny-Mod-Download/.github)** ⭐ 202
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Minecraft Jenny Mod is a fan-made modification that expands the Minecraft experience with custom characters, companion interactions, animations, and additional gameplay elements.
-
-- **[LossIess-Scaling-Download-Update/.github](https://github.com/LossIess-Scaling-Download-Update/.github)** ⭐ 183
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Lossless Scaling is a Windows graphics utility created to improve image quality and motion smoothness in PC games.
-
-- **[samiahraf/proxy-server](https://github.com/samiahraf/proxy-server)** ⭐ 157
+- **[ttufts/skylight-local](https://github.com/ttufts/skylight-local)** ⭐ 24
   ![Python](https://img.shields.io/badge/-Python-blue)
-  Free proxy collector, health-checker and API server. Scrapes 500+ public sources, verifies proxies with real HTTP checks, serves live results through a REST API and dashboard. Live demo: https://samiahrafnirob.com/proxy-server/
+  Self-host the Skylight Calendar frame app against your own server — local calendar, chores, lists, meals, rewards, and photos, with no cloud account. Independent interoperability project, not affiliated with Skylight.
 
-- **[Destroyerterbarn/PClabs](https://github.com/Destroyerterbarn/PClabs)** ⭐ 137
-  ![Perl](https://img.shields.io/badge/-Perl-lightgrey)
+- **[adimhsd/pemrograman-dasar-lanjutan](https://github.com/adimhsd/pemrograman-dasar-lanjutan)** ⭐ 15
+  ![Python](https://img.shields.io/badge/-Python-blue)
   None
+
+- **[YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft)** ⭐ 15
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本
+
+- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 15
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+
+- **[yyexee/android-unseen-remote](https://github.com/yyexee/android-unseen-remote)** ⭐ 11
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Android无感远控（无障碍覆盖层点击穿透 / GHOSTTAP 类）的防御向研究：记录 AOSP InputDispatcher 机制、可观测特征、修复建议，并附基于 adb 的只读检测脚本 check_a11y_abuse.py。
+
+- **[1RHorizon/lumix-s5m2x-ai-af](https://github.com/1RHorizon/lumix-s5m2x-ai-af)** ⭐ 11
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Retrained VIP-NPU AI Human AF model (hm_d_nw_2nd) for Panasonic LUMIX DC-S5M2X V2.7 — RTX 5090 trained, Acuity INT8 & real-camera verified, safe full-UPD flasher
 
 ### 📈 Weekly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 38,494
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
-
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 29,640
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,132
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 19,475
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 20,130
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 9,496
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 9,779
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** ⭐ 6,226
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-
-- **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** ⭐ 4,970
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.
-
-- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,810
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
-
-- **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** ⭐ 2,594
+- **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** ⭐ 2,909
   ![C++](https://img.shields.io/badge/-C++-pink)
   Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
 
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,872
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
+
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,540
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
+
+- **[emberian/swarmholler](https://github.com/emberian/swarmholler)** ⭐ 2,319
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
+
+- **[julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator)** ⭐ 2,227
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss
+
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 38,494
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 38,835
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 35,256
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 35,405
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 29,640
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,132
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 19,475
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 20,130
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 18,242
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 18,363
   ![C++](https://img.shields.io/badge/-C++-pink)
   Open an app. You're in iOS.
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 17,259
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 17,383
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,521
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,579
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Visual Studio Code, rebuilt in Rust
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 12,956
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 13,076
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
@@ -485,40 +487,40 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | ⚪ Planned |
-| Python | 🟢 Proficient |
-| JavaScript | 🔴 Beginner |
-| TypeScript | 🟢 Proficient |
+| Java | 🟡 Learning |
+| Python | ⚪ Planned |
+| JavaScript | 🟢 Proficient |
+| TypeScript | 🔴 Beginner |
 | Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
-| Spring Boot | ⚪ Planned |
+| React | 🔴 Beginner |
+| Spring Boot | 🟡 Learning |
 | Django | 🟡 Learning |
-| Node.js | ⚪ Planned |
-| Next.js | 🟡 Learning |
+| Node.js | 🟡 Learning |
+| Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟡 Learning |
-| Web Security | 🟡 Learning |
-| Network Security | ⚪ Planned |
-| OWASP | 🔴 Beginner |
+| Penetration Testing | 🟢 Proficient |
+| Web Security | 🔴 Beginner |
+| Network Security | 🔴 Beginner |
+| OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🔴 Beginner |
+| Machine Learning | ⚪ Planned |
 | Deep Learning | 🔴 Beginner |
-| NLP | 🔴 Beginner |
-| Computer Vision | ⚪ Planned |
-| TensorFlow | 🟢 Proficient |
+| NLP | 🟢 Proficient |
+| Computer Vision | 🟢 Proficient |
+| TensorFlow | 🟡 Learning |
 | PyTorch | 🟢 Proficient |
 
 ### Devops
@@ -526,18 +528,18 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Docker | 🟢 Proficient |
-| Kubernetes | 🔴 Beginner |
-| CI/CD | 🟡 Learning |
-| AWS | 🟡 Learning |
+| Kubernetes | 🟡 Learning |
+| CI/CD | ⚪ Planned |
+| AWS | ⚪ Planned |
 | Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
+| Blockchain | ⚪ Planned |
 | Web3 | 🟢 Proficient |
-| Cloud Computing | ⚪ Planned |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
@@ -555,7 +557,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 21, 2026
+**Last Updated:** December 22, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
