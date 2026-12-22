@@ -46,36 +46,34 @@
 
 ### 📑 Hacker News
 
-- **[Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals](https://github.com/day50-dev/unrefuse)**
-  *<p>Article URL: <a href="https://github.com/day50-dev/unrefuse">https://github.com/day50-dev/unrefuse</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51001491">https://news.ycom...*
-  📅 Tue, 22 Dec 2026 03:39:25 +0000
+- **[A Language Model Built by Hand](https://www.vals.ai/research/hand-built-language-model)**
+  *<p>Article URL: <a href="https://www.vals.ai/research/hand-built-language-model">https://www.vals.ai/research/hand-built-language-model</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/i...*
+  📅 Tue, 22 Dec 2026 11:50:33 +0000
 
-- **[Sitting Congress members have ties to Anthropic](https://kevinnbass.github.io/anthropic-network-money-congress/)**
-  *<p>Article URL: <a href="https://kevinnbass.github.io/anthropic-network-money-congress/">https://kevinnbass.github.io/anthropic-network-money-congress/</a></p>
-<p>Comments URL: <a href="https://news.y...*
-  📅 Tue, 22 Dec 2026 03:33:41 +0000
+- **[Bosch launches official heat pump APIs for local and remote access](https://developer.bosch-homecomfortgroup.com/)**
+  *<p>Article URL: <a href="https://developer.bosch-homecomfortgroup.com/">https://developer.bosch-homecomfortgroup.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51005157">h...*
+  📅 Tue, 22 Dec 2026 11:36:06 +0000
 
-- **[Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)**
-  *<p>Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914<p>"Opus 5.6's safeguards stopped the response above"</p>
+- **[A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)**
+  *<p>Article URL: <a href="https://xlii.space/eng/little-gift-inboxctl/">https://xlii.space/eng/little-gift-inboxctl/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51004507">htt...*
+  📅 Tue, 22 Dec 2026 10:27:33 +0000
+
+- **[Does Software Architecture Still Matter When AI Writes All the Code](https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code)**
+  *<p>Article URL: <a href="https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code">https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-...*
+  📅 Tue, 22 Dec 2026 10:00:52 +0000
+
+- **[Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)**
+  *<p>This is my fourth month developing MARK, my SAT solver, with ChatGPT, DS and GIN. Today, I had an idea about approaching the problem of polynomial time from a different perspective. We worked throu...*
+  📅 Tue, 22 Dec 2026 09:46:26 +0000
+
+- **[Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)**
+  *<p>Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site.</p>
 <hr />
-<p>Comments URL: <a h...*
-  📅 Tue, 22 Dec 2026 02:25:42 +0000
-
-- **[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)**
-  *<p>Article URL: <a href="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">https://mutable.cc/blog/deepseek-is-crushing-anthropic/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com...*
-  📅 Tue, 22 Dec 2026 02:18:16 +0000
-
-- **[Kimi K3.2 Flash](https://www.kimi.ai/blog/kimi-k3-2-flash)**
-  *<p>Article URL: <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">https://www.kimi.ai/blog/kimi-k3-2-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000756">https://new...*
-  📅 Tue, 22 Dec 2026 02:10:43 +0000
-
-- **[Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)**
-  *<p>Article URL: <a href="https://mesmer.tools/free-tools/tts-generator">https://mesmer.tools/free-tools/tts-generator</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51000025">h...*
-  📅 Tue, 22 Dec 2026 00:48:53 +0000
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51004044">https://news....*
+  📅 Tue, 22 Dec 2026 09:36:14 +0000
 
 ### 📑 TechCrunch
 
@@ -105,15 +103,13 @@
 
 ### 📑 Dev.to
 
-- **[How we improved our Three.js game graphics, one waterfall at a time](https://dev.to/sohrabzia/how-we-improved-our-threejs-game-graphics-one-waterfall-at-a-time-254o)**
-  *<p>Look at the gap between the character’s left elbow and the waterfall. In the first build of Highland Valley, you can draw a straight line through the blue lake, the green bank and a few triangles o...*
-  📅 Tue, 22 Dec 2026 04:54:20 +0000
+- **[With Turborepo's cache, tests that pass in PR CI fail after merge](https://dev.to/shinagawa-web/with-turborepos-cache-tests-that-pass-in-pr-ci-fail-after-merge-2b8m)**
+  *<p>With Turborepo's cache, PR CI can skip tests that a change doesn't affect. But a test that was green in the PR's CI can fail some time after the merge, in the CI for an unrelated change. Nothing in...*
+  📅 Tue, 22 Dec 2026 13:03:00 +0000
 
-- **[Same total. Opposite trends.](https://dev.to/dhrubojyoti/same-total-opposite-trends-1ap9)**
-  *<p>A reader on <a href="https://dev.to/dhrubojyoti/one-edit-counted-twice-2nee">yesterday's post</a> asked whether a team that saved only 28-day totals could recover the daily numbers.</p>
-
-<p>My firs...*
-  📅 Tue, 22 Dec 2026 04:54:20 +0000
+- **[When AI Coding Agents Live on Three Machines, Where Does the Work Run?](https://dev.to/bargan/when-ai-coding-agents-live-on-three-machines-where-does-the-work-run-35il)**
+  *<p>Imagine a laptop reviewing a pull request, a workstation running Claude Code, and a Linux server running Codex. The laptop is where you want to make decisions. It is not necessarily where the work ...*
+  📅 Tue, 22 Dec 2026 13:02:50 +0000
 
 </details>
 
@@ -121,105 +117,105 @@
 
 ### 📈 Daily Trending
 
-- **[Hogwart-Legacy-Hck/.github](https://github.com/Hogwart-Legacy-Hck/.github)** ⭐ 90
+- **[mjie159357-svg/FormFoundry](https://github.com/mjie159357-svg/FormFoundry)** ⭐ 102
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  FormFoundry 形造台：把一句产品需求变成 12 套可编辑、可导出的三维方案，本地运行的三维设计提案工作台。
+
+- **[Hogwart-Legacy-Hck/.github](https://github.com/Hogwart-Legacy-Hck/.github)** ⭐ 92
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Hogwarts Legacy is an open-world action RPG set in the Wizarding World, allowing players to explore Hogwarts, learn powerful spells, and uncover ancient magical secrets.
 
-- **[zhaoboy9692/txsp-media-relay](https://github.com/zhaoboy9692/txsp-media-relay)** ⭐ 46
+- **[zhaoboy9692/txsp-media-relay](https://github.com/zhaoboy9692/txsp-media-relay)** ⭐ 88
   ![Go](https://img.shields.io/badge/-Go-cyan)
   Lightweight Go HTTP media relay for txsp & ystjg (educational & protocol research only)
 
-- **[ttufts/skylight-local](https://github.com/ttufts/skylight-local)** ⭐ 24
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Self-host the Skylight Calendar frame app against your own server — local calendar, chores, lists, meals, rewards, and photos, with no cloud account. Independent interoperability project, not affiliated with Skylight.
-
-- **[adimhsd/pemrograman-dasar-lanjutan](https://github.com/adimhsd/pemrograman-dasar-lanjutan)** ⭐ 15
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  None
-
-- **[YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft)** ⭐ 15
+- **[YILING0013/character-rig-craft](https://github.com/YILING0013/character-rig-craft)** ⭐ 65
   ![Python](https://img.shields.io/badge/-Python-blue)
   给 AI 编程助手用的角色绑定、修形与动画技能：728 条经验、自查流程和 Blender 检查脚本
 
-- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 15
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+- **[quan-viet/agent-cli](https://github.com/quan-viet/agent-cli)** ⭐ 52
+  ![Java](https://img.shields.io/badge/-Java-orange)
+  None
 
-- **[yyexee/android-unseen-remote](https://github.com/yyexee/android-unseen-remote)** ⭐ 11
+- **[Fierceman26/PhyHarness](https://github.com/Fierceman26/PhyHarness)** ⭐ 44
   ![Python](https://img.shields.io/badge/-Python-blue)
-  Android无感远控（无障碍覆盖层点击穿透 / GHOSTTAP 类）的防御向研究：记录 AOSP InputDispatcher 机制、可观测特征、修复建议，并附基于 adb 的只读检测脚本 check_a11y_abuse.py。
+  A Solver-Agnostic, Deterministic Multi-Agent Harness for Wireless & Multi-Physics Hardware Engineering.
 
-- **[1RHorizon/lumix-s5m2x-ai-af](https://github.com/1RHorizon/lumix-s5m2x-ai-af)** ⭐ 11
+- **[next-wong/gramcore](https://github.com/next-wong/gramcore)** ⭐ 39
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  CH32V103 strain-gauge digital scale firmware: sampling, filtering, creep compensation, zero tracking, OLED UI, keypad, flash settings and serial telemetry
+
+- **[ttufts/skylight-local](https://github.com/ttufts/skylight-local)** ⭐ 39
   ![Python](https://img.shields.io/badge/-Python-blue)
-  Retrained VIP-NPU AI Human AF model (hm_d_nw_2nd) for Panasonic LUMIX DC-S5M2X V2.7 — RTX 5090 trained, Acuity INT8 & real-camera verified, safe full-UPD flasher
+  Self-host the Skylight Calendar frame app against your own server — local calendar, chores, lists, meals, rewards, and photos, with no cloud account. Independent interoperability project, not affiliated with Skylight.
 
 ### 📈 Weekly Trending
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,132
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,922
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 20,130
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 21,225
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 9,779
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 10,265
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
-- **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** ⭐ 2,909
+- **[GuangYiDing/OPPO-Pad-Mini-macOS-Release](https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release)** ⭐ 3,178
   ![C++](https://img.shields.io/badge/-C++-pink)
   Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides
 
-- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,872
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 2,943
   ![Python](https://img.shields.io/badge/-Python-blue)
-  3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.
+  3D modeling, animation and photoreal rendering for AI agents. 189x faster than Blender on average across 31 benchmark parts. One 1.22 MB file, no dependencies.
 
-- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,540
+- **[SirilLM/siri-llm](https://github.com/SirilLM/siri-llm)** ⭐ 2,583
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型
 
-- **[emberian/swarmholler](https://github.com/emberian/swarmholler)** ⭐ 2,319
+- **[emberian/swarmholler](https://github.com/emberian/swarmholler)** ⭐ 2,362
   ![Python](https://img.shields.io/badge/-Python-blue)
   Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.
 
-- **[julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator)** ⭐ 2,227
+- **[julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator)** ⭐ 2,230
   ![Python](https://img.shields.io/badge/-Python-blue)
   Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 38,835
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 39,519
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 35,405
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 35,747
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,132
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 30,922
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 20,130
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 21,225
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 18,363
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 18,535
   ![C++](https://img.shields.io/badge/-C++-pink)
-  Open an app. You're in iOS.
+  Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 17,383
+- **[skuza-oss/vodka](https://github.com/skuza-oss/vodka)** ⭐ 17,727
   ![HLSL](https://img.shields.io/badge/-HLSL-lightgrey)
   VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9
 
-- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,579
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 14,729
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   Visual Studio Code, rebuilt in Rust
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 13,076
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 13,282
   ![C](https://img.shields.io/badge/-C-lightgrey)
-  The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
+  The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
 ## 🚀 Latest Releases
 
@@ -277,17 +273,17 @@ Please refer...
 
 ### 📦 tensorflow/tensorflow
 
-**[TensorFlow 2.22.0](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.0)** `v2.22.0`
+**[TensorFlow 2.22.1](https://github.com/tensorflow/tensorflow/releases/tag/v2.22.1)** `v2.22.1`
 
-📅 Released: November 30, 2026
+📅 Released: December 22, 2026
 
-# Release 2.22.0
+# Release 2.22.1
 
 ## TensorFlow
 
-### Breaking Changes
+### Bug Fixes and Other Changes
 
-* The TensorBoard dependency is no longer included by default. If you use `tf.summary.*` APIs or `tf.keras.callbacks.TensorBoard`, please i...
+* **XLA GPU Compiler (`AlgebraicSimplifierVisitor::HandleReduceWindow`):** Preserves element-type conversions and scalar constan...
 
 ---
 
@@ -487,20 +483,20 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
+| Java | 🟢 Proficient |
 | Python | ⚪ Planned |
-| JavaScript | 🟢 Proficient |
+| JavaScript | ⚪ Planned |
 | TypeScript | 🔴 Beginner |
-| Go | 🟢 Proficient |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🔴 Beginner |
-| Spring Boot | 🟡 Learning |
-| Django | 🟡 Learning |
-| Node.js | 🟡 Learning |
+| React | 🟢 Proficient |
+| Spring Boot | 🟢 Proficient |
+| Django | 🔴 Beginner |
+| Node.js | 🔴 Beginner |
 | Next.js | ⚪ Planned |
 
 ### Cybersecurity
@@ -508,28 +504,28 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟢 Proficient |
-| Web Security | 🔴 Beginner |
-| Network Security | 🔴 Beginner |
-| OWASP | 🟢 Proficient |
+| Web Security | 🟢 Proficient |
+| Network Security | 🟡 Learning |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | ⚪ Planned |
-| Deep Learning | 🔴 Beginner |
+| Machine Learning | 🔴 Beginner |
+| Deep Learning | 🟡 Learning |
 | NLP | 🟢 Proficient |
 | Computer Vision | 🟢 Proficient |
-| TensorFlow | 🟡 Learning |
-| PyTorch | 🟢 Proficient |
+| TensorFlow | 🔴 Beginner |
+| PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | 🟡 Learning |
-| CI/CD | ⚪ Planned |
+| Docker | ⚪ Planned |
+| Kubernetes | ⚪ Planned |
+| CI/CD | 🟡 Learning |
 | AWS | ⚪ Planned |
 | Azure | ⚪ Planned |
 
@@ -537,9 +533,9 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | ⚪ Planned |
-| Web3 | 🟢 Proficient |
-| Cloud Computing | 🟡 Learning |
+| Blockchain | 🟢 Proficient |
+| Web3 | ⚪ Planned |
+| Cloud Computing | 🟢 Proficient |
 
 </details>
 
