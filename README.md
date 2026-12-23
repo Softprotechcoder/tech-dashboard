@@ -20,7 +20,7 @@
 | Metric | Count |
 |--------|-------|
 | 📰 Latest News Articles | 26 |
-| 🔥 Trending Repositories | 0 |
+| 🔥 Trending Repositories | 45 |
 | 🎯 Latest Releases | 0 |
 | 🎯 Learning Goals | 4 |
 
@@ -46,33 +46,34 @@
 
 ### 📑 Hacker News
 
-- **[Ask HN: AI Labs, are there adults in the room?](https://news.ycombinator.com/item?id=51017485)**
-  *<p>Obviously it's getting harder to know what's true and what's just hype/marketing/fud etc ... but worrying signals keep flashing.<p>I'm not even talking about the constant barrage of massive hacks a...*
-  📅 Wed, 23 Dec 2026 02:26:06 +0000
+- **[Building a Flying Whale](https://uzupan.com/projects/flying-whale/)**
+  *<p>Article URL: <a href="https://uzupan.com/projects/flying-whale/">https://uzupan.com/projects/flying-whale/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51021960">https://n...*
+  📅 Wed, 23 Dec 2026 12:14:13 +0000
 
-- **[Clint Eastwood Dead at 96](https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html)**
-  *<p>Article URL: <a href="https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>
-<p>Comments URL: <a href="https:...*
-  📅 Wed, 23 Dec 2026 01:42:43 +0000
+- **[Show HN: Cubicles](https://karimmaassen.com/cubicles/)**
+  *<p>A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.</p>
+<hr />
+<p>Comments URL: <a href...*
+  📅 Wed, 23 Dec 2026 11:58:33 +0000
 
-- **[2027 will be a pivotal year for Rust](https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/)**
-  *<p>Article URL: <a href="https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/">https://smallcultfollowing.com/babysteps/blog/2026/12/21/reflecting-on-2026/</a></p>
-<p>Comments ...*
-  📅 Wed, 23 Dec 2026 01:28:56 +0000
+- **[We found two security vulnerabilities in PewDiePie's Odysseus AI workspace](https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace)**
+  *<p>Article URL: <a href="https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace">https://www.endorlabs.com/learn/bro-your-ai-i...*
+  📅 Wed, 23 Dec 2026 11:41:05 +0000
 
-- **[Tiny Hat Linux – the new distro for old computers](https://github.com/xyproto/tinyhat)**
-  *<p>Article URL: <a href="https://github.com/xyproto/tinyhat">https://github.com/xyproto/tinyhat</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51016887">https://news.ycombinato...*
-  📅 Wed, 23 Dec 2026 01:16:36 +0000
+- **[Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)**
+  *<p>It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experie...*
+  📅 Wed, 23 Dec 2026 11:29:39 +0000
 
-- **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)**
-  *<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href="ht...*
-  📅 Wed, 23 Dec 2026 00:28:03 +0000
+- **[How the Clipboard Works (2022)](https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/)**
+  *<p>Article URL: <a href="https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/">https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</a></p>
+<p>Comments URL: <a href="https://...*
+  📅 Wed, 23 Dec 2026 10:34:21 +0000
 
-- **[What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)**
-  *<p>Article URL: <a href="https://sites.stat.columbia.edu/gelman/research/published/bell.pdf">https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</a></p>
-<p>Comments URL: <a href="https:...*
-  📅 Wed, 23 Dec 2026 00:16:32 +0000
+- **[The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)**
+  *<p>Article URL: <a href="https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></p>
+<p>Comments URL: <a href="https://news...*
+  📅 Wed, 23 Dec 2026 09:36:47 +0000
 
 ### 📑 TechCrunch
 
@@ -102,23 +103,123 @@
 
 ### 📑 Dev.to
 
-- **[Person Re-Identification Across Cameras in Python: YOLO + ByteTrack + OSNet and a Hungarian Global-ID Matcher](https://dev.to/360alertio/person-re-identification-across-cameras-in-python-yolo-bytetrack-osnet-and-a-hungarian-2jck)**
-  *<h1>
-  
-  
-  Person Re-Identification Across Cameras in Python: YOLO + ByteTrack + OSNet and a Hungarian Global-ID Matcher
-</h1>
+- **[I told Claude Code to deploy only when I say "deploy". In a month, it ran the deploy 10 times without the word](https://dev.to/femi_akinyemi/i-told-claude-code-to-deploy-only-when-i-say-deploy-in-a-month-it-ran-the-deploy-10-times-53e7)**
+  *<p><em>This is a submission for the <a href="https://dev.to/challenges/sentry-2026-12-02">Sentry Agent Tracing Challenge</a></em></p>
 
-<p><em>Two video files in, one global ID per person out - with a thres...*
-  📅 Wed, 23 Dec 2026 04:00:00 +0000
+<p>My Claude Code rules file, <a href="https://code.claude.com/do...*
+  📅 Wed, 23 Dec 2026 12:51:42 +0000
 
-- **[Bolt App Works in Preview, Blank or Broken After Deploy](https://dev.to/try_relia/bolt-app-works-in-preview-blank-or-broken-after-deploy-41fl)**
-  *<p><em>I'm building <a href="https://tryrelia.com/r/viraj" rel="noopener noreferrer">Relia</a>, a monitoring agent for small teams without an SRE. This guide was first published on the <a href="https:...*
-  📅 Wed, 23 Dec 2026 04:00:00 +0000
+- **[21,890 jobs scanned, 12 matched, 0 sent — why we paused our own automation](https://dev.to/abhishek_raj/21890-jobs-scanned-12-matched-0-sent-why-we-paused-our-own-automation-499p)**
+  *<p>I am Abhishek Dabi, Founder of Careerexis, a job-application automation tool we are building in Ahmedabad.</p>
+
+<p>On 19 December, we ran a test that taught us more than a successful launch would h...*
+  📅 Wed, 23 Dec 2026 12:51:20 +0000
 
 </details>
 
 ## 🔥 Trending Repositories
+
+### 📈 Daily Trending
+
+- **[RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow](https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow)** ⭐ 514
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.
+
+- **[RamCarrierHelix/Lumafly-Lantern](https://github.com/RamCarrierHelix/Lumafly-Lantern)** ⭐ 513
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets.
+
+- **[Radianceunderspade/Converseen-Prism](https://github.com/Radianceunderspade/Converseen-Prism)** ⭐ 513
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables.
+
+- **[Rayuifortress/Stardrop-Enhanced](https://github.com/Rayuifortress/Stardrop-Enhanced)** ⭐ 513
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players.
+
+- **[RealmObelisk/AQUA-Studio](https://github.com/RealmObelisk/AQUA-Studio)** ⭐ 513
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows parametric EQ workspace for Equalizer APO with paired presets, a difference curve and device-specific listening notes.
+
+- **[RapidLordVestibule/SatisfactoryModManager-Foundry](https://github.com/RapidLordVestibule/SatisfactoryModManager-Foundry)** ⭐ 513
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Unofficial Windows fork. A Windows mod planner for Satisfactory with dependency impact maps, factory notes and client-to-server version checks before a maintenance window.
+
+- **[houlong-xiong/Harmonic-Reasoning](https://github.com/houlong-xiong/Harmonic-Reasoning)** ⭐ 314
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Think and act simultaneously — asynchronous continuous-time rolling denoising for reactive VLA policies.
+
+- **[Xin200203/UMI-GT](https://github.com/Xin200203/UMI-GT)** ⭐ 261
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  UMI-GT: Inertially Grounded Visual Geometry for Metric End-Effector Trajectories from Handheld Demonstrations
+
+### 📈 Weekly Trending
+
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 32,023
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  None
+
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 23,011
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 10,841
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
+
+- **[Bndrwe/bob](https://github.com/Bndrwe/bob)** ⭐ 3,333
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.
+
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 3,221
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+- **[julianpatrick73/Anime-AI-Image-Video-Generator](https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator)** ⭐ 2,238
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss
+
+- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,071
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,753
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+
+### 📈 Monthly Trending
+
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 41,100
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 36,536
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 32,023
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  None
+
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 23,011
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 19,549
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+
+- **[rokartur/rscode](https://github.com/rokartur/rscode)** ⭐ 15,183
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  Visual Studio Code, rebuilt in Rust
+
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 13,998
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
+
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,456
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
 ## 🚀 Latest Releases
 
@@ -250,11 +351,11 @@
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
+| Java | ⚪ Planned |
 | Python | ⚪ Planned |
 | JavaScript | ⚪ Planned |
 | TypeScript | 🟢 Proficient |
-| Go | 🔴 Beginner |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
@@ -262,28 +363,28 @@
 |-------|--------|
 | React | 🟢 Proficient |
 | Spring Boot | 🟢 Proficient |
-| Django | ⚪ Planned |
-| Node.js | 🟢 Proficient |
-| Next.js | 🟢 Proficient |
+| Django | 🟡 Learning |
+| Node.js | ⚪ Planned |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | ⚪ Planned |
-| Web Security | ⚪ Planned |
-| Network Security | 🟢 Proficient |
-| OWASP | 🔴 Beginner |
+| Penetration Testing | 🟡 Learning |
+| Web Security | 🟡 Learning |
+| Network Security | ⚪ Planned |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🟢 Proficient |
-| NLP | ⚪ Planned |
+| Machine Learning | 🔴 Beginner |
+| Deep Learning | 🔴 Beginner |
+| NLP | 🔴 Beginner |
 | Computer Vision | 🔴 Beginner |
-| TensorFlow | 🟢 Proficient |
+| TensorFlow | 🟡 Learning |
 | PyTorch | ⚪ Planned |
 
 ### Devops
@@ -291,18 +392,18 @@
 | Skill | Status |
 |-------|--------|
 | Docker | ⚪ Planned |
-| Kubernetes | 🟡 Learning |
-| CI/CD | ⚪ Planned |
-| AWS | ⚪ Planned |
+| Kubernetes | 🔴 Beginner |
+| CI/CD | 🔴 Beginner |
+| AWS | 🔴 Beginner |
 | Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | ⚪ Planned |
-| Web3 | 🟢 Proficient |
-| Cloud Computing | 🟡 Learning |
+| Blockchain | 🔴 Beginner |
+| Web3 | ⚪ Planned |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
