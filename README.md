@@ -46,34 +46,33 @@
 
 ### 📑 Hacker News
 
-- **[What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)**
-  *<p>Article URL: <a href="https://nithinbekal.com/posts/ruby-4-1/">https://nithinbekal.com/posts/ruby-4-1/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51045612">https://news....*
-  📅 Fri, 25 Dec 2026 02:58:54 +0000
+- **[Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001)**
+  *<p>Article URL: <a href="https://yle.fi/a/74-20264001">https://yle.fi/a/74-20264001</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51048515">https://news.ycombinator.com/item?i...*
+  📅 Fri, 25 Dec 2026 11:44:04 +0000
 
-- **[Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)**
-  *<p>Article URL: <a href="https://status.zerotier.com/posts/details/PEAUZTB">https://status.zerotier.com/posts/details/PEAUZTB</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=510...*
-  📅 Fri, 25 Dec 2026 02:49:27 +0000
+- **[Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)**
+  *<p>visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.<p>The AI is instructed to label the game and check if the game is a clone and mark it. ...*
+  📅 Fri, 25 Dec 2026 11:34:31 +0000
 
-- **[Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)**
-  *<p>Article URL: <a href="https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm">https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposu...*
-  📅 Fri, 25 Dec 2026 01:04:56 +0000
+- **[CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)**
+  *<p>Article URL: <a href="https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure">https://www.ycombinator.com/companies/collectwise/jobs...*
+  📅 Fri, 25 Dec 2026 07:01:20 +0000
 
-- **[Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)**
-  *<p>Article URL: <a href="https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>
-<p>Comments URL: <a hr...*
-  📅 Thu, 24 Dec 2026 21:58:46 +0000
+- **[Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)**
+  *<p>Article URL: <a href="https://regolith-desktop.com/">https://regolith-desktop.com/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046821">https://news.ycombinator.com/item...*
+  📅 Fri, 25 Dec 2026 06:44:12 +0000
 
-- **[A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)**
-  *<p>Article URL: <a href="https://calif.io/research/airdrop">https://calif.io/research/airdrop</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51043148">https://news.ycombinator....*
-  📅 Thu, 24 Dec 2026 21:42:31 +0000
+- **[Evenlab, a new color space](https://meetevenlab.vercel.app/)**
+  *<p>Article URL: <a href="https://meetevenlab.vercel.app/">https://meetevenlab.vercel.app/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046539">https://news.ycombinator.com/...*
+  📅 Fri, 25 Dec 2026 05:54:30 +0000
 
-- **[Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)**
-  *<p>Article URL: <a href="https://arjunbajaj.com/roc-is-sans-io/">https://arjunbajaj.com/roc-is-sans-io/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51042528">https://news.yc...*
-  📅 Thu, 24 Dec 2026 20:40:16 +0000
+- **[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)**
+  *<p>Article URL: <a href="https://twitter.com/wufang40615703/status/2136311263143874671">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>
+<p>Comments URL: <a href="https://news.yco...*
+  📅 Fri, 25 Dec 2026 05:34:38 +0000
 
 ### 📑 TechCrunch
 
@@ -103,13 +102,17 @@
 
 ### 📑 Dev.to
 
-- **[Claude CodeをローカルLLMに置き換えるとコストはどれくらい？](https://dev.to/aakira/claude-codeworokarullmnizhi-kihuan-erutokosutohadorekurai-1a75)**
-  *<p>Claude Codeをローカルモデルに置き換えると、どれくらいのコストがかかるのでしょうか?この例では、<strong>完了したコーディングタスク100件に対して、新しいマシンでは月22ドル、すでに所有しているハードウェアでは2ドルかかります</strong>。1タスクあたり実質0.52ドルの従量課金サービスは、月40タスクで新規マシン購入と損益分岐点に達します。20ドルのサブスクリプショ...*
-  📅 Fri, 25 Dec 2026 03:55:56 +0000
+- **[Your RK4 solver draws a smooth curve. Is it right?](https://dev.to/sharifpr/your-rk4-solver-draws-a-smooth-curve-is-it-right-1idk)**
+  *<p>A Runge-Kutta solver with a bug still draws a smooth curve. The plot looks fine, the report looks fine, and the numbers are wrong.</p>
 
-- **[Before Announcing a Team Model Is Ready, Record One Member Check](https://dev.to/devlab_1905/before-announcing-a-team-model-is-ready-record-one-member-check-13m6)**
-  *<p>A team model can look ready in admin screens while the only documented end-user step—selecting it in a conversation—has never been observed. The practical question is not whether an admin record ex...*
-  📅 Fri, 25 Dec 2026 03:55:56 +0000
+<p>There is a cheap test that finds most of these bugs: measu...*
+  📅 Fri, 25 Dec 2026 12:44:29 +0000
+
+- **[A mobile navbar in Next.js 16 with the Popover API: a menu stuck in the top-left corner, links that don't close it, and 3 more traps I tested](https://dev.to/nandot12/a-mobile-navbar-in-nextjs-16-with-the-popover-api-a-menu-stuck-in-the-top-left-corner-links-that-4d8c)**
+  *<p><em>This article was written with the assistance of an AI writing program. Every code sample was built and run before publishing.</em></p>
+
+<p>A mobile menu button usually pulls in <code>useState</...*
+  📅 Fri, 25 Dec 2026 12:44:15 +0000
 
 </details>
 
@@ -117,103 +120,103 @@
 
 ### 📈 Daily Trending
 
-- **[yaojingang/GEOInflow-Lite](https://github.com/yaojingang/GEOInflow-Lite)** ⭐ 16
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  轻量自托管网站统计，分析真人访问、AI 爬虫抓取和 AI 引荐转化。Self-hosted web analytics for human visitors, AI crawlers and referrals. Node.js + SQLite, zero npm dependencies. 作者博客 https://www.laoyao.cn ｜ 作者 X https://x.com/yaojingang ｜ 猎看科技官网 https://www.liekan.com
+- **[Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)** ⭐ 442
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Efficient KV-Cache & Fast-Weight Prefill for coding and language
 
-- **[xxxpush/xxmesh](https://github.com/xxxpush/xxmesh)** ⭐ 8
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  None
+- **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** ⭐ 174
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
 
-- **[zeo/ceri](https://github.com/zeo/ceri)** ⭐ 6
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Desktop apps from web code with their own Rust browser engine. No Chromium, no WebView2: an alternative to Tauri and Electron.
-
-- **[ZZctines/tesla-infoz-no-elon-odin](https://github.com/ZZctines/tesla-infoz-no-elon-odin)** ⭐ 6
+- **[Bitbenhandcuff/potassium-executor](https://github.com/Bitbenhandcuff/potassium-executor)** ⭐ 89
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  Tesla INFOZ - disable 17 background services (stub) and weaken odin remote execution surface
+  Potassium Executor — Roblox script executor download and Windows setup information. Page updated 25 December 2026.
 
-- **[ZZctines/tesla-infoz-smart-summon-utils](https://github.com/ZZctines/tesla-infoz-smart-summon-utils)** ⭐ 5
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Tesla INFOZ - smart summon 1000m leash + config-change no auto-restart (GUI/Utils patch)
+- **[miniongk/PawCursor](https://github.com/miniongk/PawCursor)** ⭐ 49
+  ![C#](https://img.shields.io/badge/-C#-lightgrey)
+  一只会追逐鼠标的 Windows 桌面猫咪 | Offline Windows cursor companion with six coats, gestures and sound effects
 
-- **[jayceowenk/GeminiX](https://github.com/jayceowenk/GeminiX)** ⭐ 4
-  ![Kotlin](https://img.shields.io/badge/-Kotlin-lightgrey)
-  Android agent with Gemini, reviewable tools, scoped workspaces and MCP
+- **[Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer)** ⭐ 44
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  VAE-free streaming generative reference rendering
 
-- **[xxxpush/xxmesh-agent](https://github.com/xxxpush/xxmesh-agent)** ⭐ 4
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  None
+- **[TheaterEnvoy/RustCord](https://github.com/TheaterEnvoy/RustCord)** ⭐ 44
+  ![Batchfile](https://img.shields.io/badge/-Batchfile-lightgrey)
+  Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
 
-- **[ZZctines/tesla-infoz-ota-hide](https://github.com/ZZctines/tesla-infoz-ota-hide)** ⭐ 4
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Tesla INFOZ - block OTA install and hide update popups/icons (libQtCarGUI patch)
+- **[NautilusTier/KMSPico-2026-1Click](https://github.com/NautilusTier/KMSPico-2026-1Click)** ⭐ 37
+  ![C#](https://img.shields.io/badge/-C#-lightgrey)
+  KMS Auto Original Free 2026 — Windows 10/11 & Office activator. Clean, safe, free. Updated 25 December 2026.
+
+- **[awakening-of-mono/awakening-of-mono](https://github.com/awakening-of-mono/awakening-of-mono)** ⭐ 32
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android, rebuilt from the original game's code. Needs your own disc. 
 
 ### 📈 Weekly Trending
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,237
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,526
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,289
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,447
   ![Python](https://img.shields.io/badge/-Python-blue)
   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐ 2,699
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
-
-- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,164
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
-
-- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,113
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
-
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 2,006
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 3,610
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,799
+- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐ 2,833
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
+
+- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,360
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
+
+- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,172
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,804
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
 
-- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,558
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,570
   ![Python](https://img.shields.io/badge/-Python-blue)
   Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 42,857
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,291
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 37,669
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 37,976
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,008
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,141
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,237
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,526
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 20,715
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 20,907
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,342
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,566
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,732
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,782
   ![Python](https://img.shields.io/badge/-Python-blue)
   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,370
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,501
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -483,37 +486,37 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
-| Python | 🟡 Learning |
+| Java | 🔴 Beginner |
+| Python | ⚪ Planned |
 | JavaScript | 🟡 Learning |
-| TypeScript | 🔴 Beginner |
-| Go | 🟡 Learning |
+| TypeScript | ⚪ Planned |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🔴 Beginner |
-| Spring Boot | ⚪ Planned |
-| Django | 🟢 Proficient |
-| Node.js | 🟡 Learning |
-| Next.js | ⚪ Planned |
+| React | 🟡 Learning |
+| Spring Boot | 🟢 Proficient |
+| Django | 🔴 Beginner |
+| Node.js | 🟢 Proficient |
+| Next.js | 🟢 Proficient |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟡 Learning |
-| Web Security | 🟢 Proficient |
-| Network Security | 🟡 Learning |
-| OWASP | 🔴 Beginner |
+| Web Security | 🟡 Learning |
+| Network Security | 🟢 Proficient |
+| OWASP | 🟡 Learning |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🔴 Beginner |
+| Machine Learning | 🔴 Beginner |
+| Deep Learning | 🟡 Learning |
 | NLP | ⚪ Planned |
 | Computer Vision | 🟢 Proficient |
 | TensorFlow | 🟢 Proficient |
@@ -523,19 +526,19 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
+| Docker | 🟢 Proficient |
 | Kubernetes | 🟢 Proficient |
-| CI/CD | ⚪ Planned |
-| AWS | 🔴 Beginner |
+| CI/CD | 🟢 Proficient |
+| AWS | 🟢 Proficient |
 | Azure | ⚪ Planned |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟡 Learning |
-| Web3 | 🔴 Beginner |
-| Cloud Computing | 🟢 Proficient |
+| Blockchain | 🟢 Proficient |
+| Web3 | 🟡 Learning |
+| Cloud Computing | 🔴 Beginner |
 
 </details>
 
