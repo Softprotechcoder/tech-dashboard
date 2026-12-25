@@ -46,33 +46,34 @@
 
 ### 📑 Hacker News
 
-- **[Object shot down by Finland "highly likely" a Russian cruise missile](https://yle.fi/a/74-20264001)**
-  *<p>Article URL: <a href="https://yle.fi/a/74-20264001">https://yle.fi/a/74-20264001</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51048515">https://news.ycombinator.com/item?i...*
-  📅 Fri, 25 Dec 2026 11:44:04 +0000
+- **[Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)**
+  *<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O b...*
+  📅 Fri, 25 Dec 2026 21:17:37 +0000
 
-- **[Show HN: Open-source Pixel Art games harness](https://pixelart.studio/)**
-  *<p>visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.<p>The AI is instructed to label the game and check if the game is a clone and mark it. ...*
-  📅 Fri, 25 Dec 2026 11:34:31 +0000
+- **[/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)**
+  *<p>Article URL: <a href="https://aaryan1524.github.io/Visualize/">https://aaryan1524.github.io/Visualize/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053961">https://news....*
+  📅 Fri, 25 Dec 2026 21:11:10 +0000
 
-- **[CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)**
-  *<p>Article URL: <a href="https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure">https://www.ycombinator.com/companies/collectwise/jobs...*
-  📅 Fri, 25 Dec 2026 07:01:20 +0000
+- **[Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)**
+  *<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=...*
+  📅 Fri, 25 Dec 2026 20:44:57 +0000
 
-- **[Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)**
-  *<p>Article URL: <a href="https://regolith-desktop.com/">https://regolith-desktop.com/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046821">https://news.ycombinator.com/item...*
-  📅 Fri, 25 Dec 2026 06:44:12 +0000
+- **[Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)**
+  *<p>Article URL: <a href="https://github.com/daedlock/hyperbox">https://github.com/daedlock/hyperbox</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053511">https://news.ycombi...*
+  📅 Fri, 25 Dec 2026 20:26:59 +0000
 
-- **[Evenlab, a new color space](https://meetevenlab.vercel.app/)**
-  *<p>Article URL: <a href="https://meetevenlab.vercel.app/">https://meetevenlab.vercel.app/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51046539">https://news.ycombinator.com/...*
-  📅 Fri, 25 Dec 2026 05:54:30 +0000
+- **[I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)**
+  *<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
+<p>Comments URL: <a href="https://news.ycombinat...*
+  📅 Fri, 25 Dec 2026 20:05:39 +0000
 
-- **[Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)**
-  *<p>Article URL: <a href="https://twitter.com/wufang40615703/status/2136311263143874671">https://twitter.com/wufang40615703/status/2136311263143874671</a></p>
-<p>Comments URL: <a href="https://news.yco...*
-  📅 Fri, 25 Dec 2026 05:34:38 +0000
+- **[Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)**
+  *<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113"...*
+  📅 Fri, 25 Dec 2026 19:50:33 +0000
 
 ### 📑 TechCrunch
 
@@ -102,17 +103,23 @@
 
 ### 📑 Dev.to
 
-- **[Your RK4 solver draws a smooth curve. Is it right?](https://dev.to/sharifpr/your-rk4-solver-draws-a-smooth-curve-is-it-right-1idk)**
-  *<p>A Runge-Kutta solver with a bug still draws a smooth curve. The plot looks fine, the report looks fine, and the numbers are wrong.</p>
+- **[Increase Output Resolution for Customer-Facing AI Features: Verified Inputs](https://dev.to/ignatiuscole6932/increase-output-resolution-for-customer-facing-ai-features-verified-inputs-phm)**
+  *<p>Short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented <code>image</code> field to <code>POST /v...*
+  📅 Fri, 25 Dec 2026 22:14:32 +0000
 
-<p>There is a cheap test that finds most of these bugs: measu...*
-  📅 Fri, 25 Dec 2026 12:44:29 +0000
+- **[Prompt cache efficiency: why your AI requests must read to save](https://dev.to/claudecraftai/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-11kb)**
+  *<p>  
+  
+</p>
 
-- **[A mobile navbar in Next.js 16 with the Popover API: a menu stuck in the top-left corner, links that don't close it, and 3 more traps I tested](https://dev.to/nandot12/a-mobile-navbar-in-nextjs-16-with-the-popover-api-a-menu-stuck-in-the-top-left-corner-links-that-4d8c)**
-  *<p><em>This article was written with the assistance of an AI writing program. Every code sample was built and run before publishing.</em></p>
+<h2>
+  
+  
+  The Cache Myth
+</h2>
 
-<p>A mobile menu button usually pulls in <code>useState</...*
-  📅 Fri, 25 Dec 2026 12:44:15 +0000
+<p>You are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is no...*
+  📅 Fri, 25 Dec 2026 22:14:08 +0000
 
 </details>
 
@@ -120,103 +127,103 @@
 
 ### 📈 Daily Trending
 
-- **[Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)** ⭐ 442
+- **[Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)** ⭐ 897
   ![Python](https://img.shields.io/badge/-Python-blue)
   Efficient KV-Cache & Fast-Weight Prefill for coding and language
 
-- **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** ⭐ 174
+- **[truezardfadilah/gta6-vodka-port](https://github.com/truezardfadilah/gta6-vodka-port)** ⭐ 490
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.
+
+- **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** ⭐ 319
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
 
-- **[Bitbenhandcuff/potassium-executor](https://github.com/Bitbenhandcuff/potassium-executor)** ⭐ 89
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Potassium Executor — Roblox script executor download and Windows setup information. Page updated 25 December 2026.
+- **[Enzoboq/mathcad-prime](https://github.com/Enzoboq/mathcad-prime)** ⭐ 133
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Combine live calculations, units, plots, and text in traceable Mathcad Prime worksheets
 
-- **[miniongk/PawCursor](https://github.com/miniongk/PawCursor)** ⭐ 49
-  ![C#](https://img.shields.io/badge/-C#-lightgrey)
-  一只会追逐鼠标的 Windows 桌面猫咪 | Offline Windows cursor companion with six coats, gestures and sound effects
+- **[montalesdennis877-cmd/wonder-share-full](https://github.com/montalesdennis877-cmd/wonder-share-full)** ⭐ 133
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.
 
-- **[Enderfga/PixRenderer](https://github.com/Enderfga/PixRenderer)** ⭐ 44
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  VAE-free streaming generative reference rendering
+- **[josuepastran080-ux/directory-opus-full](https://github.com/josuepastran080-ux/directory-opus-full)** ⭐ 133
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Directory Opus Full compares folders, queues copies, and previews batch renames.
 
-- **[TheaterEnvoy/RustCord](https://github.com/TheaterEnvoy/RustCord)** ⭐ 44
-  ![Batchfile](https://img.shields.io/badge/-Batchfile-lightgrey)
-  Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.
+- **[oluwaphonez/filmora](https://github.com/oluwaphonez/filmora)** ⭐ 133
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Adjust keyframes and speed curves to change motion and pacing in Filmora.
 
-- **[NautilusTier/KMSPico-2026-1Click](https://github.com/NautilusTier/KMSPico-2026-1Click)** ⭐ 37
-  ![C#](https://img.shields.io/badge/-C#-lightgrey)
-  KMS Auto Original Free 2026 — Windows 10/11 & Office activator. Clean, safe, free. Updated 25 December 2026.
-
-- **[awakening-of-mono/awakening-of-mono](https://github.com/awakening-of-mono/awakening-of-mono)** ⭐ 32
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  Native open-source port of Shadow of the Colossus (PS2) to Windows, Linux and Android, rebuilt from the original game's code. Needs your own disc. 
+- **[essamalaa5500-hue/aida64-extreme](https://github.com/essamalaa5500-hue/aida64-extreme)** ⭐ 133
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.
 
 ### 📈 Weekly Trending
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,526
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,682
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,447
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 3,610
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 4,750
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐ 2,833
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,582
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
+
+- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐ 2,908
   ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
   A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
 
-- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,360
+- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,549
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
 
-- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,172
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 2,449
+  ![Rust](https://img.shields.io/badge/-Rust-brown)
+  A bar, home panel, Start and window switcher for Windows 11, written in Rust
+
+- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,180
   ![Python](https://img.shields.io/badge/-Python-blue)
   Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
 
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,804
+- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,809
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
 
-- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,570
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
-
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,291
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,608
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 37,976
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,367
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,141
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,242
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,526
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,682
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 20,907
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,061
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,566
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,738
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,782
+- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,843
   ![Python](https://img.shields.io/badge/-Python-blue)
   f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,501
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,647
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -486,59 +493,59 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | ⚪ Planned |
-| JavaScript | 🟡 Learning |
+| Java | 🟢 Proficient |
+| Python | 🟢 Proficient |
+| JavaScript | 🔴 Beginner |
 | TypeScript | ⚪ Planned |
-| Go | ⚪ Planned |
+| Go | 🔴 Beginner |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
-| Spring Boot | 🟢 Proficient |
-| Django | 🔴 Beginner |
-| Node.js | 🟢 Proficient |
-| Next.js | 🟢 Proficient |
+| React | 🟢 Proficient |
+| Spring Boot | 🔴 Beginner |
+| Django | ⚪ Planned |
+| Node.js | 🟡 Learning |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟡 Learning |
-| Web Security | 🟡 Learning |
-| Network Security | 🟢 Proficient |
-| OWASP | 🟡 Learning |
+| Web Security | ⚪ Planned |
+| Network Security | ⚪ Planned |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🔴 Beginner |
-| Deep Learning | 🟡 Learning |
-| NLP | ⚪ Planned |
-| Computer Vision | 🟢 Proficient |
-| TensorFlow | 🟢 Proficient |
+| Machine Learning | 🟡 Learning |
+| Deep Learning | 🟢 Proficient |
+| NLP | 🟢 Proficient |
+| Computer Vision | 🟡 Learning |
+| TensorFlow | ⚪ Planned |
 | PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | 🟢 Proficient |
-| CI/CD | 🟢 Proficient |
-| AWS | 🟢 Proficient |
-| Azure | ⚪ Planned |
+| Docker | ⚪ Planned |
+| Kubernetes | ⚪ Planned |
+| CI/CD | 🟡 Learning |
+| AWS | 🟡 Learning |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
-| Web3 | 🟡 Learning |
-| Cloud Computing | 🔴 Beginner |
+| Blockchain | ⚪ Planned |
+| Web3 | ⚪ Planned |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
