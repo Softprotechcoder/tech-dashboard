@@ -46,35 +46,51 @@
 
 ### 📑 Hacker News
 
-- **[London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)**
-  *<p>Article URL: <a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveill...*
-  📅 Sat, 26 Dec 2026 11:10:31 +0000
+- **[UK Pirate Radio – the archive of British pirate radio stations](https://ukpirateradio.co.uk/)**
+  *<p>Article URL: <a href="https://ukpirateradio.co.uk/">https://ukpirateradio.co.uk/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066416">https://news.ycombinator.com/item?i...*
+  📅 Sat, 26 Dec 2026 20:44:20 +0000
 
-- **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)**
-  *<p>Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator...*
-  📅 Sat, 26 Dec 2026 10:26:18 +0000
+- **[C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)**
+  *<p>Article URL: <a href="https://rysana.com/ftlc">https://rysana.com/ftlc</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51066178">https://news.ycombinator.com/item?id=51066178...*
+  📅 Sat, 26 Dec 2026 20:23:20 +0000
 
-- **[SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)**
-  *<p>Article URL: <a href="https://hardenedvault.com/articles/sonicboom-v0-2-0">https://hardenedvault.com/articles/sonicboom-v0-2-0</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id...*
-  📅 Sat, 26 Dec 2026 07:02:46 +0000
+- **[Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)**
+  *<p>Article URL: <a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>
+<p>Com...*
+  📅 Sat, 26 Dec 2026 17:35:31 +0000
 
-- **[Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)**
-  *<p>Article URL: <a href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00">https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00<...*
-  📅 Sat, 26 Dec 2026 06:49:32 +0000
+- **[Ask HN: How are you hoping to build a business in the AI era?](https://news.ycombinator.com/item?id=51063812)**
+  *<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker ou...*
+  📅 Sat, 26 Dec 2026 17:23:59 +0000
 
-- **[Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)**
-  *<p>Article URL: <a href="https://github.com/resarytrew/bookworm">https://github.com/resarytrew/bookworm</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51058093">https://news.yc...*
-  📅 Sat, 26 Dec 2026 06:32:15 +0000
+- **[My blog does not have DNSSEC any more](https://www.ralfj.de/blog/2026/12/22/dnssec.html)**
+  *<p>Article URL: <a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">https://www.ralfj.de/blog/2026/12/22/dnssec.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51063...*
+  📅 Sat, 26 Dec 2026 16:48:44 +0000
 
-- **[Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)**
-  *<p>Article URL: <a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</a...*
-  📅 Sat, 26 Dec 2026 06:21:09 +0000
+- **[Ask HN: What is with the whole stop reading code posts?](https://news.ycombinator.com/item?id=51063238)**
+  *<p>TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of...*
+  📅 Sat, 26 Dec 2026 16:42:17 +0000
 
 ### 📑 TechCrunch
+
+- **[It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)**
+  *There’s been a sharp downturn in the financial prospects for most influencers....*
+  📅 Sat, 26 Dec 2026 20:56:38 +0000
+
+- **[Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)**
+  *While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study....*
+  📅 Sat, 26 Dec 2026 18:25:12 +0000
+
+- **[The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a not...*
+  📅 Sat, 26 Dec 2026 16:00:00 +0000
+
+- **[The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories....*
+  📅 Sat, 26 Dec 2026 15:00:00 +0000
 
 - **[A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)**
   *57 new unicorns were born out of Europe in 2026 — more than one a week....*
@@ -84,41 +100,15 @@
   *Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i...*
   📅 Fri, 25 Dec 2026 23:25:29 +0000
 
-- **[In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)**
-  *These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital....*
-  📅 Thu, 24 Dec 2026 22:32:42 +0000
-
-- **[Maven Pet tracks your dog’s vitals so you can chew them over with AI](https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/)**
-  *Maven Pet turns your pet's collar into a Fitbit with a chatbot....*
-  📅 Thu, 24 Dec 2026 16:38:02 +0000
-
-- **[Why tech made us feel insane this year](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)**
-  *The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline....*
-  📅 Thu, 24 Dec 2026 16:01:28 +0000
-
-- **[Roblox to pay $75M to settle Texas child safety lawsuit](https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/)**
-  *Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms....*
-  📅 Thu, 24 Dec 2026 15:40:17 +0000
-
 ### 📑 Dev.to
 
-- **[I gave my agent 85 kB of rules. It read 388 tokens.](https://dev.to/jcncompany2014ctrl/i-gave-my-agent-85-kb-of-rules-it-read-388-tokens-1dni)**
-  *<p><em>This is a submission for the <a href="https://dev.to/challenges/sentry-2026-12-02">Sentry Agent Tracing Challenge</a></em></p>
+- **[One line of text, many bodies: splitting and gathering type in a hand-written physics scene](https://dev.to/biyikgokhan/one-line-of-text-many-bodies-splitting-and-gathering-type-in-a-hand-written-physics-scene-402f)**
+  *<p>I made DÜNYA, an experimental browser canvas where text, drawings, images and live open data share one physics scene. I'm Gökhan Bıyık, an art director in Istanbul, and this post is about its type ...*
+  📅 Sat, 26 Dec 2026 21:04:36 +0000
 
-<p>My agent told me to apply for a government programme that does...*
-  📅 Sat, 26 Dec 2026 12:02:10 +0000
-
-- **[NanoWRT 原始碼導讀：一個封包如何穿過自寫的 DPDK dataplane](https://dev.to/dpdkwrt/nanowrt-yuan-shi-ma-dao-du-ge-feng-bao-ru-he-chuan-guo-zi-xie-de-dpdk-dataplane-1m6p)**
-  *<p>一個封包怎麼穿過自寫的 DPDK dataplane？從收包、查表、NAT 改寫到送出前重驗，跟著原始碼走完一遍。</p>
-
-<p>  
-  
-</p>
-
-<p>影片只講 NanoWRT 自己寫的程式，給網路、嵌入式、DPDK 與 Linux kernel 工程師看。</p>
-
-<p>跟著一個封包走完：收包、解析、查 flow table、punt 給 OpenWrt、規則從 conntra...*
-  📅 Sat, 26 Dec 2026 12:02:02 +0000
+- **[Violet Streaks on the Wall](https://dev.to/interiorfieldnotes/violet-streaks-on-the-wall-4g5d)**
+  *<p>My lucky dip pulled <em>The Mother</em> by Grazia Deledda, translated by Mary Steegmann, published 1923. Deledda won the Nobel Prize for Literature in 1926. She was Sardinian. She wrote about Sardi...*
+  📅 Sat, 26 Dec 2026 21:03:45 +0000
 
 </details>
 
@@ -126,103 +116,103 @@
 
 ### 📈 Daily Trending
 
-- **[ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop)** ⭐ 626
+- **[ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop)** ⭐ 627
   ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
   Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
 
-- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 249
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 506
   ![C++](https://img.shields.io/badge/-C++-pink)
   A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
 
-- **[davidfowl/wirelab](https://github.com/davidfowl/wirelab)** ⭐ 99
+- **[RysanaOS/FTLC](https://github.com/RysanaOS/FTLC)** ⭐ 346
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  A lightweight C/C++ subset compiler targeting WebAssembly, featuring constant folding, a CLI and an interactive browser playground.
+
+- **[ashhart/HKV](https://github.com/ashhart/HKV)** ⭐ 306
   ![Python](https://img.shields.io/badge/-Python-blue)
-  The most secure and performant http server and client.
+  HorizonKV
 
-- **[PerspectiveParakeet/GTA-6-VODKA](https://github.com/PerspectiveParakeet/GTA-6-VODKA)** ⭐ 82
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.
+- **[meliatikah9/puubg](https://github.com/meliatikah9/puubg)** ⭐ 221
+  ![CSS](https://img.shields.io/badge/-CSS-lightgrey)
+  None
 
-- **[platoonlordheal/wave-executor](https://github.com/platoonlordheal/wave-executor)** ⭐ 76
+- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 216
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 26 December 2026.
+   2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
 
-- **[windeconomicsouk/solara-executor](https://github.com/windeconomicsouk/solara-executor)** ⭐ 76
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Solara Executor 2026 — Solara Executor 2026 — free, fully keyless external Luau executor for Windows. Tabbed Lua editor, in-app script search, custom themes, pinned Roblox version. Part of the executor-pack. Page updated 26 December 2026.
+- **[andrewtdiz/anime-pilot](https://github.com/andrewtdiz/anime-pilot)** ⭐ 199
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  An anime character built from code in Clay Engine
 
-- **[Cyclopsucorrect/luna-executor](https://github.com/Cyclopsucorrect/luna-executor)** ⭐ 76
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated 26 December 2026.
-
-- **[MortalDomain/potassium-executor](https://github.com/MortalDomain/potassium-executor)** ⭐ 76
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 26 December 2026.
+- **[traefik49/rustcht](https://github.com/traefik49/rustcht)** ⭐ 154
+  ![CSS](https://img.shields.io/badge/-CSS-lightgrey)
+  Free RUST PC ESP, Aimbot, Radar, NO Recoil & More!
 
 ### 📈 Weekly Trending
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 5,765
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 6,114
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,813
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
-
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 4,614
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 5,941
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,586
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,948
   ![Python](https://img.shields.io/badge/-Python-blue)
-  Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
+  A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 1,494
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 2,657
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A code-first film studio written in Blood
 
-- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** ⭐ 1,214
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
+- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** ⭐ 1,958
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
 
-- **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** ⭐ 1,209
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 1,910
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
-- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 1,193
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,589
   ![Python](https://img.shields.io/badge/-Python-blue)
-  AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
+  Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
+
+- **[pingdotgg/t3os](https://github.com/pingdotgg/t3os)** ⭐ 1,287
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  An OS for your agents. Pretty sloppy. Early alpha. Be careful.
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 44,030
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 44,398
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,998
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 39,451
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,393
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,514
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,945
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 25,150
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,323
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,545
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 17,052
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 17,486
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 12,689
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 13,472
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,777
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,872
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -493,37 +483,37 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Java | 🟢 Proficient |
-| Python | 🟢 Proficient |
-| JavaScript | 🟢 Proficient |
-| TypeScript | 🟡 Learning |
-| Go | 🔴 Beginner |
+| Python | ⚪ Planned |
+| JavaScript | 🔴 Beginner |
+| TypeScript | 🟢 Proficient |
+| Go | 🟡 Learning |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | ⚪ Planned |
-| Spring Boot | ⚪ Planned |
-| Django | 🔴 Beginner |
-| Node.js | 🟢 Proficient |
-| Next.js | 🟢 Proficient |
+| React | 🟢 Proficient |
+| Spring Boot | 🟡 Learning |
+| Django | 🟢 Proficient |
+| Node.js | ⚪ Planned |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
-| Web Security | 🟡 Learning |
-| Network Security | ⚪ Planned |
+| Penetration Testing | 🟡 Learning |
+| Web Security | 🟢 Proficient |
+| Network Security | 🟢 Proficient |
 | OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🟡 Learning |
-| NLP | 🔴 Beginner |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | 🔴 Beginner |
+| NLP | 🟡 Learning |
 | Computer Vision | 🟡 Learning |
 | TensorFlow | 🔴 Beginner |
 | PyTorch | 🔴 Beginner |
@@ -532,19 +522,19 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟢 Proficient |
-| Kubernetes | ⚪ Planned |
+| Docker | ⚪ Planned |
+| Kubernetes | 🟢 Proficient |
 | CI/CD | ⚪ Planned |
-| AWS | ⚪ Planned |
-| Azure | 🟢 Proficient |
+| AWS | 🟡 Learning |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🔴 Beginner |
-| Web3 | 🔴 Beginner |
-| Cloud Computing | ⚪ Planned |
+| Blockchain | 🟢 Proficient |
+| Web3 | 🟢 Proficient |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
