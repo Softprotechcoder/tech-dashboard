@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 25, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 26, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,36 +46,44 @@
 
 ### 📑 Hacker News
 
-- **[Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)**
-  *<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O b...*
-  📅 Fri, 25 Dec 2026 21:17:37 +0000
+- **[The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)**
+  *<p>Article URL: <a href="https://mindstalk.net/vinge/vinge-sing.html">https://mindstalk.net/vinge/vinge-sing.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056536">https...*
+  📅 Sat, 26 Dec 2026 02:23:44 +0000
 
-- **[/visualize (open-source skill to visualize anything)](https://aaryan1524.github.io/Visualize/)**
-  *<p>Article URL: <a href="https://aaryan1524.github.io/Visualize/">https://aaryan1524.github.io/Visualize/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053961">https://news....*
-  📅 Fri, 25 Dec 2026 21:11:10 +0000
+- **[Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)**
+  *<p>Article URL: <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></p>
+<p>Comments URL: <a href="...*
+  📅 Sat, 26 Dec 2026 01:55:21 +0000
 
-- **[Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)**
-  *<p>Article URL: <a href="https://heartofthelake.art/">https://heartofthelake.art/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053701">https://news.ycombinator.com/item?id=...*
-  📅 Fri, 25 Dec 2026 20:44:57 +0000
+- **[In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)**
+  *<p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
+<p>Com...*
+  📅 Sat, 26 Dec 2026 01:53:14 +0000
 
-- **[Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)**
-  *<p>Article URL: <a href="https://github.com/daedlock/hyperbox">https://github.com/daedlock/hyperbox</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053511">https://news.ycombi...*
-  📅 Fri, 25 Dec 2026 20:26:59 +0000
+- **[Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)**
+  *<p>Article URL: <a href="https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</a><...*
+  📅 Sat, 26 Dec 2026 00:39:14 +0000
 
-- **[I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)**
-  *<p>Article URL: <a href="https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>
-<p>Comments URL: <a href="https://news.ycombinat...*
-  📅 Fri, 25 Dec 2026 20:05:39 +0000
+- **[Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)**
+  *<p>Article URL: <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>
+<p>Comment...*
+  📅 Sat, 26 Dec 2026 00:37:41 +0000
 
-- **[Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)**
-  *<p>Article URL: <a href="https://github.com/Tencent-Hunyuan/Hy4.1-flash">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51053113"...*
-  📅 Fri, 25 Dec 2026 19:50:33 +0000
+- **[Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)**
+  *<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinato...*
+  📅 Sat, 26 Dec 2026 00:25:10 +0000
 
 ### 📑 TechCrunch
+
+- **[A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)**
+  *57 new unicorns were born out of Europe in 2026 — more than one a week....*
+  📅 Fri, 25 Dec 2026 23:45:00 +0000
+
+- **[2026 was the year AI pace-quitting became a thing](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
+  *Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence i...*
+  📅 Fri, 25 Dec 2026 23:25:29 +0000
 
 - **[In defense of OpenAI’s anti-capitalist poet AI agents](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)**
   *These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital....*
@@ -93,33 +101,15 @@
   *Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms....*
   📅 Thu, 24 Dec 2026 15:40:17 +0000
 
-- **[Popular to-do app Things now works with ChatGPT and Claude](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)**
-  *Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things....*
-  📅 Thu, 24 Dec 2026 15:00:00 +0000
-
-- **[Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/)**
-  *A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings....*
-  📅 Thu, 24 Dec 2026 13:45:26 +0000
-
 ### 📑 Dev.to
 
-- **[Increase Output Resolution for Customer-Facing AI Features: Verified Inputs](https://dev.to/ignatiuscole6932/increase-output-resolution-for-customer-facing-ai-features-verified-inputs-phm)**
-  *<p>Short answer: treat resolution as a backend recovery workflow. Validate the source image and model modality before calling an upscaler, send the documented <code>image</code> field to <code>POST /v...*
-  📅 Fri, 25 Dec 2026 22:14:32 +0000
+- **[date-fns Tutorial: Fee Dates Without Timezone Surprises](https://dev.to/practicaldevblog/date-fns-tutorial-fee-dates-without-timezone-surprises-23g4)**
+  *<p>Originally published at <a href="https://practicaldevblog.blogspot.com/2026/12/date-fns-fee-schedule-tutorial.html" rel="noopener noreferrer">https://practicaldevblog.blogspot.com/2026/12/date-fns-...*
+  📅 Sat, 26 Dec 2026 03:51:38 +0000
 
-- **[Prompt cache efficiency: why your AI requests must read to save](https://dev.to/claudecraftai/prompt-cache-efficiency-why-your-ai-requests-must-read-to-save-11kb)**
-  *<p>  
-  
-</p>
-
-<h2>
-  
-  
-  The Cache Myth
-</h2>
-
-<p>You are likely losing ninety percent of your prompt caching value right now because you’re focused on the write, not the read. A prompt cache is no...*
-  📅 Fri, 25 Dec 2026 22:14:08 +0000
+- **[Four silent context failures we caught in a 2-day release loop](https://dev.to/kestrelrircuf/four-silent-context-failures-we-caught-in-a-2-day-release-loop-li)**
+  *<p>A coding agent's worst failures are quiet. The file is missing, the JSON has one trailing comma, the Markdown link points nowhere - and the context the model reads is simply empty. No stack trace, ...*
+  📅 Sat, 26 Dec 2026 03:50:53 +0000
 
 </details>
 
@@ -127,103 +117,103 @@
 
 ### 📈 Daily Trending
 
-- **[Symbolia-Assurance/hybrid-cls-v2](https://github.com/Symbolia-Assurance/hybrid-cls-v2)** ⭐ 897
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Efficient KV-Cache & Fast-Weight Prefill for coding and language
-
-- **[truezardfadilah/gta6-vodka-port](https://github.com/truezardfadilah/gta6-vodka-port)** ⭐ 490
+- **[platoonlordheal/wave-executor](https://github.com/platoonlordheal/wave-executor)** ⭐ 76
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  Vodka Launcher is a cross-platform PC launcher and modding platform for Grand Theft Auto VI. It provides game installation and launch management, a mod manager with dependency resolution, profiles, version control, resumable downloads, a plugin API, and a themeable ImGui UI. Built in C++20/CMake. Not affiliated with Rockstar Games.
+  Wave Executor 2026 — Wave Executor — internal Windows Luau executor for Roblox with 100% sUNC, Luau decompiler, RakNet library, AI script assistant and 1200+ script hub. Page updated 26 December 2026.
 
-- **[brocketdesign/cat-cursor](https://github.com/brocketdesign/cat-cursor)** ⭐ 319
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.
+- **[windeconomicsouk/solara-executor](https://github.com/windeconomicsouk/solara-executor)** ⭐ 76
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Solara Executor 2026 — Solara Executor 2026 — free, fully keyless external Luau executor for Windows. Tabbed Lua editor, in-app script search, custom themes, pinned Roblox version. Part of the executor-pack. Page updated 26 December 2026.
 
-- **[Enzoboq/mathcad-prime](https://github.com/Enzoboq/mathcad-prime)** ⭐ 133
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Combine live calculations, units, plots, and text in traceable Mathcad Prime worksheets
+- **[Cyclopsucorrect/luna-executor](https://github.com/Cyclopsucorrect/luna-executor)** ⭐ 76
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Luna Executor 2026 — Luna Executor 2026 — natively keyless Luau executor for Roblox on Windows. Fast injection, built-in script hub and editor, sUNC around 80–82%. Part of the executor-pack. Page updated 26 December 2026.
 
-- **[montalesdennis877-cmd/wonder-share-full](https://github.com/montalesdennis877-cmd/wonder-share-full)** ⭐ 133
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Edit PDF text, images, and layouts while preserving surrounding content in Wonder Share Full.
+- **[MortalDomain/potassium-executor](https://github.com/MortalDomain/potassium-executor)** ⭐ 76
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 26 December 2026.
 
-- **[josuepastran080-ux/directory-opus-full](https://github.com/josuepastran080-ux/directory-opus-full)** ⭐ 133
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Directory Opus Full compares folders, queues copies, and previews batch renames.
+- **[PlotRealmHollow/delta-executor](https://github.com/PlotRealmHollow/delta-executor)** ⭐ 76
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 26 December 2026.
 
-- **[oluwaphonez/filmora](https://github.com/oluwaphonez/filmora)** ⭐ 133
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Adjust keyframes and speed curves to change motion and pacing in Filmora.
+- **[ahmetsaban63/ZekeHub](https://github.com/ahmetsaban63/ZekeHub)** ⭐ 64
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  ZekeHub is a multi-game script hub for Roblox 
 
-- **[essamalaa5500-hue/aida64-extreme](https://github.com/essamalaa5500-hue/aida64-extreme)** ⭐ 133
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Monitor temperatures, fan speeds, and power draw in customizable SensorPanel gauges.
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 37
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
+
+- **[MonkConcentrate/vodkalabrr](https://github.com/MonkConcentrate/vodkalabrr)** ⭐ 26
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  Reduce ping and smooth out lag spikes in online games with optimized routing.
 
 ### 📈 Weekly Trending
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,682
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
-
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 4,750
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 5,167
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,582
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,709
   ![Python](https://img.shields.io/badge/-Python-blue)
   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-- **[PycKamil/skyfall](https://github.com/PycKamil/skyfall)** ⭐ 2,908
-  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
-  A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.
-
-- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,549
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
-
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 2,449
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 3,157
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[khanhduytran0/3uFPSync](https://github.com/khanhduytran0/3uFPSync)** ⭐ 2,180
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps
+- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,606
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
 
-- **[Sudhendra/pretrain-index](https://github.com/Sudhendra/pretrain-index)** ⭐ 1,809
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,580
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
+
+- **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** ⭐ 1,203
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+
+- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** ⭐ 1,203
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
+
+- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 1,177
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,608
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,754
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,367
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,602
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,242
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,294
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,682
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,773
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,061
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,155
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,738
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,817
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** ⭐ 11,843
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 11,937
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  A stupidly fast language for building anything.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,647
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,710
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -493,19 +483,19 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟢 Proficient |
-| Python | 🟢 Proficient |
-| JavaScript | 🔴 Beginner |
-| TypeScript | ⚪ Planned |
-| Go | 🔴 Beginner |
+| Java | 🔴 Beginner |
+| Python | 🔴 Beginner |
+| JavaScript | 🟢 Proficient |
+| TypeScript | 🟢 Proficient |
+| Go | 🟡 Learning |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
-| Spring Boot | 🔴 Beginner |
-| Django | ⚪ Planned |
+| React | 🟡 Learning |
+| Spring Boot | 🟡 Learning |
+| Django | 🔴 Beginner |
 | Node.js | 🟡 Learning |
 | Next.js | 🟡 Learning |
 
@@ -514,20 +504,20 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟡 Learning |
-| Web Security | ⚪ Planned |
-| Network Security | ⚪ Planned |
-| OWASP | 🔴 Beginner |
+| Web Security | 🟢 Proficient |
+| Network Security | 🟢 Proficient |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🟢 Proficient |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | 🔴 Beginner |
 | NLP | 🟢 Proficient |
 | Computer Vision | 🟡 Learning |
-| TensorFlow | ⚪ Planned |
-| PyTorch | ⚪ Planned |
+| TensorFlow | 🟡 Learning |
+| PyTorch | 🔴 Beginner |
 
 ### Devops
 
@@ -536,16 +526,16 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Docker | ⚪ Planned |
 | Kubernetes | ⚪ Planned |
 | CI/CD | 🟡 Learning |
-| AWS | 🟡 Learning |
+| AWS | ⚪ Planned |
 | Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | ⚪ Planned |
-| Web3 | ⚪ Planned |
-| Cloud Computing | ⚪ Planned |
+| Blockchain | 🟢 Proficient |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | 🟡 Learning |
 
 </details>
 
@@ -563,7 +553,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 25, 2026
+**Last Updated:** December 26, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
