@@ -46,34 +46,33 @@
 
 ### 📑 Hacker News
 
-- **[The Coming Technological Singularity, Vernor Vinge (1993)](https://mindstalk.net/vinge/vinge-sing.html)**
-  *<p>Article URL: <a href="https://mindstalk.net/vinge/vinge-sing.html">https://mindstalk.net/vinge/vinge-sing.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51056536">https...*
-  📅 Sat, 26 Dec 2026 02:23:44 +0000
+- **[London's facial recognition cameras blur the lines between security and privacy](https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr)**
+  *<p>Article URL: <a href="https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveill...*
+  📅 Sat, 26 Dec 2026 11:10:31 +0000
 
-- **[Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6)**
-  *<p>Article URL: <a href="https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6">https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6</a></p>
-<p>Comments URL: <a href="...*
-  📅 Sat, 26 Dec 2026 01:55:21 +0000
+- **[Show HN: Touch screens for Home Assistant – esphome / lvgl](https://github.com/MaxGramser/homeassistant_espscreen)**
+  *<p>Best solution so far for configuring touch screens for Home Assistant -  easy and beautiful!<p>Would anyone recommend another solution?</p>
+<hr />
+<p>Comments URL: <a href="https://news.ycombinator...*
+  📅 Sat, 26 Dec 2026 10:26:18 +0000
 
-- **[In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)**
-  *<p>Article URL: <a href="https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>
-<p>Com...*
-  📅 Sat, 26 Dec 2026 01:53:14 +0000
+- **[SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)**
+  *<p>Article URL: <a href="https://hardenedvault.com/articles/sonicboom-v0-2-0">https://hardenedvault.com/articles/sonicboom-v0-2-0</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id...*
+  📅 Sat, 26 Dec 2026 07:02:46 +0000
 
-- **[Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)**
-  *<p>Article URL: <a href="https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</a><...*
-  📅 Sat, 26 Dec 2026 00:39:14 +0000
+- **[Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)**
+  *<p>Article URL: <a href="https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00">https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00<...*
+  📅 Sat, 26 Dec 2026 06:49:32 +0000
 
-- **[Dolphin Progress Release 2612](https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/)**
-  *<p>Article URL: <a href="https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>
-<p>Comment...*
-  📅 Sat, 26 Dec 2026 00:37:41 +0000
+- **[Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)**
+  *<p>Article URL: <a href="https://github.com/resarytrew/bookworm">https://github.com/resarytrew/bookworm</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51058093">https://news.yc...*
+  📅 Sat, 26 Dec 2026 06:32:15 +0000
 
-- **[Bash is the only tool a coding agent needs](https://ytimesy.com/blog/bash-only)**
-  *<p>Article URL: <a href="https://ytimesy.com/blog/bash-only">https://ytimesy.com/blog/bash-only</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51055600">https://news.ycombinato...*
-  📅 Sat, 26 Dec 2026 00:25:10 +0000
+- **[Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)**
+  *<p>Article URL: <a href="https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F">https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F</a...*
+  📅 Sat, 26 Dec 2026 06:21:09 +0000
 
 ### 📑 TechCrunch
 
@@ -103,19 +102,45 @@
 
 ### 📑 Dev.to
 
-- **[date-fns Tutorial: Fee Dates Without Timezone Surprises](https://dev.to/practicaldevblog/date-fns-tutorial-fee-dates-without-timezone-surprises-23g4)**
-  *<p>Originally published at <a href="https://practicaldevblog.blogspot.com/2026/12/date-fns-fee-schedule-tutorial.html" rel="noopener noreferrer">https://practicaldevblog.blogspot.com/2026/12/date-fns-...*
-  📅 Sat, 26 Dec 2026 03:51:38 +0000
+- **[I gave my agent 85 kB of rules. It read 388 tokens.](https://dev.to/jcncompany2014ctrl/i-gave-my-agent-85-kb-of-rules-it-read-388-tokens-1dni)**
+  *<p><em>This is a submission for the <a href="https://dev.to/challenges/sentry-2026-12-02">Sentry Agent Tracing Challenge</a></em></p>
 
-- **[Four silent context failures we caught in a 2-day release loop](https://dev.to/kestrelrircuf/four-silent-context-failures-we-caught-in-a-2-day-release-loop-li)**
-  *<p>A coding agent's worst failures are quiet. The file is missing, the JSON has one trailing comma, the Markdown link points nowhere - and the context the model reads is simply empty. No stack trace, ...*
-  📅 Sat, 26 Dec 2026 03:50:53 +0000
+<p>My agent told me to apply for a government programme that does...*
+  📅 Sat, 26 Dec 2026 12:02:10 +0000
+
+- **[NanoWRT 原始碼導讀：一個封包如何穿過自寫的 DPDK dataplane](https://dev.to/dpdkwrt/nanowrt-yuan-shi-ma-dao-du-ge-feng-bao-ru-he-chuan-guo-zi-xie-de-dpdk-dataplane-1m6p)**
+  *<p>一個封包怎麼穿過自寫的 DPDK dataplane？從收包、查表、NAT 改寫到送出前重驗，跟著原始碼走完一遍。</p>
+
+<p>  
+  
+</p>
+
+<p>影片只講 NanoWRT 自己寫的程式，給網路、嵌入式、DPDK 與 Linux kernel 工程師看。</p>
+
+<p>跟著一個封包走完：收包、解析、查 flow table、punt 給 OpenWrt、規則從 conntra...*
+  📅 Sat, 26 Dec 2026 12:02:02 +0000
 
 </details>
 
 ## 🔥 Trending Repositories
 
 ### 📈 Daily Trending
+
+- **[ThornMinister31/Lossless-Scaling-Desktop](https://github.com/ThornMinister31/Lossless-Scaling-Desktop)** ⭐ 626
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 249
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
+
+- **[davidfowl/wirelab](https://github.com/davidfowl/wirelab)** ⭐ 99
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  The most secure and performant http server and client.
+
+- **[PerspectiveParakeet/GTA-6-VODKA](https://github.com/PerspectiveParakeet/GTA-6-VODKA)** ⭐ 82
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  GTA 6 Vodka 0.9.3 - PC build of GTA 6. Lightweight, stable, ready to run.
 
 - **[platoonlordheal/wave-executor](https://github.com/platoonlordheal/wave-executor)** ⭐ 76
   ![None](https://img.shields.io/badge/-None-lightgrey)
@@ -133,87 +158,71 @@
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Potassium Executor 2026 — Potassium Executor — keyless Windows Luau executor for Roblox with 99% UNC coverage, built-in decompiler, RakNet library and multi-instance attach. Page updated 26 December 2026.
 
-- **[PlotRealmHollow/delta-executor](https://github.com/PlotRealmHollow/delta-executor)** ⭐ 76
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Delta Executor 2026 — Delta Executor 2026 — Luau script executor for Android, iOS, Windows and Mac with the Gloop engine, high UNC coverage and a built-in script hub. Part of the executor-pack. Page updated 26 December 2026.
-
-- **[ahmetsaban63/ZekeHub](https://github.com/ahmetsaban63/ZekeHub)** ⭐ 64
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  ZekeHub is a multi-game script hub for Roblox 
-
-- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 37
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.
-
-- **[MonkConcentrate/vodkalabrr](https://github.com/MonkConcentrate/vodkalabrr)** ⭐ 26
-  ![C](https://img.shields.io/badge/-C-lightgrey)
-  Reduce ping and smooth out lag spikes in online games with optimized routing.
-
 ### 📈 Weekly Trending
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 5,167
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 5,765
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,709
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 4,813
   ![Python](https://img.shields.io/badge/-Python-blue)
   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 3,157
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 4,614
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[cvhris144/uncensored-ai-photo-video-generators](https://github.com/cvhris144/uncensored-ai-photo-video-generators)** ⭐ 2,606
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com
-
-- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,580
+- **[vunokfertoas/codex-jailbreak](https://github.com/vunokfertoas/codex-jailbreak)** ⭐ 1,586
   ![Python](https://img.shields.io/badge/-Python-blue)
   Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。
 
-- **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** ⭐ 1,203
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 1,494
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  A code-first film studio written in Blood
 
-- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** ⭐ 1,203
+- **[whstudio123/ChipCell](https://github.com/whstudio123/ChipCell)** ⭐ 1,214
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.
 
-- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 1,177
+- **[adaptyteam/paywall-expert](https://github.com/adaptyteam/paywall-expert)** ⭐ 1,209
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.
+
+- **[khang99kl/ai-pentest](https://github.com/khang99kl/ai-pentest)** ⭐ 1,193
   ![Python](https://img.shields.io/badge/-Python-blue)
   AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 43,754
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 44,030
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,602
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 38,998
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,294
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,393
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,773
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 24,945
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,155
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,323
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 16,817
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 17,052
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 11,937
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 12,689
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,710
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,777
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -483,59 +492,59 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | 🔴 Beginner |
+| Java | 🟢 Proficient |
+| Python | 🟢 Proficient |
 | JavaScript | 🟢 Proficient |
-| TypeScript | 🟢 Proficient |
-| Go | 🟡 Learning |
+| TypeScript | 🟡 Learning |
+| Go | 🔴 Beginner |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟡 Learning |
-| Spring Boot | 🟡 Learning |
+| React | ⚪ Planned |
+| Spring Boot | ⚪ Planned |
 | Django | 🔴 Beginner |
-| Node.js | 🟡 Learning |
-| Next.js | 🟡 Learning |
+| Node.js | 🟢 Proficient |
+| Next.js | 🟢 Proficient |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟡 Learning |
-| Web Security | 🟢 Proficient |
-| Network Security | 🟢 Proficient |
-| OWASP | ⚪ Planned |
+| Penetration Testing | 🔴 Beginner |
+| Web Security | 🟡 Learning |
+| Network Security | ⚪ Planned |
+| OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟢 Proficient |
-| Deep Learning | 🔴 Beginner |
-| NLP | 🟢 Proficient |
+| Machine Learning | 🟡 Learning |
+| Deep Learning | 🟡 Learning |
+| NLP | 🔴 Beginner |
 | Computer Vision | 🟡 Learning |
-| TensorFlow | 🟡 Learning |
+| TensorFlow | 🔴 Beginner |
 | PyTorch | 🔴 Beginner |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | ⚪ Planned |
+| Docker | 🟢 Proficient |
 | Kubernetes | ⚪ Planned |
-| CI/CD | 🟡 Learning |
+| CI/CD | ⚪ Planned |
 | AWS | ⚪ Planned |
-| Azure | 🟡 Learning |
+| Azure | 🟢 Proficient |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🟢 Proficient |
+| Blockchain | 🔴 Beginner |
 | Web3 | 🔴 Beginner |
-| Cloud Computing | 🟡 Learning |
+| Cloud Computing | ⚪ Planned |
 
 </details>
 
