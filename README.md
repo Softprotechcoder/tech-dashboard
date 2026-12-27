@@ -46,72 +46,78 @@
 
 ### 📑 Hacker News
 
-- **[New Collision Attacks on SHA-512 (37- and 38-step practical collisions)](https://eprint.iacr.org/2026/3595)**
-  *<p>Article URL: <a href="https://eprint.iacr.org/2026/3595">https://eprint.iacr.org/2026/3595</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072633">https://news.ycombinator....*
-  📅 Sun, 27 Dec 2026 11:10:56 +0000
+- **[The smallest MNIST classifier (95% in 154 bytes, weights included)](https://twitter.com/MilesCranmer/status/2137236204248764563)**
+  *<p>Article URL: <a href="https://twitter.com/MilesCranmer/status/2137236204248764563">https://twitter.com/MilesCranmer/status/2137236204248764563</a></p>
+<p>Comments URL: <a href="https://news.ycombin...*
+  📅 Sun, 27 Dec 2026 20:32:02 +0000
 
-- **[Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)**
-  *<p>Article URL: <a href="https://asahilinux.org/2026/12/progress-report-7-4/">https://asahilinux.org/2026/12/progress-report-7-4/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id...*
-  📅 Sun, 27 Dec 2026 10:13:54 +0000
+- **[The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)**
+  *<p>Article URL: <a href="https://www.keyspace.blog/p/the-anime-girl-protecting-websites">https://www.keyspace.blog/p/the-anime-girl-protecting-websites</a></p>
+<p>Comments URL: <a href="https://news.y...*
+  📅 Sun, 27 Dec 2026 19:34:00 +0000
 
-- **[Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)**
-  *<p>Article URL: <a href="https://www.nippon.com/en/articles/-/58275">https://www.nippon.com/en/articles/-/58275</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51072023">https:/...*
-  📅 Sun, 27 Dec 2026 09:16:39 +0000
+- **[AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)**
+  *<p>Article URL: <a href="https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de">https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de</a></p>
+<p>Comments URL: <a href="https://news...*
+  📅 Sun, 27 Dec 2026 19:28:49 +0000
 
-- **[Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)**
-  *<p>I'm writing a sci-fi/fantasy book series, I'm 117 pages in. Where would one post it to get feedback?</p>
-<hr />
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51071910">https://news...*
-  📅 Sun, 27 Dec 2026 09:00:01 +0000
+- **[Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)**
+  *<p>Article URL: <a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/</a></p>
+<p>Comments URL: <a href="https://news.ycomb...*
+  📅 Sun, 27 Dec 2026 19:02:55 +0000
 
-- **[Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)**
-  *<p>Article URL: <a href="https://jbkempf.com/blog/2026/dav1d-1.6.0/">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51071146">https:/...*
-  📅 Sun, 27 Dec 2026 06:48:48 +0000
+- **[New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)**
+  *<p>Article URL: <a href="https://www.sciencedaily.com/releases/2026/12/261220230524.htm">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</a></p>
+<p>Comments URL: <a href="https://news.y...*
+  📅 Sun, 27 Dec 2026 18:46:34 +0000
 
-- **[Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)**
-  *<p>Article URL: <a href="https://stryker-mutator.io/docs/">https://stryker-mutator.io/docs/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51071138">https://news.ycombinator.co...*
-  📅 Sun, 27 Dec 2026 06:47:44 +0000
+- **[Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)**
+  *<p>Article URL: <a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/</a></p>
+<p>Comments URL: <a href="http...*
+  📅 Sun, 27 Dec 2026 16:58:30 +0000
 
 ### 📑 TechCrunch
 
-- **[North Korean crypto hacks are reportedly powered by AI and social engineering](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)**
-  *vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto e...*
-  📅 Sat, 26 Dec 2026 21:30:32 +0000
+- **[Elizabeth Holmes has a new legal team](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)**
+  *Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel....*
+  📅 Sun, 27 Dec 2026 20:46:37 +0000
 
-- **[It’s a tough time for influencers](https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/)**
-  *There’s been a sharp downturn in the financial prospects for most influencers....*
-  📅 Sat, 26 Dec 2026 20:56:38 +0000
+- **[Google says it’s adding guardrails to prevent Gemini from weakening cryptography](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)**
+  *It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety....*
+  📅 Sun, 27 Dec 2026 19:32:22 +0000
 
-- **[Study finds AI chatbots abandon safe medical advice when users push back](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)**
-  *While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study....*
-  📅 Sat, 26 Dec 2026 18:25:12 +0000
+- **[Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)**
+  *Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."...*
+  📅 Sun, 27 Dec 2026 17:18:49 +0000
 
-- **[The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)**
-  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a not...*
-  📅 Sat, 26 Dec 2026 16:00:00 +0000
+- **[Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)**
+  *Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region....*
+  📅 Sun, 27 Dec 2026 17:00:00 +0000
 
-- **[The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/)**
-  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories....*
-  📅 Sat, 26 Dec 2026 15:00:00 +0000
+- **[The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with...*
+  📅 Sun, 27 Dec 2026 16:00:00 +0000
 
-- **[A look back at the European unicorns of 2026](https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/)**
-  *57 new unicorns were born out of Europe in 2026 — more than one a week....*
-  📅 Fri, 25 Dec 2026 23:45:00 +0000
+- **[The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what...*
+  📅 Sun, 27 Dec 2026 15:00:00 +0000
 
 ### 📑 Dev.to
 
-- **[Top 10 noteworthy Java errors in 2026](https://dev.to/pvsdev/top-10-noteworthy-java-errors-in-2026-4kcb)**
-  *<p>As the year comes to a close, it's time to take stock. In 2026, we kept developing our Java analyzer, explored open-source projects, and shared our discoveries on the blog. In this article, we've c...*
-  📅 Sun, 27 Dec 2026 12:00:00 +0000
+- **[I built a zero-dependency security checker for AI-coded apps (and handled 147 MB GitHub repos)](https://dev.to/aditya_semwal/i-built-a-zero-dependency-security-checker-for-ai-coded-apps-and-handled-147-mb-github-repos-1225)**
+  *<p>Apps built fast with Cursor, Lovable, Bolt, or Claude often accidentally ship with real security mistakes: hardcoded API keys, wildcard CORS, <code>eval()</code>, SQL template interpolation, leaked...*
+  📅 Sun, 27 Dec 2026 21:41:39 +0000
 
-- **[A webhook handler for retries and duplicate deliveries](https://dev.to/aeza__net/a-webhook-handler-for-retries-and-duplicate-deliveries-4ek4)**
-  *<p>A customer pays for a course and can already open the first lesson. On the payment provider's dashboard, the webhook delivery shows up as failed. The connection dropped after your app granted acces...*
-  📅 Sun, 27 Dec 2026 12:00:00 +0000
+- **[Message Ordering in Pub/Sub: Why Partitioning by Key Is the Answer (System Design)](https://dev.to/no_by/message-ordering-in-pubsub-why-partitioning-by-key-is-the-answer-system-design-13pk)**
+  *<blockquote>
+<p>Ordering per ticker symbol does not need one global queue — it needs every message for that symbol to land on the same partition and the same consumer.</p>
+</blockquote>
+
+<h2>
+  
+  
+  ...*
+  📅 Sun, 27 Dec 2026 21:41:31 +0000
 
 </details>
 
@@ -119,103 +125,103 @@
 
 ### 📈 Daily Trending
 
-- **[SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027)** ⭐ 104
+- **[bazelairflow/marvelrivalscheat](https://github.com/bazelairflow/marvelrivalscheat)** ⭐ 292
+  ![CSS](https://img.shields.io/badge/-CSS-lightgrey)
+  None
+
+- **[DoneitP1/DepBisect](https://github.com/DoneitP1/DepBisect)** ⭐ 253
+  ![Python](https://img.shields.io/badge/-Python-blue)
+  Find dependency-update combinations that break your tests in reproducible clean Python environments.
+
+- **[deepopen-com/daacoo](https://github.com/deepopen-com/daacoo)** ⭐ 207
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets and Edge Functions for AI Toys, Companions, and Devices
+
+- **[Fortnite-ModMenu-Download/.github](https://github.com/Fortnite-ModMenu-Download/.github)** ⭐ 175
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Fortnite Cheat is a general term used to describe third-party software designed to modify or influence the standard gameplay experience in Fortnite.
+
+- **[CS2-Modmenu-Download/.github](https://github.com/CS2-Modmenu-Download/.github)** ⭐ 174
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  CS2 Wallhack + Aimbot Modmenu is a term commonly used to describe third-party cheat software designed to provide unfair gameplay advantages in Counter-Strike 2.
+
+- **[ashhart/Orbit](https://github.com/ashhart/Orbit)** ⭐ 142
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  iOS app for controlling your fleet.  
+
+- **[GTA-VI-Port-Vodka/.github](https://github.com/GTA-VI-Port-Vodka/.github)** ⭐ 128
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Grand Theft Auto VI Port PC represents the highly anticipated PC adaptation of Rockstar Games next major open-world adventure.
+
+- **[SawellApp/Daily-H1B-Sponsorship-Positions-2027](https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027)** ⭐ 125
   ![None](https://img.shields.io/badge/-None-lightgrey)
   US H-1B jobs · 113 postings mention sponsorship and 285 list employer history only. December 27, 2026 snapshot.
 
-- **[typeu910722-gife/nvidia-simready-3d](https://github.com/typeu910722-gife/nvidia-simready-3d)** ⭐ 64
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  Claude 技能：用中文到 NVIDIA SimReady 免費 3D 素材庫找道具、減面，做成遊戲能用的 glTF
-
-- **[ShieldBankerBridge26/canva-AI-2026-for-windows](https://github.com/ShieldBankerBridge26/canva-AI-2026-for-windows)** ⭐ 28
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  How to get canva 2026
-
-- **[Scouteosnips/stellar-data-recovery2026build](https://github.com/Scouteosnips/stellar-data-recovery2026build)** ⭐ 28
-  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  Stellar Data Recovery 2026 – Professional software for recovering deleted files, photos, videos and documents from HDD, SSD, USB drives and memory cards.
-
-- **[BrinkOrdinaryView/mc-afee-total-protection2026](https://github.com/BrinkOrdinaryView/mc-afee-total-protection2026)** ⭐ 28
-  ![Rust](https://img.shields.io/badge/-Rust-brown)
-  how to get McAfee Total Protection
-
-- **[Clifffloprotect/minitool-partition-wizard-LatestBuild2026](https://github.com/Clifffloprotect/minitool-partition-wizard-LatestBuild2026)** ⭐ 28
-  ![Python](https://img.shields.io/badge/-Python-blue)
-  MiniTool Partition Wizard 14.0 (2026) – Advanced disk partition manager for resizing, cloning, recovering, converting and optimizing HDDs and SSDs on Windows.
-
-- **[GlowMooseDipper/paragon-hard-disk-manager2026build](https://github.com/GlowMooseDipper/paragon-hard-disk-manager2026build)** ⭐ 28
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  Paragon Hard Disk Manager 2026 – Advanced disk partitioning, system backup, recovery, disk cloning and HDD to SSD migration software for Windows.
-
-- **[QuickDuelistNippers/bitdefender-total-security-2026](https://github.com/QuickDuelistNippers/bitdefender-total-security-2026)** ⭐ 28
-  ![Go](https://img.shields.io/badge/-Go-cyan)
-  Multi-platform security suite with malware protection, ransomware defense, firewall and privacy tools. Clean overview of main features and system needs.
-
 ### 📈 Weekly Trending
 
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 7,468
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 8,527
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 6,501
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 6,817
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 5,180
+- **[21ar/open-ui](https://github.com/21ar/open-ui)** ⭐ 5,424
   ![Python](https://img.shields.io/badge/-Python-blue)
   A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.
 
-- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 3,707
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 4,418
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A code-first film studio written in Blood
 
-- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 2,694
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 3,189
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
-- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** ⭐ 2,576
+- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** ⭐ 2,910
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
 
-- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 2,118
+- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 2,562
   ![None](https://img.shields.io/badge/-None-lightgrey)
    2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
 
-- **[jualatikah/rob](https://github.com/jualatikah/rob)** ⭐ 1,872
+- **[jualatikah/rob](https://github.com/jualatikah/rob)** ⭐ 2,383
   ![CSS](https://img.shields.io/badge/-CSS-lightgrey)
   None
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 44,982
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 45,338
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 39,971
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 40,308
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,674
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,794
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 25,375
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 25,480
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 21,847
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 22,023
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 17,892
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 18,336
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 14,839
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 15,992
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 11,995
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,063
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -485,11 +491,11 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | ⚪ Planned |
-| JavaScript | ⚪ Planned |
-| TypeScript | 🟡 Learning |
-| Go | 🟢 Proficient |
+| Java | 🟡 Learning |
+| Python | 🟡 Learning |
+| JavaScript | 🟡 Learning |
+| TypeScript | 🔴 Beginner |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
@@ -497,8 +503,8 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | React | 🟡 Learning |
 | Spring Boot | 🔴 Beginner |
-| Django | ⚪ Planned |
-| Node.js | ⚪ Planned |
+| Django | 🟢 Proficient |
+| Node.js | 🔴 Beginner |
 | Next.js | 🟢 Proficient |
 
 ### Cybersecurity
@@ -506,37 +512,37 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Penetration Testing | 🟢 Proficient |
-| Web Security | ⚪ Planned |
-| Network Security | ⚪ Planned |
+| Web Security | 🟢 Proficient |
+| Network Security | 🟢 Proficient |
 | OWASP | 🟢 Proficient |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🔴 Beginner |
-| Deep Learning | 🟡 Learning |
-| NLP | 🔴 Beginner |
-| Computer Vision | 🟢 Proficient |
-| TensorFlow | 🔴 Beginner |
-| PyTorch | 🟢 Proficient |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | 🟢 Proficient |
+| NLP | 🟡 Learning |
+| Computer Vision | ⚪ Planned |
+| TensorFlow | 🟢 Proficient |
+| PyTorch | 🔴 Beginner |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
+| Docker | 🟢 Proficient |
 | Kubernetes | 🟢 Proficient |
-| CI/CD | ⚪ Planned |
-| AWS | 🟡 Learning |
+| CI/CD | 🔴 Beginner |
+| AWS | 🔴 Beginner |
 | Azure | 🟢 Proficient |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🔴 Beginner |
-| Web3 | 🟢 Proficient |
+| Blockchain | ⚪ Planned |
+| Web3 | ⚪ Planned |
 | Cloud Computing | 🔴 Beginner |
 
 </details>
