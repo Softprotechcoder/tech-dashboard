@@ -46,37 +46,42 @@
 
 ### 📑 Hacker News
 
-- **[Anthropic engineer confirms putting a trojan in Claude Desktop](https://twitter.com/addyosmani/status/2137276318526148657)**
-  *<p>Article URL: <a href="https://twitter.com/addyosmani/status/2137276318526148657">https://twitter.com/addyosmani/status/2137276318526148657</a></p>
-<p>Comments URL: <a href="https://news.ycombinator...*
-  📅 Mon, 28 Dec 2026 02:32:15 +0000
+- **[Ask HN: What's your optimistic take on Software Engineering going forward?](https://news.ycombinator.com/item?id=51088098)**
+  *<p>There's no shortage of doomerismm about software engineering as a profession and given recent advances in AI, it's easy to imagine the most negative scenario of the job being automated away. Howeve...*
+  📅 Mon, 28 Dec 2026 14:30:45 +0000
 
-- **[Researchers use RH lean formalization to leap frog Qwens's math abilities](https://arxiv.org/abs/2612.32252)**
-  *<p>Article URL: <a href="https://arxiv.org/abs/2612.32252">https://arxiv.org/abs/2612.32252</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080492">https://news.ycombinator.co...*
-  📅 Mon, 28 Dec 2026 01:49:16 +0000
+- **[OpenSSH 10.7 Released](https://www.openssh.org/releasenotes.html)**
+  *<p>Article URL: <a href="https://www.openssh.org/releasenotes.html">https://www.openssh.org/releasenotes.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51087429">https://n...*
+  📅 Mon, 28 Dec 2026 13:41:43 +0000
 
-- **[Why people don't use RSS readers](https://dynomight.net/feed-readers/)**
-  *<p>Article URL: <a href="https://dynomight.net/feed-readers/">https://dynomight.net/feed-readers/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080118">https://news.ycombina...*
-  📅 Mon, 28 Dec 2026 01:08:01 +0000
+- **[Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account](https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g)**
+  *<p>Article URL: <a href="https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>
+<p>Comments URL: <a href...*
+  📅 Mon, 28 Dec 2026 13:38:58 +0000
 
-- **[M4 Max on Linux: up to 2.8× the battery life](https://axxzywastaken.github.io/aurora-feed/)**
-  *<p>Article URL: <a href="https://axxzywastaken.github.io/aurora-feed/">https://axxzywastaken.github.io/aurora-feed/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080048">htt...*
-  📅 Mon, 28 Dec 2026 00:56:44 +0000
+- **[AI will go down as the worst invention by humankind](https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/)**
+  *<p>Article URL: <a href="https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/">https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-h...*
+  📅 Mon, 28 Dec 2026 13:25:04 +0000
 
-- **[I want my MTV Rewind](https://wantmymtv.org/)**
-  *<p>Article URL: <a href="https://wantmymtv.org/">https://wantmymtv.org/</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51080029">https://news.ycombinator.com/item?id=51080029</...*
-  📅 Mon, 28 Dec 2026 00:54:50 +0000
+- **[A SpaceX Odyssey: Hacking the Starlink User Terminal](https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/)**
+  *<p>Article URL: <a href="https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-s...*
+  📅 Mon, 28 Dec 2026 13:07:00 +0000
 
-- **[Ansible Galaxy down over 24 hours, no ETA for recovery](https://status.ansible.community)**
-  *<p>Article URL: <a href="https://status.ansible.community">https://status.ansible.community</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51079983">https://news.ycombinator.co...*
-  📅 Mon, 28 Dec 2026 00:46:43 +0000
+- **[FastAPI now supports MCP (powered by FastMCP)](https://fastapi.tiangolo.com/tutorial/mcp/)**
+  *<p>Article URL: <a href="https://fastapi.tiangolo.com/tutorial/mcp/">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51086720">https:/...*
+  📅 Mon, 28 Dec 2026 12:43:26 +0000
 
 ### 📑 TechCrunch
+
+- **[The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along wit...*
+  📅 Mon, 28 Dec 2026 15:00:00 +0000
+
+- **[Energy storage had a big 2026. Its future looks even brighter.](https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/)**
+  *Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further....*
+  📅 Mon, 28 Dec 2026 14:04:00 +0000
 
 - **[Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)**
   *A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III."...*
@@ -94,23 +99,15 @@
   *It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety....*
   📅 Sun, 27 Dec 2026 19:32:22 +0000
 
-- **[Vodafone says cyberattack affected ‘limited information about some customers’](https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/)**
-  *Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers."...*
-  📅 Sun, 27 Dec 2026 17:18:49 +0000
-
-- **[Asia-Pacific ends 2026 on high cyber alert](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)**
-  *Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region....*
-  📅 Sun, 27 Dec 2026 17:00:00 +0000
-
 ### 📑 Dev.to
 
-- **[Click Tutorial: Build a Python CLI With Subcommands](https://dev.to/practicaldevblog/click-tutorial-build-a-python-cli-with-subcommands-4odl)**
-  *<p>Originally published at <a href="https://practicaldevblog.blogspot.com/2026/12/click-python-cli-tutorial.html" rel="noopener noreferrer">https://practicaldevblog.blogspot.com/2026/12/click-python-c...*
-  📅 Mon, 28 Dec 2026 03:52:17 +0000
+- **[¿Cómo calcular en Python el orden de páginas de un folleto grapado?](https://dev.to/bestaitools-es/como-calcular-en-python-el-orden-de-paginas-de-un-folleto-grapado-4dhf)**
+  *<p>El orden de páginas de un folleto grapado por el lomo de N páginas (N múltiplo de 4) es este: el pliego i, contando desde 0 por fuera, lleva las páginas N−2i y 2i+1 en el anverso, y 2i+2 y N−2i−1 e...*
+  📅 Mon, 28 Dec 2026 15:10:05 +0000
 
-- **[I Audited a Small Payment Website. Here Are the 7 Checks I Now Run on Every Project](https://dev.to/solobd/i-audited-a-small-payment-website-here-are-the-7-checks-i-now-run-on-every-project-2o3i)**
-  *<p>A friend recently asked me to look over his small e-commerce site — the kind many of us build for local clients: a PHP/MySQL backend, a simple frontend, and a payment gateway. He wasn't worried abo...*
-  📅 Mon, 28 Dec 2026 03:51:55 +0000
+- **[How to Rate-Limit Anonymous Bots Without Blocking Legitimate AI Agents (Zero-Registration OIDC + Ed25519)](https://dev.to/feixuefeixuefu/how-to-rate-limit-anonymous-bots-without-blocking-legitimate-ai-agents-zero-registration-oidc--1b63)**
+  *<p>Every public API and remote MCP maintainer eventually hits the same dilemma: <strong>70% of incoming traffic is automated, blocking all bots kills legitimate AI agent users, and leaving endpoints w...*
+  📅 Mon, 28 Dec 2026 15:10:03 +0000
 
 </details>
 
@@ -118,103 +115,103 @@
 
 ### 📈 Daily Trending
 
-- **[AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure)** ⭐ 339
+- **[AlbionDevTeam/albion-security-disclosure](https://github.com/AlbionDevTeam/albion-security-disclosure)** ⭐ 338
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Security vulnerability reporting guidelines for Albion Online, including responsible disclosure, technical documentation, AI-assisted research transparency and submission requirements.
 
-- **[finalcaptainstar/electron-executor-free](https://github.com/finalcaptainstar/electron-executor-free)** ⭐ 30
+- **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** ⭐ 210
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+
+- **[Grindthestack/Roblox-Performance-Booster](https://github.com/Grindthestack/Roblox-Performance-Booster)** ⭐ 110
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  A lightweight, zero-injection Windows utility engineered to maximize frame rates, streamline FastFlags configuration, eliminate micro-stutters, and manage multi-instance Roblox sessions.
+
+- **[NarYuki/Droidmony](https://github.com/NarYuki/Droidmony)** ⭐ 103
+  ![Kotlin](https://img.shields.io/badge/-Kotlin-lightgrey)
+  HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root
+
+- **[finalcaptainstar/electron-executor-free](https://github.com/finalcaptainstar/electron-executor-free)** ⭐ 84
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Electron Executor Free 2026 — Electron Executor Free is a keyless Luau executor for Roblox on Windows with fast attach, a built-in trainer and a script-friendly interface. Page updated 28 December 2026.
 
-- **[Mintandstrike91/codex-executor-free](https://github.com/Mintandstrike91/codex-executor-free)** ⭐ 30
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Codex Executor Free — Codex Executor Free is a keyless Luau executor for Roblox on Windows — fast injection, a built-in script hub and a clean, simple installer. Page updated 28 December 2026.
-
-- **[Talonatpropagate/rust-cheat-free](https://github.com/Talonatpropagate/rust-cheat-free)** ⭐ 30
+- **[Talonatpropagate/rust-cheat-free](https://github.com/Talonatpropagate/rust-cheat-free)** ⭐ 84
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Rust Cheat Free 2026 — Free Rust cheat for Windows with ESP, aimbot, wallhack and a clean overlay — updated for the latest Rust builds. Page updated 28 December 2026.
 
-- **[SwarmViceroyRoof/fortnite-skin-unlocker](https://github.com/SwarmViceroyRoof/fortnite-skin-unlocker)** ⭐ 30
+- **[Mintandstrike91/codex-executor-free](https://github.com/Mintandstrike91/codex-executor-free)** ⭐ 83
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Codex Executor Free — Codex Executor Free is a keyless Luau executor for Roblox on Windows — fast injection, a built-in script hub and a clean, simple installer. Page updated 28 December 2026.
+
+- **[SwarmViceroyRoof/fortnite-skin-unlocker](https://github.com/SwarmViceroyRoof/fortnite-skin-unlocker)** ⭐ 83
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Fortnite Skin Unlocker 2026 — Unlock Fortnite cosmetic skins on PC with a lightweight skin unlocker: browse outfits, back blings and pickaxes, then apply your favourite look in game. Page updated 28 December 2026.
 
-- **[CementAssemblySecret/roblox-premium-generator](https://github.com/CementAssemblySecret/roblox-premium-generator)** ⭐ 30
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Roblox Premium Generator 2026 — Generate Roblox Premium membership on your account with a simple desktop tool for Windows — choose a plan, apply it and unlock Premium perks. Page updated 28 December 2026.
-
-- **[winnerslugforge/fluxus-executor](https://github.com/winnerslugforge/fluxus-executor)** ⭐ 30
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  Fluxus Executor 2026 — Fluxus Executor runs Lua and Luau scripts in Roblox on Windows — keyless injection, a built-in script hub and fast, stable attach. Page updated 28 December 2026.
-
-- **[Mortalolsay45/ps5-emulator-pc](https://github.com/Mortalolsay45/ps5-emulator-pc)** ⭐ 30
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  PS5 Emulator PC 2026 — Run PS5 games and homebrew on your PC with a fast PS5 emulator for Windows — 4K upscaling, save states, controller support and easy setup. Page updated 28 December 2026.
-
 ### 📈 Weekly Trending
 
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 9,062
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 10,151
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 7,113
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 7,571
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 4,760
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 5,371
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A code-first film studio written in Blood
 
-- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 3,416
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 3,950
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
-- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** ⭐ 3,034
+- **[arezoumarita2-spec/ai-image-video-generators-no-filter](https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter)** ⭐ 3,293
   ![None](https://img.shields.io/badge/-None-lightgrey)
   Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com
 
-- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 2,614
+- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 2,613
   ![None](https://img.shields.io/badge/-None-lightgrey)
    2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
 
-- **[jualatikah/rob](https://github.com/jualatikah/rob)** ⭐ 2,544
-  ![CSS](https://img.shields.io/badge/-CSS-lightgrey)
-  None
+- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** ⭐ 2,197
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 
-- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** ⭐ 1,696
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  FTLC is a C and C++ compiler
+- **[canaone-ca/canada-one](https://github.com/canaone-ca/canada-one)** ⭐ 1,958
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 45,540
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 46,023
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 40,563
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 41,001
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 33,867
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 34,022
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 25,584
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 25,762
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC
+  MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 22,151
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 22,512
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 18,719
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 19,189
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 16,947
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 18,790
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,106
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,174
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -484,59 +481,59 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟢 Proficient |
-| Python | 🔴 Beginner |
-| JavaScript | ⚪ Planned |
-| TypeScript | 🟡 Learning |
-| Go | 🟡 Learning |
+| Java | 🟡 Learning |
+| Python | 🟡 Learning |
+| JavaScript | 🟢 Proficient |
+| TypeScript | 🟢 Proficient |
+| Go | ⚪ Planned |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🔴 Beginner |
-| Spring Boot | 🟡 Learning |
+| React | ⚪ Planned |
+| Spring Boot | 🟢 Proficient |
 | Django | ⚪ Planned |
-| Node.js | 🔴 Beginner |
-| Next.js | 🔴 Beginner |
+| Node.js | 🟡 Learning |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
-| Web Security | ⚪ Planned |
+| Penetration Testing | ⚪ Planned |
+| Web Security | 🟡 Learning |
 | Network Security | ⚪ Planned |
-| OWASP | 🟢 Proficient |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟡 Learning |
-| Deep Learning | 🟡 Learning |
+| Machine Learning | 🔴 Beginner |
+| Deep Learning | 🟢 Proficient |
 | NLP | 🟢 Proficient |
-| Computer Vision | 🟢 Proficient |
-| TensorFlow | 🟢 Proficient |
+| Computer Vision | 🟡 Learning |
+| TensorFlow | 🔴 Beginner |
 | PyTorch | ⚪ Planned |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🟡 Learning |
-| Kubernetes | 🟢 Proficient |
-| CI/CD | 🟢 Proficient |
-| AWS | 🟡 Learning |
-| Azure | ⚪ Planned |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🔴 Beginner |
+| CI/CD | 🔴 Beginner |
+| AWS | 🟢 Proficient |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
 | Blockchain | ⚪ Planned |
-| Web3 | ⚪ Planned |
-| Cloud Computing | 🟡 Learning |
+| Web3 | 🔴 Beginner |
+| Cloud Computing | 🔴 Beginner |
 
 </details>
 
