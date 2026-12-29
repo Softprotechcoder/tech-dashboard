@@ -46,68 +46,70 @@
 
 ### 📑 Hacker News
 
-- **[Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.](https://github.com/constantterm/gln/tree/main)**
-  *<p>Article URL: <a href="https://github.com/constantterm/gln/tree/main">https://github.com/constantterm/gln/tree/main</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51103319">h...*
-  📅 Tue, 29 Dec 2026 13:22:29 +0000
+- **[String operations are evil, pick a better data structure instead](https://boppreh.com/strings)**
+  *<p>Article URL: <a href="https://boppreh.com/strings">https://boppreh.com/strings</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110347">https://news.ycombinator.com/item?id=...*
+  📅 Tue, 29 Dec 2026 21:29:12 +0000
 
-- **[Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis](https://github.com/constantterm/gln)**
-  *<p>Article URL: <a href="https://github.com/constantterm/gln">https://github.com/constantterm/gln</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.com/item?id=51102377">https://news.ycombina...*
-  📅 Tue, 29 Dec 2026 11:58:22 +0000
+- **[Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)**
+  *<p>Article URL: <a href="https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>
+<p>Comments URL: <a ...*
+  📅 Tue, 29 Dec 2026 21:01:40 +0000
 
-- **[Sony updates PlayStation privacy policy with AI rules users can't opt out of](https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html)**
-  *<p>Article URL: <a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html">https://www.notebookcheck.net/New-PlayStation-...*
-  📅 Tue, 29 Dec 2026 11:37:46 +0000
+- **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
+  *<p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150...*
+  📅 Tue, 29 Dec 2026 20:50:58 +0000
 
-- **[Anthropic removes Claude feature that silently scanned your devices](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)**
-  *<p>Article URL: <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner">https://www.theverge.com/ai-artificial-intelligence/1063167/ant...*
-  📅 Tue, 29 Dec 2026 11:12:53 +0000
+- **[ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)**
+  *<p>Article URL: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.c...*
+  📅 Tue, 29 Dec 2026 20:17:47 +0000
 
-- **[Those times the US military tried to shoot down the planet Venus](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html)**
-  *<p>Article URL: <a href="https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html">https://news.txst.edu/research-and-innovation/2026/us-military-tried-...*
-  📅 Tue, 29 Dec 2026 10:54:19 +0000
+- **[How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)**
+  *<p>Article URL: <a href="https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</a></p>
+<p>Com...*
+  📅 Tue, 29 Dec 2026 20:16:18 +0000
 
-- **[rm -rf /usr (2011)](https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123)**
-  *<p>Article URL: <a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</a></p>
-<p>Comments URL: <a href="https://...*
-  📅 Tue, 29 Dec 2026 05:28:12 +0000
+- **[5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)**
+  *<p>Article URL: <a href="https://tech.marksblogg.com/american-solar-farms-v3.html">https://tech.marksblogg.com/american-solar-farms-v3.html</a></p>
+<p>Comments URL: <a href="https://news.ycombinator.c...*
+  📅 Tue, 29 Dec 2026 20:13:52 +0000
 
 ### 📑 TechCrunch
 
-- **[AI’s gift to workers in 2027 could be more security holes to patch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)**
-  *AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats....*
-  📅 Mon, 28 Dec 2026 22:30:28 +0000
+- **[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
+  *XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years....*
+  📅 Tue, 29 Dec 2026 20:15:00 +0000
 
-- **[Can a word-guessing game keep AI under control?](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)**
-  *Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds....*
-  📅 Mon, 28 Dec 2026 21:27:00 +0000
+- **[SpaceX made Future Ventures’ investors a lot of money. Now they want more.](https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/)**
+  *Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund ...*
+  📅 Tue, 29 Dec 2026 19:44:30 +0000
 
-- **[Megaspeed now faces criminal charges in Singapore](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)**
-  *Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. ...*
-  📅 Mon, 28 Dec 2026 21:24:37 +0000
+- **[Why nuclear startups are supersizing their small modular reactors](https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/)**
+  *Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plan...*
+  📅 Tue, 29 Dec 2026 16:17:00 +0000
 
-- **[When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)**
-  *As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027....*
-  📅 Mon, 28 Dec 2026 20:33:01 +0000
+- **[Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
+  *Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments....*
+  📅 Tue, 29 Dec 2026 16:05:00 +0000
 
-- **[Talk softly and carry a smart ring? Six dictation gadgets for the new year](https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/)**
-  *Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds....*
-  📅 Mon, 28 Dec 2026 19:41:10 +0000
+- **[The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)**
+  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note ...*
+  📅 Tue, 29 Dec 2026 16:00:00 +0000
 
-- **[How Hinge is courting an AI-wary Gen Z](https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/)**
-  *Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up saf...*
-  📅 Mon, 28 Dec 2026 19:08:14 +0000
+- **[AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)**
+  *AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place...*
+  📅 Tue, 29 Dec 2026 15:45:00 +0000
 
 ### 📑 Dev.to
 
-- **[Google SERP Snippets, Missing Meta Descriptions, and Broken H1s Across 250 US SMB Websites: Why 56.8% Ship On-Page Metadata Defects](https://dev.to/siteredraft/google-serp-snippets-missing-meta-descriptions-and-broken-h1s-across-250-us-smb-websites-why-1non)**
-  *<p>Your Google Search snippet is the first conversion step before a buyer ever loads your website. Yet when small-business teams launch a new template, they routinely leave meta descriptions blank, wr...*
-  📅 Tue, 29 Dec 2026 14:10:16 +0000
+- **[Denmark's OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)](https://dev.to/ongyeollab/denmarks-oioubl-21-nemhandel-taxexclusiveamount-quirk-cvr-mod-11-moms-63-30-checks-3mi8)**
+  *<p>Denmark is the odd one out in European e-invoicing, and that is exactly why its XML trips people up. There is <strong>no B2B mandate</strong>: a Danish business may still send a PDF to another Dani...*
+  📅 Tue, 29 Dec 2026 22:53:41 +0000
 
-- **[SEO local sem mistério: consistência vale mais que truque](https://dev.to/nbwebx/seo-local-sem-misterio-consistencia-vale-mais-que-truque-3hgg)**
-  *<p>Negócio local não precisa de truque de SEO. Precisa de consistência: a mesma informação, escrita do mesmo jeito, em todos os lugares onde o cliente pode encontrá-lo. Parece óbvio, mas é exatamente ...*
-  📅 Tue, 29 Dec 2026 14:10:00 +0000
+- **[A camelCase Key Can Make Model Access Look Empty](https://dev.to/omarkhalil795/a-camelcase-key-can-make-model-access-look-empty-580m)**
+  *<p>A model configuration can look revoked in an admin editor while the raw payload still contains a group list. The difference may be the key name. In the pinned MonkeyAI model editor, <code>authoriza...*
+  📅 Tue, 29 Dec 2026 22:53:33 +0000
 
 </details>
 
@@ -115,103 +117,103 @@
 
 ### 📈 Daily Trending
 
-- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 1,605
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 2,062
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 
-- **[ApexAdmiralSwitch/Lossless-Scaling-Desktop](https://github.com/ApexAdmiralSwitch/Lossless-Scaling-Desktop)** ⭐ 1,000
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-
-- **[Hyori14/Test](https://github.com/Hyori14/Test)** ⭐ 338
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  None
-
-- **[constantterm/gln](https://github.com/constantterm/gln)** ⭐ 244
+- **[constantterm/gln](https://github.com/constantterm/gln)** ⭐ 1,254
   ![Lean](https://img.shields.io/badge/-Lean-lightgrey)
   None
 
-- **[rileycx/better-microcopy](https://github.com/rileycx/better-microcopy)** ⭐ 120
+- **[FogTsuchikage/Lossless-Scaling-Desktop](https://github.com/FogTsuchikage/Lossless-Scaling-Desktop)** ⭐ 1,108
+  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
+  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
+
+- **[Hyori14/Test](https://github.com/Hyori14/Test)** ⭐ 604
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  None
+
+- **[s-kris/transfuse](https://github.com/s-kris/transfuse)** ⭐ 238
+  ![Shell](https://img.shields.io/badge/-Shell-lightgrey)
+  A 1.8 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.
+
+- **[rileycx/better-microcopy](https://github.com/rileycx/better-microcopy)** ⭐ 238
   ![Python](https://img.shields.io/badge/-Python-blue)
   A skill for coding agents to write clearer button labels, dialogs, and error messages.
 
-- **[Stampdarouter/RobRun-Hack-Menu](https://github.com/Stampdarouter/RobRun-Hack-Menu)** ⭐ 110
+- **[R44VC0RP/bleed](https://github.com/R44VC0RP/bleed)** ⭐ 195
   ![None](https://img.shields.io/badge/-None-lightgrey)
-  RobRun Hack Menu: esp(wallhack), speedhack, aimbot, godmode and other...
+  A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
 
-- **[w1lliam1338/devmp](https://github.com/w1lliam1338/devmp)** ⭐ 103
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  VMProtect devirtualizer: turns virtualized functions of x64 programs back into native code and writes a working exe. Tested on VMProtect 3.8.1.
-
-- **[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)** ⭐ 78
+- **[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)** ⭐ 174
   ![Python](https://img.shields.io/badge/-Python-blue)
   自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
 
 ### 📈 Weekly Trending
 
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 11,586
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 11,986
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 7,977
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 8,029
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 6,490
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 6,818
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A code-first film studio written in Blood
 
-- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 4,664
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 4,922
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
-- **[User-fpj/-NSFW-AI-Image-Video-Generator](https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator)** ⭐ 3,170
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-   2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/
-
-- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** ⭐ 2,960
+- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** ⭐ 3,092
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
 
-- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 2,101
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 2,366
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
 
-- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** ⭐ 2,000
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  FTLC is a C and C++ compiler
+- **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** ⭐ 2,187
+  ![C](https://img.shields.io/badge/-C-lightgrey)
+  An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
+
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 2,062
+  ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
+  GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 46,753
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 46,997
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 41,682
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 41,868
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 34,257
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 34,348
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 26,026
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 26,098
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 23,099
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 23,327
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 21,519
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 23,026
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 19,815
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 19,930
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,305
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,346
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -481,50 +483,50 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🟡 Learning |
+| Java | 🔴 Beginner |
 | Python | ⚪ Planned |
 | JavaScript | 🟡 Learning |
-| TypeScript | 🔴 Beginner |
+| TypeScript | 🟢 Proficient |
 | Go | 🟢 Proficient |
 
 ### Frameworks
 
 | Skill | Status |
 |-------|--------|
-| React | 🟢 Proficient |
+| React | ⚪ Planned |
 | Spring Boot | 🟢 Proficient |
-| Django | ⚪ Planned |
-| Node.js | 🟢 Proficient |
-| Next.js | 🟢 Proficient |
+| Django | 🟡 Learning |
+| Node.js | 🔴 Beginner |
+| Next.js | ⚪ Planned |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🔴 Beginner |
-| Web Security | 🟡 Learning |
+| Penetration Testing | 🟡 Learning |
+| Web Security | 🟢 Proficient |
 | Network Security | 🔴 Beginner |
-| OWASP | ⚪ Planned |
+| OWASP | 🔴 Beginner |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | 🟢 Proficient |
-| Deep Learning | 🟢 Proficient |
-| NLP | 🔴 Beginner |
+| Machine Learning | ⚪ Planned |
+| Deep Learning | 🔴 Beginner |
+| NLP | ⚪ Planned |
 | Computer Vision | 🟡 Learning |
-| TensorFlow | ⚪ Planned |
-| PyTorch | 🟢 Proficient |
+| TensorFlow | 🔴 Beginner |
+| PyTorch | 🟡 Learning |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | ⚪ Planned |
-| Kubernetes | ⚪ Planned |
-| CI/CD | 🟡 Learning |
-| AWS | 🟡 Learning |
+| Docker | 🔴 Beginner |
+| Kubernetes | 🟢 Proficient |
+| CI/CD | 🟢 Proficient |
+| AWS | 🔴 Beginner |
 | Azure | ⚪ Planned |
 
 ### Other
@@ -532,7 +534,7 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 | Skill | Status |
 |-------|--------|
 | Blockchain | 🔴 Beginner |
-| Web3 | 🟢 Proficient |
+| Web3 | 🟡 Learning |
 | Cloud Computing | 🟡 Learning |
 
 </details>
