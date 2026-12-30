@@ -7,7 +7,7 @@
 ![AI & ML](https://img.shields.io/badge/-AI%20&%20ML-blue) ![CyberSecurity](https://img.shields.io/badge/-CyberSecurity-red) ![Full Stack Development](https://img.shields.io/badge/-Full%20Stack%20Development-green)
 
 [![Auto Update](https://img.shields.io/badge/Auto%20Update-Enabled-success)](https://github.com/yourusername/tech-dashboard/actions)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 29, 2026-blue)](https://github.com/yourusername/tech-dashboard)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-December 30, 2026-blue)](https://github.com/yourusername/tech-dashboard)
 
 *Automatically updated every 6 hours with the latest tech news, trending repositories, and learning resources.*
 
@@ -46,36 +46,43 @@
 
 ### 📑 Hacker News
 
-- **[String operations are evil, pick a better data structure instead](https://boppreh.com/strings)**
+- **[AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months](https://soullessmusic.com/articles/biggest-ai-artists-december-2026)**
+  *<p>Article URL: <a href="https://soullessmusic.com/articles/biggest-ai-artists-december-2026">https://soullessmusic.com/articles/biggest-ai-artists-december-2026</a></p>
+<p>Comments URL: <a href="http...*
+  📅 Wed, 30 Dec 2026 02:47:06 +0000
+
+- **[Show HN: VG – A heterogeneous parallel language for CPUs and GPUs](https://github.com/Kaiyao-Ge/vg-api)**
+  *<p>Hi HN, I'm developing a new programming language called VG, which I hope it allows user to comfortably writing both CPU and GPU codes.<p>At very begining I was just tormented by CG homework, becaus...*
+  📅 Wed, 30 Dec 2026 02:00:08 +0000
+
+- **[ChatGPT is not your friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)**
+  *<p>Article URL: <a href="http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html">http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.htm...*
+  📅 Wed, 30 Dec 2026 01:09:28 +0000
+
+- **[Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)**
+  *<p>Article URL: <a href="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</a></p>
+<p>Com...*
+  📅 Tue, 29 Dec 2026 23:33:38 +0000
+
+- **[Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)**
+  *<p>Article URL: <a href="https://hkattelu.com/blog/why-is-everyone-making-the-same-game/">https://hkattelu.com/blog/why-is-everyone-making-the-same-game/</a></p>
+<p>Comments URL: <a href="https://news...*
+  📅 Tue, 29 Dec 2026 22:09:08 +0000
+
+- **[String operations are evil](https://boppreh.com/strings)**
   *<p>Article URL: <a href="https://boppreh.com/strings">https://boppreh.com/strings</a></p>
 <p>Comments URL: <a href="https://news.ycombinator.com/item?id=51110347">https://news.ycombinator.com/item?id=...*
   📅 Tue, 29 Dec 2026 21:29:12 +0000
 
-- **[Simulation of Gravitation](https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/)**
-  *<p>Article URL: <a href="https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/">https://www.wedesoft.de/simulation/2026/12/13/simulation-of-gravitation/</a></p>
-<p>Comments URL: <a ...*
-  📅 Tue, 29 Dec 2026 21:01:40 +0000
-
-- **[Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)**
-  *<p>For example one I came across that I found really great is called The Machinery of Life<p>It basically explains how proteins are made and lots of different cellular machinery/processes in about 150...*
-  📅 Tue, 29 Dec 2026 20:50:58 +0000
-
-- **[ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)**
-  *<p>Article URL: <a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">https://www.openwall.com/lists/oss-security/2026/12/29/9</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.c...*
-  📅 Tue, 29 Dec 2026 20:17:47 +0000
-
-- **[How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)**
-  *<p>Article URL: <a href="https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/">https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/</a></p>
-<p>Com...*
-  📅 Tue, 29 Dec 2026 20:16:18 +0000
-
-- **[5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)**
-  *<p>Article URL: <a href="https://tech.marksblogg.com/american-solar-farms-v3.html">https://tech.marksblogg.com/american-solar-farms-v3.html</a></p>
-<p>Comments URL: <a href="https://news.ycombinator.c...*
-  📅 Tue, 29 Dec 2026 20:13:52 +0000
-
 ### 📑 TechCrunch
+
+- **[Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)**
+  *If you think anything is private anymore, ask Alexandr Wang how his day is going....*
+  📅 Wed, 30 Dec 2026 00:02:26 +0000
+
+- **[We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)**
+  *Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech....*
+  📅 Tue, 29 Dec 2026 23:23:56 +0000
 
 - **[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
   *XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years....*
@@ -93,23 +100,15 @@
   *Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments....*
   📅 Tue, 29 Dec 2026 16:05:00 +0000
 
-- **[The 18 top logistics and industrial startups from Disrupt Startup Battlefield](https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/)**
-  *Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note ...*
-  📅 Tue, 29 Dec 2026 16:00:00 +0000
-
-- **[AI will get cheaper to use, and pricier to build, in 2027](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)**
-  *AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place...*
-  📅 Tue, 29 Dec 2026 15:45:00 +0000
-
 ### 📑 Dev.to
 
-- **[Denmark's OIOUBL 2.1 (NemHandel): TaxExclusiveAmount quirk, CVR mod-11, Moms 63 — 30 checks, oioublcheck.js (part 71)](https://dev.to/ongyeollab/denmarks-oioubl-21-nemhandel-taxexclusiveamount-quirk-cvr-mod-11-moms-63-30-checks-3mi8)**
-  *<p>Denmark is the odd one out in European e-invoicing, and that is exactly why its XML trips people up. There is <strong>no B2B mandate</strong>: a Danish business may still send a PDF to another Dani...*
-  📅 Tue, 29 Dec 2026 22:53:41 +0000
+- **[Auditable AI Workflows in Practice: JSONL Traces, SQLite CAS Approval Gates & Golden Replays](https://dev.to/fengfuwan/auditable-ai-workflows-in-practice-jsonl-traces-sqlite-cas-approval-gates-golden-replays-59ci)**
+  *<p>After publishing <a href="https://fengfuwan.com/en/blog/custom-ai-boundaries/" rel="noopener noreferrer">4 Boundaries I Lock Before Starting Any Custom AI Build</a>, the most common follow-up from ...*
+  📅 Wed, 30 Dec 2026 04:14:43 +0000
 
-- **[A camelCase Key Can Make Model Access Look Empty](https://dev.to/omarkhalil795/a-camelcase-key-can-make-model-access-look-empty-580m)**
-  *<p>A model configuration can look revoked in an admin editor while the raw payload still contains a group list. The difference may be the key name. In the pinned MonkeyAI model editor, <code>authoriza...*
-  📅 Tue, 29 Dec 2026 22:53:33 +0000
+- **[How to Create and Apply a .cube 3D LUT to Images with Python](https://dev.to/type33dev/how-to-create-and-apply-a-cube-3d-lut-to-images-with-python-5cnh)**
+  *<p>A <code>.cube</code> file is mostly a long list of RGB numbers. You can generate one with Python, load it into a video editor or OBS, and reuse the same color adjustment across different programs. ...*
+  📅 Wed, 30 Dec 2026 04:14:14 +0000
 
 </details>
 
@@ -117,103 +116,103 @@
 
 ### 📈 Daily Trending
 
-- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 2,062
+- **[MURAD135/TinyPaws](https://github.com/MURAD135/TinyPaws)** ⭐ 178
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Lightweight desktop pets for Windows 10 and 11. Native C++20 and Win32, five companions, window-edge jumps and interactive toys.
+
+- **[Jackwebs77/flashloan-arbitrage-bot](https://github.com/Jackwebs77/flashloan-arbitrage-bot)** ⭐ 72
+  ![Solidity](https://img.shields.io/badge/-Solidity-lightgrey)
+  AI-powered MEV arbitrage bot for DEXs (Uniswap, SushiSwap, 1inch). Solidity smart contract, flash-loan arbitrage, mempool scanning.
+
+- **[raphal1998/alpine-proxy-scraper-checker](https://github.com/raphal1998/alpine-proxy-scraper-checker)** ⭐ 53
+  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
+  HTTP/HTTPS/SOCKS4/SOCKS5 proxy lists from the Alpine Proxy API plus a small free set of public sources, checked and filtered on your own PC. Add your own sources in regular.js to scrape more with your own PC. Node.js, terminal menu and web console.
+
+- **[luisMDev/game-mechanics-skill](https://github.com/luisMDev/game-mechanics-skill)** ⭐ 41
+  ![None](https://img.shields.io/badge/-None-lightgrey)
+  Claude Code skill with 20 game design mechanics that make games fun, transcribed from a post by @gognaa
+
+- **[mitsuhiko/pi-3d-printing](https://github.com/mitsuhiko/pi-3d-printing)** ⭐ 15
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
-  GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
+  3D modelling and printing for Bambu Lab printers in Pi Roam: parametric OpenSCAD models with a live 3D view and sliders, slicing with Bambu Studio (macOS, experimental)
 
-- **[constantterm/gln](https://github.com/constantterm/gln)** ⭐ 1,254
-  ![Lean](https://img.shields.io/badge/-Lean-lightgrey)
-  None
-
-- **[FogTsuchikage/Lossless-Scaling-Desktop](https://github.com/FogTsuchikage/Lossless-Scaling-Desktop)** ⭐ 1,108
-  ![HTML](https://img.shields.io/badge/-HTML-lightgrey)
-  Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms
-
-- **[Hyori14/Test](https://github.com/Hyori14/Test)** ⭐ 604
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  None
-
-- **[s-kris/transfuse](https://github.com/s-kris/transfuse)** ⭐ 238
-  ![Shell](https://img.shields.io/badge/-Shell-lightgrey)
-  A 1.8 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.
-
-- **[rileycx/better-microcopy](https://github.com/rileycx/better-microcopy)** ⭐ 238
+- **[alecharmon/smear](https://github.com/alecharmon/smear)** ⭐ 10
   ![Python](https://img.shields.io/badge/-Python-blue)
-  A skill for coding agents to write clearer button labels, dialogs, and error messages.
+  Audio and video tools in Blood with an FFmpeg-compatible command line for macOS and Linux.
 
-- **[R44VC0RP/bleed](https://github.com/R44VC0RP/bleed)** ⭐ 195
-  ![None](https://img.shields.io/badge/-None-lightgrey)
-  A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.
+- **[zhast/subscription-calendar](https://github.com/zhast/subscription-calendar)** ⭐ 7
+  ![Swift](https://img.shields.io/badge/-Swift-lightgrey)
+  A SwiftUI calendar for recurring costs with a Foundation scheduling model and a runnable iOS demo.
 
-- **[mino-minomushi/NatuPy](https://github.com/mino-minomushi/NatuPy)** ⭐ 174
+- **[satyakwok/ngindo](https://github.com/satyakwok/ngindo)** ⭐ 5
   ![Python](https://img.shields.io/badge/-Python-blue)
-  自然な乳揺れを、科学する。Natural Breast Motion Physics in Python
+  Panduan menulis bahasa Indonesia sesuai konteks dan menerjemahkan antara bahasa Indonesia dan Inggris.
 
 ### 📈 Weekly Trending
 
-- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 11,986
+- **[fursonek/smooth](https://github.com/fursonek/smooth)** ⭐ 12,250
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 8,029
+- **[yetone/alma](https://github.com/yetone/alma)** ⭐ 8,096
   ![Go](https://img.shields.io/badge/-Go-cyan)
   AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 
-- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 6,818
+- **[anomalyco/bloodshot](https://github.com/anomalyco/bloodshot)** ⭐ 7,003
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A code-first film studio written in Blood
 
-- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 4,922
+- **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** ⭐ 5,029
   ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
   A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
 
-- **[LiteLoaderCC/LiteloaderCC](https://github.com/LiteLoaderCC/LiteloaderCC)** ⭐ 3,092
-  ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow)
-  轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯
-
-- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 2,366
+- **[everettjf/PocketNT](https://github.com/everettjf/PocketNT)** ⭐ 2,560
   ![C++](https://img.shields.io/badge/-C++-pink)
   Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.
 
-- **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** ⭐ 2,187
+- **[zhinea/tinydroid](https://github.com/zhinea/tinydroid)** ⭐ 2,560
   ![C](https://img.shields.io/badge/-C-lightgrey)
   An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.
 
-- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 2,062
+- **[rysana-os/ftlc](https://github.com/rysana-os/ftlc)** ⭐ 2,073
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  FTLC is a C and C++ compiler
+
+- **[andrew-babo/gflow4ai](https://github.com/andrew-babo/gflow4ai)** ⭐ 2,071
   ![TypeScript](https://img.shields.io/badge/-TypeScript-blue)
   GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 
 ### 📈 Monthly Trending
 
-- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 46,997
+- **[walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)** ⭐ 47,159
   ![Python](https://img.shields.io/badge/-Python-blue)
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 41,868
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** ⭐ 42,003
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
 
-- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 34,348
+- **[anthropics/rattle](https://github.com/anthropics/rattle)** ⭐ 34,392
   ![Rust](https://img.shields.io/badge/-Rust-brown)
   None
 
-- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 26,098
+- **[the-shop/mitnc](https://github.com/the-shop/mitnc)** ⭐ 26,138
   ![None](https://img.shields.io/badge/-None-lightgrey)
   MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 23,327
-  ![C++](https://img.shields.io/badge/-C++-pink)
-  Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
-
-- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 23,026
+- **[anomalyco/blood](https://github.com/anomalyco/blood)** ⭐ 24,092
   ![C](https://img.shields.io/badge/-C-lightgrey)
   A stupidly fast language for building anything.
 
-- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 19,930
+- **[tiann/iDroid](https://github.com/tiann/iDroid)** ⭐ 23,499
+  ![C++](https://img.shields.io/badge/-C++-pink)
+  Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+
+- **[LewisOrton/tailremote](https://github.com/LewisOrton/tailremote)** ⭐ 20,075
   ![C](https://img.shields.io/badge/-C-lightgrey)
   The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,346
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** ⭐ 12,360
   ![C](https://img.shields.io/badge/-C-lightgrey)
   LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
@@ -483,11 +482,11 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 
 | Skill | Status |
 |-------|--------|
-| Java | 🔴 Beginner |
-| Python | ⚪ Planned |
-| JavaScript | 🟡 Learning |
+| Java | ⚪ Planned |
+| Python | 🟢 Proficient |
+| JavaScript | ⚪ Planned |
 | TypeScript | 🟢 Proficient |
-| Go | 🟢 Proficient |
+| Go | 🔴 Beginner |
 
 ### Frameworks
 
@@ -495,45 +494,45 @@ See [kubernetes-announce@](https://groups.google.com/forum/#!forum/kubernetes-an
 |-------|--------|
 | React | ⚪ Planned |
 | Spring Boot | 🟢 Proficient |
-| Django | 🟡 Learning |
-| Node.js | 🔴 Beginner |
-| Next.js | ⚪ Planned |
+| Django | 🔴 Beginner |
+| Node.js | 🟡 Learning |
+| Next.js | 🟡 Learning |
 
 ### Cybersecurity
 
 | Skill | Status |
 |-------|--------|
-| Penetration Testing | 🟡 Learning |
-| Web Security | 🟢 Proficient |
-| Network Security | 🔴 Beginner |
-| OWASP | 🔴 Beginner |
+| Penetration Testing | 🔴 Beginner |
+| Web Security | 🟡 Learning |
+| Network Security | 🟡 Learning |
+| OWASP | ⚪ Planned |
 
 ### Ai Ml
 
 | Skill | Status |
 |-------|--------|
-| Machine Learning | ⚪ Planned |
-| Deep Learning | 🔴 Beginner |
-| NLP | ⚪ Planned |
+| Machine Learning | 🟢 Proficient |
+| Deep Learning | 🟢 Proficient |
+| NLP | 🔴 Beginner |
 | Computer Vision | 🟡 Learning |
-| TensorFlow | 🔴 Beginner |
+| TensorFlow | ⚪ Planned |
 | PyTorch | 🟡 Learning |
 
 ### Devops
 
 | Skill | Status |
 |-------|--------|
-| Docker | 🔴 Beginner |
-| Kubernetes | 🟢 Proficient |
-| CI/CD | 🟢 Proficient |
-| AWS | 🔴 Beginner |
-| Azure | ⚪ Planned |
+| Docker | 🟡 Learning |
+| Kubernetes | ⚪ Planned |
+| CI/CD | ⚪ Planned |
+| AWS | ⚪ Planned |
+| Azure | 🟡 Learning |
 
 ### Other
 
 | Skill | Status |
 |-------|--------|
-| Blockchain | 🔴 Beginner |
+| Blockchain | ⚪ Planned |
 | Web3 | 🟡 Learning |
 | Cloud Computing | 🟡 Learning |
 
@@ -553,7 +552,7 @@ This dashboard is automatically updated every 6 hours using GitHub Actions. The 
 
 <div align="center">
 
-**Last Updated:** December 29, 2026
+**Last Updated:** December 30, 2026
 
 Made with ❤️ and automated with GitHub Actions
 
